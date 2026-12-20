@@ -117,6 +117,11 @@ export default function App() {
     for (const l of onMap) c[l.side]++;
     return c;
   }, [onMap]);
+  // 這一邊沒有點位、另一邊有時自動切過去（例如 Waylay 只整理了進攻點位）
+  useEffect(() => {
+    const other: Side = side === 'attack' ? 'defense' : 'attack';
+    if (!edit && countBySide[side] === 0 && countBySide[other] > 0) setSide(other);
+  }, [countBySide, side, edit]);
   const onSide = useMemo(() => onMap.filter((l) => l.side === side), [onMap, side]);
   const tagsOnSide = useMemo(() => [...new Set(onSide.flatMap((l) => l.tags))].sort(), [onSide]);
 

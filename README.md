@@ -1,6 +1,8 @@
 # Valorant 技能點位筆記
 
-記錄特戰英豪角色在各地圖的技能點位（站位 → 落點），附說明、截圖、影片，方便複習。目前收錄 Deadlock（蒂羅）。
+記錄特戰英豪角色在各地圖的技能點位（站位 → 落點），附說明、截圖、影片，方便複習。目前收錄 Deadlock（蒂羅）和 Waylay（維蕾，進攻突破點位）。
+
+網址格式是 `#<角色>/<地圖>`，例如 `#waylay/ascent`；舊網址 `#ascent` 會開 Deadlock。
 
 - 線上版（唯讀）：`https://<你的帳號>.github.io/valorant-lineups/`
 - 本機版（可編輯）：`npm run dev`
@@ -61,7 +63,7 @@ npm run sync-maps -- --force # 全部重新下載（地圖圖片改版時用）
 
 1. 在 [scripts/sync-maps.mjs](scripts/sync-maps.mjs) 的 `AGENTS` 加一筆（uuid、按鍵對應、投擲型 `throw` 或放置型 `place`）
 2. `npm run sync-maps`
-3. [src/game.ts](src/game.ts) 的 `CURRENT_AGENT` 目前寫死 Deadlock，之後改成角色選單
+3. 上方的角色分頁會自動出現新角色；副標題在 [src/App.tsx](src/App.tsx) 的 `AGENT_SUBTITLE`
 
 ## 檔案結構
 

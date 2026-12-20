@@ -12031,5 +12031,2568 @@
         "end": 266
       }
     ]
+  },
+  {
+    "id": "waylay-ascent-01",
+    "agent": "waylay",
+    "map": "ascent",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點",
+      "浸染接衝刺"
+    ],
+    "title": "A 進攻：浸染打 A Main 的激進守方，接衝刺",
+    "stand": {
+      "x": 0.58,
+      "y": 0.235
+    },
+    "targets": [
+      {
+        "x": 0.45,
+        "y": 0.19
+      }
+    ],
+    "description": "從 A Lobby 走到 A Main，探頭前照圖瞄準正常丟，浸染打中 A Main 前壓或拿狙的守方後直接衝刺補人。\n原文：\"aiming to hit an operator player or aggressive defender on A main so you can dash and get the kill. ... come over to A main and right before you peek, aim your crosshair just as shown in the picture. Do a normal throw then dash.\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Lineups On Ascent〉(2025-03-13) https://esportsdriven.com/valorant/guides/2352/best-waylay-lineups-on-ascent"
+  },
+  {
+    "id": "waylay-ascent-02",
+    "agent": "waylay",
+    "map": "ascent",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點",
+      "浸染接衝刺"
+    ],
+    "title": "B 進攻：浸染丟 B Stairs（樓梯）",
+    "stand": {
+      "x": 0.43,
+      "y": 0.7
+    },
+    "targets": [
+      {
+        "x": 0.31,
+        "y": 0.6
+      }
+    ],
+    "description": "先確認不會被 Market 看到，站在 B Main 的窗戶前、背貼牆，瞄準丟到 B 點最麻煩的 Stairs（往 Market 的樓梯），再衝刺或掃射拿人。\n原文：\"we all know the most troublesome spot: Stairs. So how about you throw your orb there and dash or spam for the kill ... make sure you’re safe from market then stand in front of this window on B main with your back against the wall, aim and shoot!\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Lineups On Ascent〉(2025-03-13) https://esportsdriven.com/valorant/guides/2352/best-waylay-lineups-on-ascent"
+  },
+  {
+    "id": "waylay-ascent-03",
+    "agent": "waylay",
+    "map": "ascent",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "突破",
+      "組合技"
+    ],
+    "title": "A 執行：折射放 A Main → 浸染丟 Dice → 兩段衝刺上 Dice",
+    "stand": {
+      "x": 0.48,
+      "y": 0.2
+    },
+    "targets": [
+      {
+        "x": 0.38,
+        "y": 0.17
+      }
+    ],
+    "description": "整套 A 進點：\n1. 折射標記放在 A Main（打不贏可以瞬間退回）\n2. 浸染丟到 A 點的 Dice\n3. 光速往前兩段衝刺直接到 Dice 打被緩速的人\n原文：\"Place your retract on A main / Throw your Saturate on Dice / Use your dash to get forward twice to dice\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Guide On Ascent〉(2025-03-29) https://esportsdriven.com/valorant/guides/2361/waylay-guide-on-ascent-for-beginners"
+  },
+  {
+    "id": "waylay-ascent-04",
+    "agent": "waylay",
+    "map": "ascent",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "突破",
+      "組合技"
+    ],
+    "title": "B 執行：折射放 B Main → 浸染丟 Stairs → 先往上再往前衝清點",
+    "stand": {
+      "x": 0.41,
+      "y": 0.71
+    },
+    "targets": [
+      {
+        "x": 0.3,
+        "y": 0.73
+      }
+    ],
+    "description": "作者說這是「擋不住的推進」：\n1. 折射放在 B Main\n2. 用上面那個 B Stairs 浸染點位丟出去\n3. 第一段衝刺往上、第二段往前，從高處清 B 點\n原文：\"Place your Retract on B main / Use our lineup found on Waylay Ascent Lineups to throw it on the position shown / Dash Upwards then Forward to clear site\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Guide On Ascent〉(2025-03-29) https://esportsdriven.com/valorant/guides/2361/waylay-guide-on-ascent-for-beginners"
+  },
+  {
+    "id": "waylay-ascent-05",
+    "agent": "waylay",
+    "map": "ascent",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破",
+      "組合技"
+    ],
+    "title": "B 進攻：光速清 Boat House + 折射退路",
+    "stand": {
+      "x": 0.41,
+      "y": 0.71
+    },
+    "targets": [
+      {
+        "x": 0.271,
+        "y": 0.887
+      }
+    ],
+    "description": "Blitz.gg 標題：「Boat Clear Light Speed + Refract」\n進 B 時用光速清 Boat House（船屋）角落，折射當退路。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay ascent 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/ascent/lineup/2621"
+  },
+  {
+    "id": "waylay-ascent-06",
+    "agent": "waylay",
+    "map": "ascent",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破",
+      "組合技"
+    ],
+    "title": "A 進攻：光速衝 Generator + 折射退路",
+    "stand": {
+      "x": 0.48,
+      "y": 0.2
+    },
+    "targets": [
+      {
+        "x": 0.4,
+        "y": 0.2
+      }
+    ],
+    "description": "Blitz.gg 標題：「Generator Light Speed + Refract」\n進 A 時光速衝到 Generator（發電機）位置，折射當退路。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay ascent 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/ascent"
+  },
+  {
+    "id": "waylay-split-01",
+    "agent": "waylay",
+    "map": "split",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點",
+      "浸染接衝刺"
+    ],
+    "title": "A 進攻：A Main 平台跳丟浸染打 Ramps，接衝刺",
+    "stand": {
+      "x": 0.52,
+      "y": 0.21
+    },
+    "targets": [
+      {
+        "x": 0.472,
+        "y": 0.36
+      }
+    ],
+    "description": "沒有先鋒幫你閃 / 震 Ramps 時的自給點位：站到 A Main 的平台邊緣照圖瞄準，跳丟後衝刺拿人。\n原文：\"simply come over on the ledge in A main and aim your crosshair as shown in the picture. Then, do a jumping throw, and dash!\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Lineups On Split〉(2025-03-13) https://esportsdriven.com/valorant/guides/2353/best-waylay-lineups-on-split"
+  },
+  {
+    "id": "waylay-split-02",
+    "agent": "waylay",
+    "map": "split",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "B 進攻：B Main 跳丟浸染打後點（Cypher 常守）",
+    "stand": {
+      "x": 0.53,
+      "y": 0.86
+    },
+    "targets": [
+      {
+        "x": 0.28,
+        "y": 0.92
+      }
+    ],
+    "description": "進 B 最煩的是後點（尤其對面有 Cypher）。在 B Main 不露身照圖瞄準跳丟，打後點讓進點輕鬆。\n原文：\"one spot that is very annoying to deal with is back site, especially when a Cypher is on site. ... Simply come over on B main, without peeking or exposing yourself aim your crosshair just as shown in the picture. Then, do a jumping throw.\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Lineups On Split〉(2025-03-13) https://esportsdriven.com/valorant/guides/2353/best-waylay-lineups-on-split"
+  },
+  {
+    "id": "waylay-split-03",
+    "agent": "waylay",
+    "map": "split",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破"
+    ],
+    "title": "A 進攻：A Main 光速衝 Ramps",
+    "stand": {
+      "x": 0.5,
+      "y": 0.22
+    },
+    "targets": [
+      {
+        "x": 0.472,
+        "y": 0.36
+      }
+    ],
+    "description": "Blitz.gg 標題：「A Main to Ramp Light Speed」\n從 A Main 直接光速衝到 Ramps。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay split 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/split"
+  },
+  {
+    "id": "waylay-split-04",
+    "agent": "waylay",
+    "map": "split",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破",
+      "組合技"
+    ],
+    "title": "B 執行：衝上 Top News + 折射",
+    "stand": {
+      "x": 0.542,
+      "y": 0.869
+    },
+    "targets": [
+      {
+        "x": 0.369,
+        "y": 0.747
+      }
+    ],
+    "description": "Blitz.gg 標題：「B Site Top News Dash Refract Execute」（難度 Medium）\n進 B 時衝上 News（B 點上方平台）並配合折射退路。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay split 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/split"
+  },
+  {
+    "id": "waylay-pearl-01",
+    "agent": "waylay",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點",
+      "浸染接衝刺"
+    ],
+    "title": "A 進攻：A Lobby 轉角丟浸染打 A Main 前壓（含狙擊）",
+    "stand": {
+      "x": 0.8,
+      "y": 0.56
+    },
+    "targets": [
+      {
+        "x": 0.79,
+        "y": 0.45
+      }
+    ],
+    "description": "推 A 最怕 A Main 前壓的守方（常拿狙）。在 A Lobby 轉角照圖瞄準正常丟，打中連 Jett 都閃不掉，接衝刺或讓隊友打。\n原文：\"your main concern will be the A main aggressive defender ... come by the corner In A lobby and aim your crosshair as shown in the picture. Do a normal throw then dash in to get your kill or simply have a teammate peek off it.\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Lineups On Pearl〉(2025-03-13) https://esportsdriven.com/valorant/guides/2354/best-waylay-lineups-on-pearl"
+  },
+  {
+    "id": "waylay-pearl-02",
+    "agent": "waylay",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "Mid",
+    "tags": [
+      "待驗證",
+      "控圖"
+    ],
+    "title": "Art 控制：A Lobby 窗戶丟浸染幫中路隊友拿 Art",
+    "stand": {
+      "x": 0.79,
+      "y": 0.58
+    },
+    "targets": [
+      {
+        "x": 0.72,
+        "y": 0.53
+      }
+    ],
+    "description": "在 A Lobby 靠近通往 Art 的窗戶，瞄磚頭上方丟出，讓中路隊友拿 Art 控制。不需要精準點位。\n原文：\"come anywhere close to the window on Art from A lobby and throw your lineup while aiming above the bricks.\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Lineups On Pearl〉(2025-03-13) https://esportsdriven.com/valorant/guides/2354/best-waylay-lineups-on-pearl"
+  },
+  {
+    "id": "waylay-pearl-03",
+    "agent": "waylay",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "B 進攻：B Long 柱子旁跳丟浸染打 B Link",
+    "stand": {
+      "x": 0.16,
+      "y": 0.63
+    },
+    "targets": [
+      {
+        "x": 0.38,
+        "y": 0.54
+      }
+    ],
+    "description": "打 B Link：不管是中路轉點的人還是守 Link 的錨點都會吃到。在 B Long 柱子附近瞄建築上方跳丟。\n原文：\"It hits B link ... come anywhere near pillar on B long and aim your crosshair above the building as shown in the picture. Then, do a jump throw.\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Lineups On Pearl〉(2025-03-13) https://esportsdriven.com/valorant/guides/2354/best-waylay-lineups-on-pearl"
+  },
+  {
+    "id": "waylay-pearl-04",
+    "agent": "waylay",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破",
+      "組合技"
+    ],
+    "title": "B 執行：衝 B 後點 + 折射",
+    "stand": {
+      "x": 0.139,
+      "y": 0.6
+    },
+    "targets": [
+      {
+        "x": 0.2,
+        "y": 0.42
+      }
+    ],
+    "description": "Blitz.gg 標題：「B Backsite Dash Refract Execute」（難度 Medium）\n從 B Main 衝刺到 B 後點，折射當退路。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay pearl 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/pearl"
+  },
+  {
+    "id": "waylay-pearl-05",
+    "agent": "waylay",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破",
+      "組合技"
+    ],
+    "title": "A 執行：衝 Pit + 折射",
+    "stand": {
+      "x": 0.779,
+      "y": 0.419
+    },
+    "targets": [
+      {
+        "x": 0.88,
+        "y": 0.36
+      }
+    ],
+    "description": "Blitz.gg 標題：「A Site to Pit Dash Refract Exec」（難度 Medium）\n進 A 時衝刺到 Pit，折射當退路。（Pit 確切位置要看原頁）\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay pearl 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/pearl"
+  },
+  {
+    "id": "waylay-icebox-01",
+    "agent": "waylay",
+    "map": "icebox",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "A 進攻：A Main 跳丟浸染打 Generator（發電機）",
+    "stand": {
+      "x": 0.45,
+      "y": 0.79
+    },
+    "targets": [
+      {
+        "x": 0.64,
+        "y": 0.75
+      }
+    ],
+    "description": "Generator 常有 Viper 或哨兵守。站到 A Main 前段，準心瞄水管稍下方跳丟。\n原文：\"This lineup on A site will help you take down any enemy playing on Generator. ... come up close on A main and aim your crosshair just a little down of pipes. Then, do a jumping throw.\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Lineups On Icebox〉(2025-03-15) https://esportsdriven.com/valorant/guides/2355/best-waylay-lineups-on-icebox"
+  },
+  {
+    "id": "waylay-icebox-02",
+    "agent": "waylay",
+    "map": "icebox",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點",
+      "浸染接衝刺"
+    ],
+    "title": "B 進攻：B Main 吊車後跳丟浸染打 Yellow",
+    "stand": {
+      "x": 0.39,
+      "y": 0.29
+    },
+    "targets": [
+      {
+        "x": 0.5,
+        "y": 0.19
+      }
+    ],
+    "description": "進 B 最要擔心的是 Yellow（黃貨櫃）。站在 B Main 吊車後面，準心瞄中間跳丟，接衝刺拿人。\n原文：\"the most concerning angle when you’re pushing site is yellow. ... Come anywhere on B main behind the crane and aim your crosshair in the middle, then do a jumping throw.\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Lineups On Icebox〉(2025-03-15) https://esportsdriven.com/valorant/guides/2355/best-waylay-lineups-on-icebox"
+  },
+  {
+    "id": "waylay-icebox-03",
+    "agent": "waylay",
+    "map": "icebox",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破",
+      "浸染接衝刺"
+    ],
+    "title": "A 進攻：浸染 + 衝上 A Nest",
+    "stand": {
+      "x": 0.399,
+      "y": 0.823
+    },
+    "targets": [
+      {
+        "x": 0.525,
+        "y": 0.784
+      }
+    ],
+    "description": "Blitz.gg 標題：「A Site Nest Dash + Saturate」\n浸染後光速衝上 A Nest。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay icebox 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/icebox"
+  },
+  {
+    "id": "waylay-icebox-04",
+    "agent": "waylay",
+    "map": "icebox",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "Mid",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破",
+      "組合技"
+    ],
+    "title": "中路：衝上 Top Tube + 折射",
+    "stand": {
+      "x": 0.48,
+      "y": 0.55
+    },
+    "targets": [
+      {
+        "x": 0.552,
+        "y": 0.47
+      }
+    ],
+    "description": "Blitz.gg 標題：「Top Tube Dash Refract Play」\n衝上 Tube 上方，折射當退路。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay icebox 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/icebox"
+  },
+  {
+    "id": "waylay-haven-01",
+    "agent": "waylay",
+    "map": "haven",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點",
+      "浸染接衝刺"
+    ],
+    "title": "A 進攻：A Long 深處跳丟浸染，幫隊友清 Short",
+    "stand": {
+      "x": 0.6,
+      "y": 0.16
+    },
+    "targets": [
+      {
+        "x": 0.47,
+        "y": 0.28
+      }
+    ],
+    "description": "站到 A Long 深處照圖瞄準跳丟，幫 Short 那邊的隊友更快清點；同時可以從 Long 衝刺到 Short 那側（第一段往上），出其不意。\n原文：\"This lineup on A is going to help your teammates clear short a lot faster. But also, it gives you an opportunity to do an expected dash from long to short. (First one upwards) ... positioning yourself deep in A long, aim your crosshair as shown in the picture then throw your saturate ability while jumping.\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Lineups On Haven〉(2025-03-15) https://esportsdriven.com/valorant/guides/2356/best-waylay-lineups-on-haven"
+  },
+  {
+    "id": "waylay-haven-02",
+    "agent": "waylay",
+    "map": "haven",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "突破",
+      "組合技"
+    ],
+    "title": "A 執行：折射放 A Main → 浸染丟後點 → 兩段衝刺打後點",
+    "stand": {
+      "x": 0.55,
+      "y": 0.18
+    },
+    "targets": [
+      {
+        "x": 0.38,
+        "y": 0.13
+      }
+    ],
+    "description": "有煙的話甚至不用先鋒：\n1. 折射放在 A Main（A Long）\n2. 浸染丟 A 後點\n3. 往前兩段衝刺打後點\n原文：\"Place your retract on A main / Throw your saturate on back site / Double dash forward to fight back site\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Guide On Haven〉(2025-03-29) https://esportsdriven.com/valorant/guides/2367/waylay-guide-on-haven-for-beginners"
+  },
+  {
+    "id": "waylay-haven-03",
+    "agent": "waylay",
+    "map": "haven",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "C",
+    "tags": [
+      "待驗證",
+      "突破",
+      "組合技"
+    ],
+    "title": "C 執行：折射放 C Long Cubby → 浸染丟後點 → 兩段衝刺",
+    "stand": {
+      "x": 0.601,
+      "y": 0.802
+    },
+    "targets": [
+      {
+        "x": 0.42,
+        "y": 0.86
+      }
+    ],
+    "description": "C 點進去會被很多角度看到：\n1. 折射放在 C Long 的 Cubby\n2. 浸染丟 C 後點\n3. 往前兩段衝刺\n原文：\"Place your Retract on C Long Cubby / Throw your Saturate on back site / Double dash forward\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Guide On Haven〉(2025-03-29) https://esportsdriven.com/valorant/guides/2367/waylay-guide-on-haven-for-beginners"
+  },
+  {
+    "id": "waylay-haven-04",
+    "agent": "waylay",
+    "map": "haven",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "C",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破",
+      "控圖"
+    ],
+    "title": "中路：全道具光速拿 C Garage",
+    "stand": {
+      "x": 0.624,
+      "y": 0.631
+    },
+    "targets": [
+      {
+        "x": 0.494,
+        "y": 0.629
+      }
+    ],
+    "description": "Blitz.gg 標題：「Full Utility Garage Light Speed Play」\n配合全隊道具光速拿 Garage。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay haven 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/haven"
+  },
+  {
+    "id": "waylay-haven-05",
+    "agent": "waylay",
+    "map": "haven",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破",
+      "浸染接衝刺"
+    ],
+    "title": "B 快攻：浸染 + 光速衝 B",
+    "stand": {
+      "x": 0.59,
+      "y": 0.506
+    },
+    "targets": [
+      {
+        "x": 0.401,
+        "y": 0.501
+      }
+    ],
+    "description": "Blitz.gg 標題：「Fast B Saturate + Light Speed Execute」\n快打 B：浸染後光速衝進 B 點。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay haven 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/haven"
+  },
+  {
+    "id": "waylay-lotus-01",
+    "agent": "waylay",
+    "map": "lotus",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "title": "A 包後：A Main 箱子上跳丟浸染（依包位左右調整）",
+    "stand": {
+      "x": 0.77,
+      "y": 0.53
+    },
+    "targets": [
+      {
+        "x": 0.84,
+        "y": 0.39
+      }
+    ],
+    "description": "主要當包後用：站在往可破壞門方向的箱子上（多半有煙掩護）跳丟，依包下在箱子哪一側往左或往右瞄。從 Main 打、聽到拆包時先丟再探頭。\n⚠ 這份資料早於 12.05 版本（2026-07）Lotus 改動，A 點附近可能已經失效。\n原文：\"Come on top of the boxes towards breakable (you will be smoked off most likely, so you have cover) and then do a jumping throw. You can aim more to the left or right depending on which side of the box the spike is planted.\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Lineups On Lotus〉(2025-03-26) https://esportsdriven.com/valorant/guides/2357/best-waylay-lineups-on-lotus"
+  },
+  {
+    "id": "waylay-lotus-02",
+    "agent": "waylay",
+    "map": "lotus",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "C",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "C 進攻：C Main 瞄木箱上方丟浸染快速進點",
+    "stand": {
+      "x": 0.228,
+      "y": 0.535
+    },
+    "targets": [
+      {
+        "x": 0.16,
+        "y": 0.45
+      }
+    ],
+    "description": "不算精準點位：C Main 任何地方瞄木箱上方丟出（走路或跳都行），快速拿點。\n原文：\"Come anywhere on C main and aim on top of the wooden boxes and throw your saturate orb. You can do it even while walking or jumping if you like to.\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Lineups On Lotus〉(2025-03-26) https://esportsdriven.com/valorant/guides/2357/best-waylay-lineups-on-lotus"
+  },
+  {
+    "id": "waylay-lotus-03",
+    "agent": "waylay",
+    "map": "lotus",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破",
+      "組合技"
+    ],
+    "title": "A 執行：折射退路 + 光速衝點",
+    "stand": {
+      "x": 0.75,
+      "y": 0.54
+    },
+    "targets": [
+      {
+        "x": 0.85,
+        "y": 0.38
+      }
+    ],
+    "description": "Blitz.gg 標題：「Standard A Site Refract Dash Execute」（難度 Medium）\nA 點標準執行：折射放在入口當退路，光速衝進點。\n⚠ Blitz 這組點位可能早於 12.05 版本（2026-07）Lotus 改動，A 點附近可能已經失效。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay lotus 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/lotus"
+  },
+  {
+    "id": "waylay-lotus-04",
+    "agent": "waylay",
+    "map": "lotus",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破",
+      "組合技"
+    ],
+    "title": "B 執行：折射退路 + 光速衝點",
+    "stand": {
+      "x": 0.451,
+      "y": 0.567
+    },
+    "targets": [
+      {
+        "x": 0.503,
+        "y": 0.459
+      }
+    ],
+    "description": "Blitz.gg 標題：「Standard B Site Refract Dash Execute」（難度 Medium）\nB 點標準執行：折射放在入口當退路，光速衝進點。\n⚠ Blitz 這組點位可能早於 12.05 版本（2026-07）Lotus 改動，A 點附近可能已經失效。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay lotus 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/lotus"
+  },
+  {
+    "id": "waylay-lotus-05",
+    "agent": "waylay",
+    "map": "lotus",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "C",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破",
+      "組合技"
+    ],
+    "title": "C 執行：折射退路 + 光速衝點",
+    "stand": {
+      "x": 0.25,
+      "y": 0.55
+    },
+    "targets": [
+      {
+        "x": 0.15,
+        "y": 0.42
+      }
+    ],
+    "description": "Blitz.gg 標題：「Standard C Site Refract Dash Execute」（難度 Medium）\nC 點標準執行：折射放在入口當退路，光速衝進點。\n⚠ Blitz 這組點位可能早於 12.05 版本（2026-07）Lotus 改動，A 點附近可能已經失效。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay lotus 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/lotus"
+  },
+  {
+    "id": "waylay-fracture-01",
+    "agent": "waylay",
+    "map": "fracture",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點",
+      "浸染接衝刺"
+    ],
+    "title": "A 進攻：Dish 屏障前跳丟浸染拿 Dish，接衝刺",
+    "stand": {
+      "x": 0.68,
+      "y": 0.16
+    },
+    "targets": [
+      {
+        "x": 0.69,
+        "y": 0.29
+      }
+    ],
+    "description": "取代不聽話的先鋒：靠著 Dish 的開局屏障，準心瞄石頭上方跳丟，然後衝進去拿 Dish 控制。\n原文：\"come against the barrier on dish and aim your crosshair just above the rocks as shown. Then do a jumping throw and dash in!\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Lineups On Fracture〉(2025-03-26) https://esportsdriven.com/valorant/guides/2358/best-waylay-lineups-on-fracture"
+  },
+  {
+    "id": "waylay-fracture-02",
+    "agent": "waylay",
+    "map": "fracture",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "B 進攻：Arcade 跳丟浸染打箱子後",
+    "stand": {
+      "x": 0.231,
+      "y": 0.362
+    },
+    "targets": [
+      {
+        "x": 0.13,
+        "y": 0.48
+      }
+    ],
+    "description": "進 B 兩大威脅是箱子後和 Tower；Tower 交給隊友，這顆打箱子後面。到 Arcade 準心瞄樹葉邊緣跳丟。\n原文：\"When you’re pushing you have 2 main concerns, these are behind the boxes and tower. ... come to Arcade and aim your crosshair next to the edge of the leaf shown in the picture. Then, do a jumping throw.\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Lineups On Fracture〉(2025-03-26) https://esportsdriven.com/valorant/guides/2358/best-waylay-lineups-on-fracture"
+  },
+  {
+    "id": "waylay-fracture-03",
+    "agent": "waylay",
+    "map": "fracture",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "突破",
+      "組合技"
+    ],
+    "title": "A 執行：折射放 A Main → 浸染丟 Tower → 往上 + 往前衝進 Tower",
+    "stand": {
+      "x": 0.826,
+      "y": 0.697
+    },
+    "targets": [
+      {
+        "x": 0.78,
+        "y": 0.55
+      }
+    ],
+    "description": "比較特別的 A 進法：\n1. 折射放在 A Main\n2. 浸染丟 Tower\n3. 第一段往上、第二段往前衝進 Tower\n（文章沒說 Tower 是哪一格，落點是推估）\n原文：\"Place your Retract on A main / Throw your Saturate in Tower / Dash upwards and forward into tower\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Guide On Fracture〉(2025-04-05) https://esportsdriven.com/valorant/guides/2369/waylay-guide-on-fracture-for-beginners"
+  },
+  {
+    "id": "waylay-fracture-04",
+    "agent": "waylay",
+    "map": "fracture",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "突破",
+      "組合技"
+    ],
+    "title": "B 執行：折射放 B Main → 浸染丟 Default → 兩段衝刺進點",
+    "stand": {
+      "x": 0.14,
+      "y": 0.691
+    },
+    "targets": [
+      {
+        "x": 0.1,
+        "y": 0.54
+      }
+    ],
+    "description": "幫隊友打開 B 點：\n1. 折射放在 B Main\n2. 浸染丟 Default（不需要點位，丟附近就好）\n3. 往前兩段衝刺進點\n原文：\"Place your Retract on B Main / Throw your Saturate on Default (or close to it, no lineup needed) / Double dash forward into site\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Guide On Fracture〉(2025-04-05) https://esportsdriven.com/valorant/guides/2369/waylay-guide-on-fracture-for-beginners"
+  },
+  {
+    "id": "waylay-fracture-05",
+    "agent": "waylay",
+    "map": "fracture",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "X",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "大招",
+      "突破"
+    ],
+    "title": "A 大招：A Main 窄道放聚合之道，兩段衝刺追 A Lobby",
+    "stand": {
+      "x": 0.717,
+      "y": 0.761
+    },
+    "targets": [
+      {
+        "x": 0.82,
+        "y": 0.66
+      }
+    ],
+    "description": "A Main 很窄，對面走上來時放大招幾乎必中；記得先放折射。可以從 Sand 放，再兩段衝刺追到 A Lobby 的敵人。\n原文：\"This is a great ultimate for A site. It secures you kills if enemies were walking up A main as it is a narrow space. Don't forget your Retract though! This can be done from Sand and with a double dash you will quickly get to your enemies on A lobby.\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Guide On Fracture〉(2025-04-05) https://esportsdriven.com/valorant/guides/2369/waylay-guide-on-fracture-for-beginners"
+  },
+  {
+    "id": "waylay-fracture-06",
+    "agent": "waylay",
+    "map": "fracture",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破",
+      "組合技"
+    ],
+    "title": "B 快攻：Arcade 衝上 Tower + 折射",
+    "stand": {
+      "x": 0.231,
+      "y": 0.362
+    },
+    "targets": [
+      {
+        "x": 0.12,
+        "y": 0.442
+      }
+    ],
+    "description": "Blitz.gg 標題：「Fast Arcade to Tower Dash Refract」\n從 Arcade 快速衝上 B Tower，折射當退路。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay fracture 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/fracture"
+  },
+  {
+    "id": "waylay-sunset-01",
+    "agent": "waylay",
+    "map": "sunset",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "A 進攻：A Main 瞄右邊窗戶丟浸染，快攻 A",
+    "stand": {
+      "x": 0.672,
+      "y": 0.547
+    },
+    "targets": [
+      {
+        "x": 0.71,
+        "y": 0.48
+      }
+    ],
+    "description": "快攻用：A Main 任何位置瞄右側窗戶丟出，落得很快，可以馬上跟進點。\n原文：\"This lineup will land quickly on A main allowing you to execute and scale up fast on site ... come over anywhere on A main and aim against the right window then shoot your Saturate to hinder enemies.\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Lineups On Sunset〉(2025-05-23) https://esportsdriven.com/valorant/guides/2397/best-waylay-lineups-on-sunset"
+  },
+  {
+    "id": "waylay-sunset-02",
+    "agent": "waylay",
+    "map": "sunset",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "B 進攻：掩體後瞄箱子上方丟浸染打 B Main 前壓",
+    "stand": {
+      "x": 0.22,
+      "y": 0.77
+    },
+    "targets": [
+      {
+        "x": 0.08,
+        "y": 0.66
+      }
+    ],
+    "description": "大家都知道但很少人用：照圖躲好，瞄箱子上方丟，會落在 B Main 懲罰前壓的守方。\n原文：\"The key is to come and take cover as shown in the picture. You can aim on top of the box to throw your Saturate and it will land on main allowing to punish the aggressor.\"\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看原文截圖或進自訂房確認後請拖曳修正。\n⚠ 文章是 2025 年 Waylay 剛推出時寫的，之後的平衡調整與地圖改動可能讓點位失效。\n來源：esportsdriven〈Best Waylay Lineups On Sunset〉(2025-05-23) https://esportsdriven.com/valorant/guides/2397/best-waylay-lineups-on-sunset"
+  },
+  {
+    "id": "waylay-sunset-03",
+    "agent": "waylay",
+    "map": "sunset",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "Mid",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破",
+      "控圖",
+      "組合技"
+    ],
+    "title": "中路：Tiles 衝刺 + 折射搶 Top Mid",
+    "stand": {
+      "x": 0.531,
+      "y": 0.656
+    },
+    "targets": [
+      {
+        "x": 0.406,
+        "y": 0.562
+      }
+    ],
+    "description": "Blitz.gg 標題：「Tiles Dash Play + Refract to Top Mid」\n從 Tiles 衝刺往 Top Mid 方向，折射放在 Tiles 當退路。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay sunset 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/sunset"
+  },
+  {
+    "id": "waylay-sunset-04",
+    "agent": "waylay",
+    "map": "sunset",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破",
+      "浸染接衝刺"
+    ],
+    "title": "B 進攻：浸染角落 + 衝刺",
+    "stand": {
+      "x": 0.059,
+      "y": 0.672
+    },
+    "targets": [
+      {
+        "x": 0.05,
+        "y": 0.53
+      }
+    ],
+    "description": "Blitz.gg 標題：「B Site Corner Saturate + Dash」\n浸染打 B 點角落後衝刺清。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay sunset 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/sunset"
+  },
+  {
+    "id": "waylay-bind-01",
+    "agent": "waylay",
+    "map": "bind",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "進點"
+    ],
+    "title": "B 進攻：B Short 浸染丟 Hookah",
+    "stand": {
+      "x": 0.397,
+      "y": 0.53
+    },
+    "targets": [
+      {
+        "x": 0.323,
+        "y": 0.447
+      }
+    ],
+    "description": "Blitz.gg 標題：「Short to Hookah Saturate TP」（難度 Easy）\n從 B Short 把浸染丟進 Hookah（B Window）。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay bind 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/bind"
+  },
+  {
+    "id": "waylay-bind-02",
+    "agent": "waylay",
+    "map": "bind",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "進點",
+      "組合技"
+    ],
+    "title": "B 進攻：B Long 浸染丟 Teleporter + 折射",
+    "stand": {
+      "x": 0.193,
+      "y": 0.515
+    },
+    "targets": [
+      {
+        "x": 0.16,
+        "y": 0.4
+      }
+    ],
+    "description": "Blitz.gg 標題：「B Long to Teleporter Refract Saturate」（難度 Easy）\nB Long 浸染丟到傳送門附近，配合折射。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay bind 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/bind"
+  },
+  {
+    "id": "waylay-bind-03",
+    "agent": "waylay",
+    "map": "bind",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "X",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "大招",
+      "突破"
+    ],
+    "title": "B 大招：B Long 聚合之道 + 衝刺",
+    "stand": {
+      "x": 0.193,
+      "y": 0.515
+    },
+    "targets": [
+      {
+        "x": 0.25,
+        "y": 0.33
+      }
+    ],
+    "description": "Blitz.gg 標題：「B Long Convergent Paths + Dash」（難度 Easy）\nB Long 放大招後接衝刺進點。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay bind 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/bind"
+  },
+  {
+    "id": "waylay-bind-04",
+    "agent": "waylay",
+    "map": "bind",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破"
+    ],
+    "title": "A 進攻：A Short 衝刺繞 U-Haul",
+    "stand": {
+      "x": 0.624,
+      "y": 0.497
+    },
+    "targets": [
+      {
+        "x": 0.67,
+        "y": 0.36
+      }
+    ],
+    "description": "Blitz.gg 標題：「A Site U-Haul Wrap Dash Play」（難度 Medium）\n從 A Short 衝刺繞 U-Haul（A 點貨車）。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay bind 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/bind/lineup/2803"
+  },
+  {
+    "id": "waylay-bind-05",
+    "agent": "waylay",
+    "map": "bind",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破",
+      "浸染接衝刺"
+    ],
+    "title": "B 執行：浸染 + 衝 B 後點",
+    "stand": {
+      "x": 0.193,
+      "y": 0.515
+    },
+    "targets": [
+      {
+        "x": 0.24,
+        "y": 0.27
+      }
+    ],
+    "description": "Blitz.gg 標題：「B Backsite Dash + Saturate Execute」\n浸染後點，衝刺到 B 後點。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay bind 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/bind"
+  },
+  {
+    "id": "waylay-breeze-01",
+    "agent": "waylay",
+    "map": "breeze",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "X",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "大招",
+      "突破"
+    ],
+    "title": "B 大招：B Main 聚合之道 + 衝刺",
+    "stand": {
+      "x": 0.154,
+      "y": 0.585
+    },
+    "targets": [
+      {
+        "x": 0.1,
+        "y": 0.42
+      }
+    ],
+    "description": "Blitz.gg 標題：「B Main Convergent Paths Dash」\nB Main 放大招後衝刺進點。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay breeze 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/breeze"
+  },
+  {
+    "id": "waylay-breeze-02",
+    "agent": "waylay",
+    "map": "breeze",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破",
+      "浸染接衝刺"
+    ],
+    "title": "A 進攻：A Main 浸染 + 光速",
+    "stand": {
+      "x": 0.763,
+      "y": 0.683
+    },
+    "targets": [
+      {
+        "x": 0.85,
+        "y": 0.55
+      }
+    ],
+    "description": "Blitz.gg 標題：「A Main Saturate and Lightspeed」\nA Main 浸染後光速衝進 A 點。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay breeze 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/breeze"
+  },
+  {
+    "id": "waylay-breeze-03",
+    "agent": "waylay",
+    "map": "breeze",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破"
+    ],
+    "title": "A 執行：光速衝 Pyramids",
+    "stand": {
+      "x": 0.8,
+      "y": 0.62
+    },
+    "targets": [
+      {
+        "x": 0.847,
+        "y": 0.469
+      }
+    ],
+    "description": "Blitz.gg 標題：「A Site Pyramid Lightspeed Execute」\n執行 A 時光速衝上 Pyramids（金字塔）。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay breeze 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/breeze/lineup/2806"
+  },
+  {
+    "id": "waylay-abyss-01",
+    "agent": "waylay",
+    "map": "abyss",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破"
+    ],
+    "title": "B 進攻：B Main 光速",
+    "stand": {
+      "x": 0.624,
+      "y": 0.861
+    },
+    "targets": [
+      {
+        "x": 0.45,
+        "y": 0.86
+      }
+    ],
+    "description": "Blitz.gg 標題：「B Main Light Speed Play」\n從 B Main 光速衝進 B 點。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay abyss 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/abyss/lineup/2762"
+  },
+  {
+    "id": "waylay-abyss-02",
+    "agent": "waylay",
+    "map": "abyss",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破",
+      "浸染接衝刺"
+    ],
+    "title": "B 執行：浸染後點 + 衝刺",
+    "stand": {
+      "x": 0.6,
+      "y": 0.86
+    },
+    "targets": [
+      {
+        "x": 0.34,
+        "y": 0.85
+      }
+    ],
+    "description": "Blitz.gg 標題：「B Backsite Saturate + Dash Execute」\n浸染丟 B 後點，衝刺跟進。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay abyss 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/abyss/lineup/2768"
+  },
+  {
+    "id": "waylay-corrode-01",
+    "agent": "waylay",
+    "map": "corrode",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "X",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "大招",
+      "突破"
+    ],
+    "title": "B 大招：B Main 聚合之道 + 光速",
+    "stand": {
+      "x": 0.579,
+      "y": 0.69
+    },
+    "targets": [
+      {
+        "x": 0.46,
+        "y": 0.68
+      }
+    ],
+    "description": "Blitz.gg 標題：「B Main Convergent Paths Lightspeed Play」\nB Main 放大招後光速衝進點。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay corrode 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/corrode"
+  },
+  {
+    "id": "waylay-corrode-02",
+    "agent": "waylay",
+    "map": "corrode",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "Q",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "只有標題",
+      "突破",
+      "浸染接衝刺"
+    ],
+    "title": "B 執行：Top B 浸染 + 衝刺",
+    "stand": {
+      "x": 0.56,
+      "y": 0.66
+    },
+    "targets": [
+      {
+        "x": 0.444,
+        "y": 0.69
+      }
+    ],
+    "description": "Blitz.gg 標題：「Top B Execute Saturate + Dash」\n從上方執行 B：浸染後衝刺。\n\n⚠ 只找到 Blitz.gg 上的點位標題（網站擋自動讀取，沒有步驟），站位與落點是依標題推估，請開原頁或影片確認後拖曳修正。\n來源：Blitz.gg Waylay corrode 點位列表（標題）https://blitz.gg/valorant/lineups/waylay/corrode"
+  },
+  {
+    "id": "waylay-abyss-03",
+    "agent": "waylay",
+    "map": "abyss",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "A 包後：從 A 據點 丟浸染到 A 點靠 A 塔樓那側",
+    "description": "下包後守包用。站在 A 據點（A Site），準心往上 60°，左鍵正常丟，反彈 1 次落在 A 點靠 A 塔樓（Tower）那側。\n難度：簡單 · 投擲距離約 10 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/abyss/a-tower-saturate-from-a-site",
+    "stand": {
+      "x": 0.484,
+      "y": 0.152
+    },
+    "targets": [
+      {
+        "x": 0.487,
+        "y": 0.209
+      }
+    ]
+  },
+  {
+    "id": "waylay-abyss-04",
+    "agent": "waylay",
+    "map": "abyss",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "A 包後：從 A 據點 丟浸染到 A 點靠 A 窄橋那側",
+    "description": "下包後守包用。站在 A 據點（A Site），準心往上 58°，左鍵正常丟，反彈 2 次落在 A 點靠 A 窄橋（Bridge）那側。\n難度：困難 · 投擲距離約 11 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/abyss/a-bridge-saturate-from-a-site-2",
+    "stand": {
+      "x": 0.484,
+      "y": 0.152
+    },
+    "targets": [
+      {
+        "x": 0.476,
+        "y": 0.089
+      }
+    ]
+  },
+  {
+    "id": "waylay-abyss-05",
+    "agent": "waylay",
+    "map": "abyss",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "B 包後：從 B 據點 丟浸染到 B 點靠 B 塔樓那側",
+    "description": "下包後守包用。站在 B 據點（B Site），準心往上 22°，左鍵正常丟，反彈 2 次落在 B 點靠 B 塔樓（Tower）那側。\n難度：困難 · 投擲距離約 6 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/abyss/b-tower-saturate-from-b-site",
+    "stand": {
+      "x": 0.405,
+      "y": 0.858
+    },
+    "targets": [
+      {
+        "x": 0.346,
+        "y": 0.836
+      }
+    ]
+  },
+  {
+    "id": "waylay-abyss-06",
+    "agent": "waylay",
+    "map": "abyss",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "B 包後：從 B 險徑 丟浸染到 B 點靠 B 塔樓那側",
+    "description": "下包後守包用。站在 B 險徑（B Danger），準心往上 30°，左鍵正常丟，反彈 2 次落在 B 點靠 B 塔樓（Tower）那側。\n難度：困難 · 投擲距離約 13 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/abyss/b-tower-saturate-from-b-danger",
+    "stand": {
+      "x": 0.557,
+      "y": 0.974
+    },
+    "targets": [
+      {
+        "x": 0.346,
+        "y": 0.836
+      }
+    ]
+  },
+  {
+    "id": "waylay-breeze-04",
+    "agent": "waylay",
+    "map": "breeze",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "A 包後：從 A 據點 丟浸染到 A 點預設包位",
+    "description": "下包後守包用。站在 A 據點（A Site），準心往上 47°，左鍵正常丟，反彈 2 次落在 A 點預設包位（Default）。\n難度：困難 · 投擲距離約 18 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/breeze/a-default-saturate-from-a-site-2",
+    "stand": {
+      "x": 0.943,
+      "y": 0.515
+    },
+    "targets": [
+      {
+        "x": 0.908,
+        "y": 0.495
+      }
+    ]
+  },
+  {
+    "id": "waylay-breeze-05",
+    "agent": "waylay",
+    "map": "breeze",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "A 包後：從 A 據點 丟浸染到 A 點靠 A 金字塔那側",
+    "description": "下包後守包用。站在 A 據點（A Site），準心往上 56°，左鍵正常丟，反彈 2 次落在 A 點靠 A 金字塔（Pyramids）那側。\n難度：困難 · 投擲距離約 17 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/breeze/a-pyramids-saturate-from-a-site",
+    "stand": {
+      "x": 0.908,
+      "y": 0.495
+    },
+    "targets": [
+      {
+        "x": 0.874,
+        "y": 0.481
+      }
+    ]
+  },
+  {
+    "id": "waylay-breeze-06",
+    "agent": "waylay",
+    "map": "breeze",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "B 包後：從 B 據點 丟浸染到 B 點靠 B 後方那側",
+    "description": "下包後守包用。站在 B 據點（B Site），準心往下 4°，左鍵正常丟，反彈 2 次落在 B 點靠 B 後方（Back）那側。\n難度：困難 · 投擲距離約 16 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/breeze/b-back-saturate-from-b-site-2",
+    "stand": {
+      "x": 0.07,
+      "y": 0.382
+    },
+    "targets": [
+      {
+        "x": 0.069,
+        "y": 0.34
+      }
+    ]
+  },
+  {
+    "id": "waylay-breeze-07",
+    "agent": "waylay",
+    "map": "breeze",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "B 包後：從 B 據點 丟浸染到 B 點靠 B 後方那側",
+    "description": "下包後守包用。站在 B 據點（B Site），準心往下 5°，左鍵正常丟，反彈 2 次落在 B 點靠 B 後方（Back）那側。\n難度：困難 · 投擲距離約 17 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/breeze/b-back-saturate-from-b-site-3",
+    "stand": {
+      "x": 0.07,
+      "y": 0.382
+    },
+    "targets": [
+      {
+        "x": 0.069,
+        "y": 0.34
+      }
+    ]
+  },
+  {
+    "id": "waylay-summit-01",
+    "agent": "waylay",
+    "map": "summit",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "B 包後：從 B 要道 丟浸染到 B 點靠 B 要道那側",
+    "description": "下包後守包用。站在 B 要道（B Main），準心往下 3°，左鍵正常丟，反彈 2 次落在 B 點靠 B 要道（Main）那側。\n難度：困難 · 投擲距離約 23 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/summit/b-main-saturate-from-b-main",
+    "stand": {
+      "x": 0.186,
+      "y": 0.491
+    },
+    "targets": [
+      {
+        "x": 0.17,
+        "y": 0.422
+      }
+    ]
+  },
+  {
+    "id": "waylay-ascent-07",
+    "agent": "waylay",
+    "map": "ascent",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "A 包後：從 A 據點 丟浸染到 A 點預設包位",
+    "description": "下包後守包用。站在 A 據點（A Site），準心往下 3°，左鍵正常丟，反彈 1 次落在 A 點預設包位（Default）。\n難度：簡單 · 投擲距離約 8 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/ascent/a-default-saturate-from-a-site",
+    "stand": {
+      "x": 0.385,
+      "y": 0.163
+    },
+    "targets": [
+      {
+        "x": 0.35,
+        "y": 0.143
+      }
+    ]
+  },
+  {
+    "id": "waylay-ascent-08",
+    "agent": "waylay",
+    "map": "ascent",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "A 包後：從 A 高臺 丟浸染到 A 點靠 A 高臺那側",
+    "description": "下包後守包用。站在 A 高臺（A Rafters），準心往下 8°，左鍵正常丟，反彈 2 次落在 A 點靠 A 高臺（Rafters）那側。\n難度：困難 · 投擲距離約 21 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/ascent/a-rafters-saturate-from-a-rafters-2",
+    "stand": {
+      "x": 0.239,
+      "y": 0.144
+    },
+    "targets": [
+      {
+        "x": 0.289,
+        "y": 0.144
+      }
+    ]
+  },
+  {
+    "id": "waylay-ascent-09",
+    "agent": "waylay",
+    "map": "ascent",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "A 包後：從 A 據點 丟浸染到 A 點靠 A 樹那側",
+    "description": "下包後守包用。站在 A 據點（A Site），準心往上 3°，左鍵正常丟，反彈 2 次落在 A 點靠 A 樹（Tree）那側。\n難度：困難 · 投擲距離約 8 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/ascent/a-tree-saturate-from-a-site",
+    "stand": {
+      "x": 0.35,
+      "y": 0.143
+    },
+    "targets": [
+      {
+        "x": 0.376,
+        "y": 0.227
+      }
+    ]
+  },
+  {
+    "id": "waylay-ascent-10",
+    "agent": "waylay",
+    "map": "ascent",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "B 包後：從 B 要道 丟浸染到 B 點預設包位",
+    "description": "下包後守包用。站在 B 要道（B Main），準心往下 11°，左鍵正常丟，反彈 1 次落在 B 點預設包位（Default）。\n難度：簡單 · 投擲距離約 17 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/ascent/b-default-saturate-from-b-main",
+    "stand": {
+      "x": 0.405,
+      "y": 0.712
+    },
+    "targets": [
+      {
+        "x": 0.286,
+        "y": 0.737
+      }
+    ]
+  },
+  {
+    "id": "waylay-ascent-11",
+    "agent": "waylay",
+    "map": "ascent",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "B 包後：從 B 船屋 丟浸染到 B 點靠 B 船屋那側",
+    "description": "下包後守包用。站在 B 船屋（B Boat House），準心往上 24°，左鍵正常丟，反彈 2 次落在 B 點靠 B 船屋（Boat House）那側。\n難度：困難 · 投擲距離約 10 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/ascent/b-boat-house-saturate-from-b-boat-house-2",
+    "stand": {
+      "x": 0.271,
+      "y": 0.887
+    },
+    "targets": [
+      {
+        "x": 0.278,
+        "y": 0.82
+      }
+    ]
+  },
+  {
+    "id": "waylay-haven-06",
+    "agent": "waylay",
+    "map": "haven",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "A 包後：從 A 據點 丟浸染到 A 點預設包位",
+    "description": "下包後守包用。站在 A 據點（A Site），準心往上 30°，左鍵正常丟，反彈 1 次落在 A 點預設包位（Default）。\n難度：簡單 · 投擲距離約 9 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/haven/a-default-saturate-from-a-site-2",
+    "stand": {
+      "x": 0.437,
+      "y": 0.19
+    },
+    "targets": [
+      {
+        "x": 0.402,
+        "y": 0.17
+      }
+    ]
+  },
+  {
+    "id": "waylay-haven-07",
+    "agent": "waylay",
+    "map": "haven",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "A 包後：從 A 據點 丟浸染到 A 點靠 A 塔樓那側",
+    "description": "下包後守包用。站在 A 據點（A Site），準心往下 6°，左鍵正常丟，反彈 1 次落在 A 點靠 A 塔樓（Tower）那側。\n難度：簡單 · 投擲距離約 6 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/haven/a-tower-saturate-from-a-site",
+    "stand": {
+      "x": 0.402,
+      "y": 0.17
+    },
+    "targets": [
+      {
+        "x": 0.35,
+        "y": 0.153
+      }
+    ]
+  },
+  {
+    "id": "waylay-haven-08",
+    "agent": "waylay",
+    "map": "haven",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "C",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "C 包後：從 C 據點 丟浸染到 C 點預設包位",
+    "description": "下包後守包用。站在 C 據點（C Site），準心往下 6°，左鍵正常丟，反彈 1 次落在 C 點預設包位（Default）。\n難度：簡單 · 投擲距離約 17 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/haven/c-default-saturate-from-c-site",
+    "stand": {
+      "x": 0.453,
+      "y": 0.841
+    },
+    "targets": [
+      {
+        "x": 0.418,
+        "y": 0.821
+      }
+    ]
+  },
+  {
+    "id": "waylay-haven-09",
+    "agent": "waylay",
+    "map": "haven",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "C",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "C 包後：從 C 掩蔽處 丟浸染到 C 點靠 C 窗口那側",
+    "description": "下包後守包用。站在 C 掩蔽處（C Cubby），準心往下 10°，左鍵正常丟，反彈 2 次落在 C 點靠 C 窗口（Window）那側。\n難度：困難 · 投擲距離約 24 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/haven/c-window-saturate-from-c-cubby",
+    "stand": {
+      "x": 0.601,
+      "y": 0.802
+    },
+    "targets": [
+      {
+        "x": 0.419,
+        "y": 0.724
+      }
+    ]
+  },
+  {
+    "id": "waylay-split-05",
+    "agent": "waylay",
+    "map": "split",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "A 包後：從 A 後方 丟浸染到 A 點預設包位",
+    "description": "下包後守包用。站在 A 後方（A Back），準心往下 3°，左鍵正常丟，反彈 2 次落在 A 點預設包位（Default）。\n難度：困難 · 投擲距離約 36 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/split/a-default-saturate-from-a-back",
+    "stand": {
+      "x": 0.229,
+      "y": 0.125
+    },
+    "targets": [
+      {
+        "x": 0.315,
+        "y": 0.184
+      }
+    ]
+  },
+  {
+    "id": "waylay-split-06",
+    "agent": "waylay",
+    "map": "split",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "A 包後：從 A 據點 丟浸染到 A 點靠 A 後方那側",
+    "description": "下包後守包用。站在 A 據點（A Site），準心往上 10°，左鍵正常丟，反彈 2 次落在 A 點靠 A 後方（Back）那側。\n難度：困難 · 投擲距離約 23 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/split/a-back-saturate-from-a-site",
+    "stand": {
+      "x": 0.315,
+      "y": 0.184
+    },
+    "targets": [
+      {
+        "x": 0.268,
+        "y": 0.152
+      }
+    ]
+  },
+  {
+    "id": "waylay-split-07",
+    "agent": "waylay",
+    "map": "split",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "B 包後：從 B 據點 丟浸染到 B 點預設包位",
+    "description": "下包後守包用。站在 B 據點（B Site），準心往下 10°，左鍵正常丟，反彈 1 次落在 B 點預設包位（Default）。\n難度：簡單 · 投擲距離約 23 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/split/b-default-saturate-from-b-site",
+    "stand": {
+      "x": 0.389,
+      "y": 0.887
+    },
+    "targets": [
+      {
+        "x": 0.354,
+        "y": 0.867
+      }
+    ]
+  },
+  {
+    "id": "waylay-split-08",
+    "agent": "waylay",
+    "map": "split",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "B 包後：從 B 據點 丟浸染到 B 點靠 B 高臺那側",
+    "description": "下包後守包用。站在 B 據點（B Site），準心往下 4°，左鍵正常丟，反彈 2 次落在 B 點靠 B 高臺（Rafters）那側。\n難度：困難 · 投擲距離約 23 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/split/b-rafters-saturate-from-b-site",
+    "stand": {
+      "x": 0.354,
+      "y": 0.867
+    },
+    "targets": [
+      {
+        "x": 0.362,
+        "y": 0.801
+      }
+    ]
+  },
+  {
+    "id": "waylay-pearl-06",
+    "agent": "waylay",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "A 包後：從 A 掩蔽處 丟浸染到 A 點靠 A 要道那側",
+    "description": "下包後守包用。站在 A 掩蔽處（A Dugout），準心往下 10°，左鍵正常丟，反彈 1 次落在 A 點靠 A 要道（Main）那側。\n難度：簡單 · 投擲距離約 11 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/pearl/a-main-saturate-from-a-dugout",
+    "stand": {
+      "x": 0.937,
+      "y": 0.319
+    },
+    "targets": [
+      {
+        "x": 0.84,
+        "y": 0.41
+      }
+    ]
+  },
+  {
+    "id": "waylay-pearl-07",
+    "agent": "waylay",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "A 包後：從 中路 連通道 丟浸染到 A 點預設包位",
+    "description": "下包後守包用。站在 中路 連通道（Mid Connector），準心往下 11°，左鍵正常丟，反彈 1 次落在 A 點預設包位（Default）。\n難度：中等 · 投擲距離約 25 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/pearl/a-default-saturate-from-mid-connector",
+    "stand": {
+      "x": 0.621,
+      "y": 0.444
+    },
+    "targets": [
+      {
+        "x": 0.915,
+        "y": 0.4
+      }
+    ]
+  },
+  {
+    "id": "waylay-pearl-08",
+    "agent": "waylay",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "B 包後：從 B 資訊室 丟浸染到 B 點靠 B 資訊室那側",
+    "description": "下包後守包用。站在 B 資訊室（B Screen），準心往下 10°，左鍵正常丟，反彈 1 次落在 B 點靠 B 資訊室（Screen）那側。\n難度：簡單 · 投擲距離約 14 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/pearl/b-screen-saturate-from-b-screen",
+    "stand": {
+      "x": 0.09,
+      "y": 0.428
+    },
+    "targets": [
+      {
+        "x": 0.166,
+        "y": 0.444
+      }
+    ]
+  },
+  {
+    "id": "waylay-pearl-09",
+    "agent": "waylay",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "B 包後：從 B 資訊室 丟浸染到 B 點預設包位",
+    "description": "下包後守包用。站在 B 資訊室（B Screen），準心往上 40°，左鍵正常丟，反彈 1 次落在 B 點預設包位（Default）。\n難度：簡單 · 投擲距離約 14 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/pearl/b-default-saturate-from-b-screen",
+    "stand": {
+      "x": 0.09,
+      "y": 0.428
+    },
+    "targets": [
+      {
+        "x": 0.258,
+        "y": 0.464
+      }
+    ]
+  },
+  {
+    "id": "waylay-fracture-07",
+    "agent": "waylay",
+    "map": "fracture",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "A 包後：從 A 雷達盤 丟浸染到 A 點預設包位",
+    "description": "下包後守包用。站在 A 雷達盤（A Dish），準心往上 46°，左鍵正常丟，反彈 1 次落在 A 點預設包位（Default）。\n難度：中等 · 投擲距離約 36 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/fracture/a-default-saturate-from-a-dish",
+    "stand": {
+      "x": 0.666,
+      "y": 0.275
+    },
+    "targets": [
+      {
+        "x": 0.82,
+        "y": 0.522
+      }
+    ]
+  },
+  {
+    "id": "waylay-fracture-08",
+    "agent": "waylay",
+    "map": "fracture",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "A 包後：從 A 據點 丟浸染到 A 點靠 A 高低差那側",
+    "description": "下包後守包用。站在 A 據點（A Site），準心往上 24°，左鍵正常丟，反彈 2 次落在 A 點靠 A 高低差（Drop）那側。\n難度：困難 · 投擲距離約 6 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/fracture/a-drop-saturate-from-a-site",
+    "stand": {
+      "x": 0.82,
+      "y": 0.522
+    },
+    "targets": [
+      {
+        "x": 0.796,
+        "y": 0.471
+      }
+    ]
+  },
+  {
+    "id": "waylay-fracture-09",
+    "agent": "waylay",
+    "map": "fracture",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "B 包後：從 B 據點 丟浸染到 B 點靠 B 塔樓那側",
+    "description": "下包後守包用。站在 B 據點（B Site），準心往上 32°，左鍵正常丟，反彈 2 次落在 B 點靠 B 塔樓（Tower）那側。\n難度：困難 · 投擲距離約 9 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/fracture/b-tower-saturate-from-b-site",
+    "stand": {
+      "x": 0.094,
+      "y": 0.518
+    },
+    "targets": [
+      {
+        "x": 0.108,
+        "y": 0.476
+      }
+    ]
+  },
+  {
+    "id": "waylay-fracture-10",
+    "agent": "waylay",
+    "map": "fracture",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "B 包後：從 B 據點 丟浸染到 B 點靠 B 要道那側",
+    "description": "下包後守包用。站在 B 據點（B Site），準心往上 54°，左鍵正常丟，反彈 2 次落在 B 點靠 B 要道（Main）那側。\n難度：困難 · 投擲距離約 6 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/fracture/b-main-saturate-from-b-site-2",
+    "stand": {
+      "x": 0.094,
+      "y": 0.518
+    },
+    "targets": [
+      {
+        "x": 0.119,
+        "y": 0.613
+      }
+    ]
+  },
+  {
+    "id": "waylay-lotus-06",
+    "agent": "waylay",
+    "map": "lotus",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "A 包後：從 A 高低差 丟浸染到 A 點預設包位",
+    "description": "下包後守包用。站在 A 高低差（A Drop），準心往上 33°，左鍵正常丟，反彈 1 次落在 A 點預設包位（Default）。\n難度：簡單 · 投擲距離約 22 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/lotus/a-default-saturate-from-a-drop",
+    "stand": {
+      "x": 0.894,
+      "y": 0.233
+    },
+    "targets": [
+      {
+        "x": 0.855,
+        "y": 0.361
+      }
+    ]
+  },
+  {
+    "id": "waylay-lotus-07",
+    "agent": "waylay",
+    "map": "lotus",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "A 包後：從 A 據點 丟浸染到 A 點靠 A 小屋那側",
+    "description": "下包後守包用。站在 A 據點（A Site），準心往上 8°，左鍵正常丟，反彈 1 次落在 A 點靠 A 小屋（Hut）那側。\n難度：中等 · 投擲距離約 11 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/lotus/a-hut-saturate-from-a-site",
+    "stand": {
+      "x": 0.89,
+      "y": 0.381
+    },
+    "targets": [
+      {
+        "x": 0.855,
+        "y": 0.354
+      }
+    ]
+  },
+  {
+    "id": "waylay-lotus-08",
+    "agent": "waylay",
+    "map": "lotus",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "B 包後：從 B 據點 丟浸染到 B 點靠 B 高處那側",
+    "description": "下包後守包用。站在 B 據點（B Site），準心往上 44°，左鍵正常丟，反彈 2 次落在 B 點靠 B 高處（Upper）那側。\n難度：困難 · 投擲距離約 9 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/lotus/b-upper-saturate-from-b-site-3",
+    "stand": {
+      "x": 0.503,
+      "y": 0.459
+    },
+    "targets": [
+      {
+        "x": 0.537,
+        "y": 0.407
+      }
+    ]
+  },
+  {
+    "id": "waylay-sunset-05",
+    "agent": "waylay",
+    "map": "sunset",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "A 包後：從 A 小徑 丟浸染到 A 點預設包位",
+    "description": "下包後守包用。站在 A 小徑（A Link），準心往下 6°，左鍵正常丟，反彈 1 次落在 A 點預設包位（Default）。\n難度：簡單 · 投擲距離約 18 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/sunset/a-default-saturate-from-a-link",
+    "stand": {
+      "x": 0.734,
+      "y": 0.344
+    },
+    "targets": [
+      {
+        "x": 0.75,
+        "y": 0.438
+      }
+    ]
+  },
+  {
+    "id": "waylay-sunset-06",
+    "agent": "waylay",
+    "map": "sunset",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "A 包後：從 A 小徑 丟浸染到 A 點靠 A 小徑那側",
+    "description": "下包後守包用。站在 A 小徑（A Link），準心往上 36°，左鍵正常丟，反彈 2 次落在 A 點靠 A 小徑（Link）那側。\n難度：困難 · 投擲距離約 8 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/sunset/a-link-saturate-from-a-link",
+    "stand": {
+      "x": 0.734,
+      "y": 0.344
+    },
+    "targets": [
+      {
+        "x": 0.741,
+        "y": 0.386
+      }
+    ]
+  },
+  {
+    "id": "waylay-sunset-07",
+    "agent": "waylay",
+    "map": "sunset",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "B 包後：從 B 據點 丟浸染到 B 點靠 B 市場那側",
+    "description": "下包後守包用。站在 B 據點（B Site），準心往 0°（水平），左鍵正常丟，反彈 2 次落在 B 點靠 B 市場（Market）那側。\n難度：困難 · 投擲距離約 35 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/sunset/b-market-saturate-from-b-site",
+    "stand": {
+      "x": 0.044,
+      "y": 0.562
+    },
+    "targets": [
+      {
+        "x": 0.149,
+        "y": 0.545
+      }
+    ]
+  },
+  {
+    "id": "waylay-corrode-03",
+    "agent": "waylay",
+    "map": "corrode",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "A 包後：從 A 彎道 丟浸染到 A 點靠 A 彎道那側",
+    "description": "下包後守包用。站在 A 彎道（A Elbow），準心往上 58°，左鍵正常丟，反彈 2 次落在 A 點靠 A 彎道（Elbow）那側。\n難度：困難\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/corrode/a-elbow-saturate-from-a-elbow",
+    "stand": {
+      "x": 0.381,
+      "y": 0.109
+    },
+    "targets": [
+      {
+        "x": 0.389,
+        "y": 0.176
+      }
+    ]
+  },
+  {
+    "id": "waylay-corrode-04",
+    "agent": "waylay",
+    "map": "corrode",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "A 包後：從 A 庭院 丟浸染到 A 點預設包位",
+    "description": "下包後守包用。站在 A 庭院（A Yard），準心往上 22°，左鍵正常丟，反彈 1 次落在 A 點預設包位（Default）。\n難度：簡單 · 投擲距離約 17 m\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/corrode/a-default-saturate-from-a-yard",
+    "stand": {
+      "x": 0.47,
+      "y": 0.197
+    },
+    "targets": [
+      {
+        "x": 0.398,
+        "y": 0.258
+      }
+    ]
+  },
+  {
+    "id": "waylay-corrode-05",
+    "agent": "waylay",
+    "map": "corrode",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "B 包後：從 B 彎道 丟浸染到 B 點預設包位",
+    "description": "下包後守包用。站在 B 彎道（B Elbow），準心往下 9°，左鍵正常丟，反彈 2 次落在 B 點預設包位（Default）。\n難度：困難\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/corrode/b-default-saturate-from-b-elbow",
+    "stand": {
+      "x": 0.321,
+      "y": 0.891
+    },
+    "targets": [
+      {
+        "x": 0.444,
+        "y": 0.69
+      }
+    ]
+  },
+  {
+    "id": "waylay-corrode-06",
+    "agent": "waylay",
+    "map": "corrode",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "side": "attack",
+    "ability": "C",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "包後"
+    ],
+    "patch": "13.10",
+    "title": "B 包後：從 B 塔樓 丟浸染到 B 點靠 B 塔樓那側",
+    "description": "下包後守包用。站在 B 塔樓（B Tower），準心往下 6°，左鍵正常丟，反彈 2 次落在 B 點靠 B 塔樓（Tower）那側。\n難度：困難\n\n⚠ 站位只知道區域，精確位置要看 metabot 原頁的站位/瞄準截圖；落點已依區域名稱放置，反彈點沒有標。\n來源：metabot.gg（Patch 13.10）https://metabot.gg/en/valorant/agent/Waylay/lineups/corrode/b-tower-saturate-from-b-tower",
+    "stand": {
+      "x": 0.321,
+      "y": 0.746
+    },
+    "targets": [
+      {
+        "x": 0.376,
+        "y": 0.721
+      }
+    ]
   }
 ]
