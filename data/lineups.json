@@ -20,7 +20,16 @@
         "end": 20
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-01-v1.webp",
+        "caption": "瞄準畫面（推估時間點，YouTube Shorts 0:15）"
+      },
+      {
+        "src": "screenshots/lotus-draft-01-v2.webp",
+        "caption": "落點／效果（YouTube Shorts 0:24）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -69,7 +78,16 @@
         "end": 12
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-02-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:45）"
+      },
+      {
+        "src": "screenshots/lotus-draft-02-v2.webp",
+        "caption": "落點／效果（影片 0:51）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -103,7 +121,16 @@
         "end": 178
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-03-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:52）"
+      },
+      {
+        "src": "screenshots/lotus-draft-03-v2.webp",
+        "caption": "落點／效果（影片 2:56）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -132,7 +159,16 @@
         "end": 26
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-04-v1.webp",
+        "caption": "瞄準畫面（推估時間點，YouTube Shorts 0:17）"
+      },
+      {
+        "src": "screenshots/lotus-draft-04-v2.webp",
+        "caption": "落點／效果（YouTube Shorts 0:23）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -188,7 +224,16 @@
         "end": 10
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-06-v1.webp",
+        "caption": "瞄準畫面（推估時間點，YouTube Shorts 0:03）"
+      },
+      {
+        "src": "screenshots/lotus-draft-06-v2.webp",
+        "caption": "落點／效果（YouTube Shorts 0:08）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -222,7 +267,16 @@
         "end": 22
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-07-v1.webp",
+        "caption": "瞄準畫面（推估時間點，YouTube Shorts 0:17）"
+      },
+      {
+        "src": "screenshots/lotus-draft-07-v2.webp",
+        "caption": "落點／效果（YouTube Shorts 0:23）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -310,7 +364,16 @@
         "end": 205
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-10-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:19）"
+      },
+      {
+        "src": "screenshots/lotus-draft-10-v2.webp",
+        "caption": "落點／效果（影片 3:23）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "attack",
@@ -430,7 +493,16 @@
         "end": 223
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-14-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:15）"
+      },
+      {
+        "src": "screenshots/lotus-draft-14-v2.webp",
+        "caption": "落點／效果（影片 0:19）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "attack",
@@ -514,7 +586,20 @@
         "end": 249
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-17-1.webp",
+        "caption": "圖 1（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/lotus-draft-17-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/lotus-draft-17-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -553,7 +638,24 @@
         "end": 28
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-18-1.webp",
+        "caption": "圖 1（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/lotus-draft-18-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/lotus-draft-18-3.webp",
+        "caption": "圖 3"
+      },
+      {
+        "src": "screenshots/lotus-draft-18-4.webp",
+        "caption": "圖 4"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -581,7 +683,20 @@
     "agent": "deadlock",
     "map": "lotus",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-19-1.webp",
+        "caption": "圖 1（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/lotus-draft-19-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/lotus-draft-19-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -609,7 +724,20 @@
     "agent": "deadlock",
     "map": "lotus",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-20-1.webp",
+        "caption": "圖 1（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/lotus-draft-20-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/lotus-draft-20-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -656,13 +784,43 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-21-1.webp",
+        "caption": "圖 1（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/lotus-draft-21-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/lotus-draft-21-3.webp",
+        "caption": "圖 3"
+      },
+      {
+        "src": "screenshots/lotus-draft-21-4.webp",
+        "caption": "圖 4"
+      },
+      {
+        "src": "screenshots/lotus-draft-21-5.webp",
+        "caption": "圖 5"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
     "agent": "deadlock",
     "map": "lotus",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-22-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:05）"
+      },
+      {
+        "src": "screenshots/lotus-draft-22-v2.webp",
+        "caption": "落點／效果（影片 0:11）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "id": "lotus-draft-22",
     "ability": "Q",
@@ -707,7 +865,16 @@
   {
     "agent": "deadlock",
     "map": "lotus",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-23-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:25）"
+      },
+      {
+        "src": "screenshots/lotus-draft-23-v2.webp",
+        "caption": "落點／效果（影片 0:29）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "id": "lotus-draft-23",
     "ability": "Q",
@@ -753,7 +920,16 @@
   {
     "agent": "deadlock",
     "map": "lotus",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-24-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:33）"
+      },
+      {
+        "src": "screenshots/lotus-draft-24-v2.webp",
+        "caption": "落點／效果（影片 0:37）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "id": "lotus-draft-24",
     "ability": "Q",
@@ -794,7 +970,16 @@
   {
     "agent": "deadlock",
     "map": "lotus",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-25-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:57）"
+      },
+      {
+        "src": "screenshots/lotus-draft-25-v2.webp",
+        "caption": "落點／效果（影片 1:03）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "id": "lotus-draft-25",
     "ability": "Q",
@@ -825,7 +1010,16 @@
     "id": "lotus-draft-26",
     "agent": "deadlock",
     "map": "lotus",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-26-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:18）"
+      },
+      {
+        "src": "screenshots/lotus-draft-26-v2.webp",
+        "caption": "落點／效果（影片 0:25）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -859,7 +1053,16 @@
     "id": "lotus-draft-27",
     "agent": "deadlock",
     "map": "lotus",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-27-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:11）"
+      },
+      {
+        "src": "screenshots/lotus-draft-27-v2.webp",
+        "caption": "落點／效果（影片 1:16）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -893,7 +1096,16 @@
     "id": "lotus-draft-28",
     "agent": "deadlock",
     "map": "lotus",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-28-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:39）"
+      },
+      {
+        "src": "screenshots/lotus-draft-28-v2.webp",
+        "caption": "落點／效果（影片 1:43）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -926,7 +1138,16 @@
     "id": "lotus-draft-29",
     "agent": "deadlock",
     "map": "lotus",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-29-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:36）"
+      },
+      {
+        "src": "screenshots/lotus-draft-29-v2.webp",
+        "caption": "落點／效果（影片 2:41）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -959,7 +1180,16 @@
     "id": "lotus-draft-30",
     "agent": "deadlock",
     "map": "lotus",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-30-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:08）"
+      },
+      {
+        "src": "screenshots/lotus-draft-30-v2.webp",
+        "caption": "落點／效果（影片 3:14）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -992,7 +1222,16 @@
     "id": "lotus-draft-31",
     "agent": "deadlock",
     "map": "lotus",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-31-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:19）"
+      },
+      {
+        "src": "screenshots/lotus-draft-31-v2.webp",
+        "caption": "落點／效果（影片 3:23）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "attack",
@@ -1021,7 +1260,16 @@
     "id": "lotus-draft-32",
     "agent": "deadlock",
     "map": "lotus",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-32-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:28）"
+      },
+      {
+        "src": "screenshots/lotus-draft-32-v2.webp",
+        "caption": "落點／效果（影片 3:32）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -1055,7 +1303,16 @@
     "id": "lotus-draft-33",
     "agent": "deadlock",
     "map": "lotus",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-33-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 4:16）"
+      },
+      {
+        "src": "screenshots/lotus-draft-33-v2.webp",
+        "caption": "落點／效果（影片 4:22）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -1089,7 +1346,16 @@
     "id": "lotus-draft-34",
     "agent": "deadlock",
     "map": "lotus",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-34-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 4:32）"
+      },
+      {
+        "src": "screenshots/lotus-draft-34-v2.webp",
+        "caption": "落點／效果（影片 4:38）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -1129,7 +1395,16 @@
     "id": "lotus-draft-35",
     "agent": "deadlock",
     "map": "lotus",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-35-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 4:46）"
+      },
+      {
+        "src": "screenshots/lotus-draft-35-v2.webp",
+        "caption": "落點／效果（影片 4:52）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -1164,7 +1439,20 @@
     "agent": "deadlock",
     "map": "summit",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/summit-draft-01-1.webp",
+        "caption": "圖 1（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/summit-draft-01-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/summit-draft-01-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -1191,7 +1479,40 @@
     "agent": "deadlock",
     "map": "summit",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/summit-draft-02-1.webp",
+        "caption": "整套佈置總覽（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/summit-draft-02-2.webp",
+        "caption": "佈置步驟圖 1"
+      },
+      {
+        "src": "screenshots/summit-draft-02-3.webp",
+        "caption": "佈置步驟圖 2"
+      },
+      {
+        "src": "screenshots/summit-draft-02-4.webp",
+        "caption": "佈置步驟圖 3"
+      },
+      {
+        "src": "screenshots/summit-draft-02-5.webp",
+        "caption": "佈置步驟圖 4"
+      },
+      {
+        "src": "screenshots/summit-draft-02-6.webp",
+        "caption": "佈置步驟圖 5"
+      },
+      {
+        "src": "screenshots/summit-draft-02-7.webp",
+        "caption": "佈置步驟圖 6"
+      },
+      {
+        "src": "screenshots/summit-draft-02-8.webp",
+        "caption": "佈置步驟圖 7"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -1213,7 +1534,40 @@
     "agent": "deadlock",
     "map": "summit",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/summit-draft-03-1.webp",
+        "caption": "整套佈置總覽（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/summit-draft-03-2.webp",
+        "caption": "佈置步驟圖 1"
+      },
+      {
+        "src": "screenshots/summit-draft-03-3.webp",
+        "caption": "佈置步驟圖 2"
+      },
+      {
+        "src": "screenshots/summit-draft-03-4.webp",
+        "caption": "佈置步驟圖 3"
+      },
+      {
+        "src": "screenshots/summit-draft-03-5.webp",
+        "caption": "佈置步驟圖 4"
+      },
+      {
+        "src": "screenshots/summit-draft-03-6.webp",
+        "caption": "佈置步驟圖 5"
+      },
+      {
+        "src": "screenshots/summit-draft-03-7.webp",
+        "caption": "佈置步驟圖 6"
+      },
+      {
+        "src": "screenshots/summit-draft-03-8.webp",
+        "caption": "佈置步驟圖 7"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -1235,7 +1589,40 @@
     "agent": "deadlock",
     "map": "summit",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/summit-draft-04-1.webp",
+        "caption": "整套佈置總覽（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/summit-draft-04-2.webp",
+        "caption": "佈置步驟圖 1"
+      },
+      {
+        "src": "screenshots/summit-draft-04-3.webp",
+        "caption": "佈置步驟圖 2"
+      },
+      {
+        "src": "screenshots/summit-draft-04-4.webp",
+        "caption": "佈置步驟圖 3"
+      },
+      {
+        "src": "screenshots/summit-draft-04-5.webp",
+        "caption": "佈置步驟圖 4"
+      },
+      {
+        "src": "screenshots/summit-draft-04-6.webp",
+        "caption": "佈置步驟圖 5"
+      },
+      {
+        "src": "screenshots/summit-draft-04-7.webp",
+        "caption": "佈置步驟圖 6"
+      },
+      {
+        "src": "screenshots/summit-draft-04-8.webp",
+        "caption": "佈置步驟圖 7"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -1262,7 +1649,20 @@
     "agent": "deadlock",
     "map": "summit",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/summit-draft-05-1.webp",
+        "caption": "圖 1（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/summit-draft-05-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/summit-draft-05-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -1289,7 +1689,16 @@
     "agent": "deadlock",
     "map": "summit",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/summit-draft-06-1.webp",
+        "caption": "圖 1（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/summit-draft-06-2.webp",
+        "caption": "圖 2"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -1316,7 +1725,32 @@
     "agent": "deadlock",
     "map": "summit",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/summit-draft-07-1.webp",
+        "caption": "整套佈置總覽（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/summit-draft-07-2.webp",
+        "caption": "佈置步驟圖 1"
+      },
+      {
+        "src": "screenshots/summit-draft-07-3.webp",
+        "caption": "佈置步驟圖 2"
+      },
+      {
+        "src": "screenshots/summit-draft-07-4.webp",
+        "caption": "佈置步驟圖 3"
+      },
+      {
+        "src": "screenshots/summit-draft-07-5.webp",
+        "caption": "佈置步驟圖 4"
+      },
+      {
+        "src": "screenshots/summit-draft-07-6.webp",
+        "caption": "佈置步驟圖 5"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -1343,7 +1777,16 @@
     "agent": "deadlock",
     "map": "summit",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/summit-draft-08-1.webp",
+        "caption": "圖 1（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/summit-draft-08-2.webp",
+        "caption": "圖 2"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -1365,7 +1808,20 @@
     "agent": "deadlock",
     "map": "summit",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/summit-draft-09-1.webp",
+        "caption": "圖 1（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/summit-draft-09-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/summit-draft-09-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -1393,7 +1849,28 @@
     "agent": "deadlock",
     "map": "summit",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/summit-draft-10-1.webp",
+        "caption": "圖 1（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/summit-draft-10-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/summit-draft-10-3.webp",
+        "caption": "圖 3"
+      },
+      {
+        "src": "screenshots/summit-draft-10-4.webp",
+        "caption": "圖 4"
+      },
+      {
+        "src": "screenshots/summit-draft-10-5.webp",
+        "caption": "圖 5"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "defense",
@@ -1421,7 +1898,20 @@
     "agent": "deadlock",
     "map": "summit",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/summit-draft-11-1.webp",
+        "caption": "圖 1（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/summit-draft-11-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/summit-draft-11-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -1449,7 +1939,32 @@
     "agent": "deadlock",
     "map": "summit",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/summit-draft-12-1.webp",
+        "caption": "圖 1（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/summit-draft-12-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/summit-draft-12-3.webp",
+        "caption": "圖 3"
+      },
+      {
+        "src": "screenshots/summit-draft-12-4.webp",
+        "caption": "圖 4"
+      },
+      {
+        "src": "screenshots/summit-draft-12-5.webp",
+        "caption": "圖 5"
+      },
+      {
+        "src": "screenshots/summit-draft-12-6.webp",
+        "caption": "圖 6"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -1505,7 +2020,16 @@
         "end": 44
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/lotus-draft-36-v1.webp",
+        "caption": "瞄準畫面（推估時間點，YouTube Shorts 0:35）"
+      },
+      {
+        "src": "screenshots/lotus-draft-36-v2.webp",
+        "caption": "落點／效果（YouTube Shorts 0:42）"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -1532,7 +2056,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-2469-1.webp",
+        "caption": "圖 1：Go to the middle of this door as shown in the picture（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-2469-2.webp",
+        "caption": "圖 2：Line up ur crosshair with this star as shown in the picture"
+      },
+      {
+        "src": "screenshots/ascent-lv-2469-3.webp",
+        "caption": "圖 3：Regular throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -1558,7 +2095,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-7966-1.webp",
+        "caption": "圖 1：Stand here (pic 1)（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-7966-2.webp",
+        "caption": "圖 2：Aim same (pic 2)"
+      },
+      {
+        "src": "screenshots/ascent-lv-7966-3.webp",
+        "caption": "圖 3：Throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -1586,7 +2136,24 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-5427-1.webp",
+        "caption": "圖 1：2. Plant spike and go to the point as shown in the picture（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-5427-2.webp",
+        "caption": "圖 2：Wait >:)"
+      },
+      {
+        "src": "screenshots/ascent-lv-5427-3.webp",
+        "caption": "圖 3"
+      },
+      {
+        "src": "screenshots/ascent-lv-5427-4.webp",
+        "caption": "圖 4"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -1614,7 +2181,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-8009-1.webp",
+        "caption": "圖 1：2. You can see it in the picture（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-8009-2.webp",
+        "caption": "圖 2：Perfect for stopping the enemy planter"
+      },
+      {
+        "src": "screenshots/ascent-lv-8009-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -1642,7 +2222,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-5439-1.webp",
+        "caption": "圖 1：Everything is clear in the pictures <3（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-5439-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/ascent-lv-5439-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -1668,7 +2261,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-4716-1.webp",
+        "caption": "圖 1：Stand here inside B main（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-4716-2.webp",
+        "caption": "圖 2：Aim at this spot in the window"
+      },
+      {
+        "src": "screenshots/ascent-lv-4716-3.webp",
+        "caption": "圖 3：Throw and it lands here"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -1696,7 +2302,24 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-7045-1.webp",
+        "caption": "圖 1：Stand in this corner（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-7045-2.webp",
+        "caption": "圖 2：Aim your crosshair anywhere in between the yellow line (as shown)"
+      },
+      {
+        "src": "screenshots/ascent-lv-7045-3.webp",
+        "caption": "圖 3：Activate Ult (no need to move crosshair)"
+      },
+      {
+        "src": "screenshots/ascent-lv-7045-4.webp",
+        "caption": "圖 4：Profit :)"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -1722,7 +2345,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-4724-1.webp",
+        "caption": "圖 1：Stand here on A Site（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-4724-2.webp",
+        "caption": "圖 2：Align ur hud with this spot on the door"
+      },
+      {
+        "src": "screenshots/ascent-lv-4724-3.webp",
+        "caption": "圖 3：Throw and it lands here"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -1748,7 +2384,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-4488-1.webp",
+        "caption": "圖 1：Stand here（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-4488-2.webp",
+        "caption": "圖 2：Aim here"
+      },
+      {
+        "src": "screenshots/ascent-lv-4488-3.webp",
+        "caption": "圖 3：Fire"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -1774,7 +2423,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-4715-1.webp",
+        "caption": "圖 1：Stand at this spot inside B main（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-4715-2.webp",
+        "caption": "圖 2：Aim at this spot and throw"
+      },
+      {
+        "src": "screenshots/ascent-lv-4715-3.webp",
+        "caption": "圖 3：Lands here"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -1801,7 +2463,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-4719-1.webp",
+        "caption": "圖 1：Line up with this wall at Tiles（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-4719-2.webp",
+        "caption": "圖 2：Aim the hud at this spot"
+      },
+      {
+        "src": "screenshots/ascent-lv-4719-3.webp",
+        "caption": "圖 3：Jump and Throw and it lands here"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -1828,7 +2503,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-4726-1.webp",
+        "caption": "圖 1：This is where u stand, this molly is normally used with a Kj Ultimate（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-4726-2.webp",
+        "caption": "圖 2：Aim here between the leaves"
+      },
+      {
+        "src": "screenshots/ascent-lv-4726-3.webp",
+        "caption": "圖 3：Throw and it lands here"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -1854,7 +2542,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-5334-1.webp",
+        "caption": "圖 1：Go to the top of the stairs on site B and align yourself with the corner of the last s…（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-5334-2.webp",
+        "caption": "圖 2：Aim at the center of the clock and throw the wall."
+      },
+      {
+        "src": "screenshots/ascent-lv-5334-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -1881,7 +2582,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-4725-1.webp",
+        "caption": "圖 1：Stand here at A Heaven（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-4725-2.webp",
+        "caption": "圖 2：Line up the left hud line with this spot"
+      },
+      {
+        "src": "screenshots/ascent-lv-4725-3.webp",
+        "caption": "圖 3：Throw to execute the lineup"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -1907,7 +2621,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-2472-1.webp",
+        "caption": "圖 1：Go into this corner as shown in the picture（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-2472-2.webp",
+        "caption": "圖 2：Aim at the first star"
+      },
+      {
+        "src": "screenshots/ascent-lv-2472-3.webp",
+        "caption": "圖 3：Regular throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -1934,7 +2661,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-4107-1.webp",
+        "caption": "圖 1：Align crosshair with the right corner of the generator closest to A-Main（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-4107-2.webp",
+        "caption": "圖 2：Align crosshair with the specific point in the cloud shown in the image, jump when thr…"
+      },
+      {
+        "src": "screenshots/ascent-lv-4107-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -1961,7 +2701,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-4108-1.webp",
+        "caption": "圖 1：Align crosshair with the edge of the concrete slab on the right side of Attackers Spaw…（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-4108-2.webp",
+        "caption": "圖 2：Align crosshair with the upper edge of the second wooden plank, moving the crosshair h…"
+      },
+      {
+        "src": "screenshots/ascent-lv-4108-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -1987,7 +2740,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-4708-1.webp",
+        "caption": "圖 1：Start here in A Main（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-4708-2.webp",
+        "caption": "圖 2：Aim at the middle star"
+      },
+      {
+        "src": "screenshots/ascent-lv-4708-3.webp",
+        "caption": "圖 3：It lands and gets all of this"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2013,7 +2779,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-4718-1.webp",
+        "caption": "圖 1：Stand here at B Lobby（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-4718-2.webp",
+        "caption": "圖 2：Lineup the hud with this part of the \"M\""
+      },
+      {
+        "src": "screenshots/ascent-lv-4718-3.webp",
+        "caption": "圖 3：Lands here"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2040,7 +2819,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-4709-1.webp",
+        "caption": "圖 1：Stand here（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-4709-2.webp",
+        "caption": "圖 2：Look at this spot in the sky"
+      },
+      {
+        "src": "screenshots/ascent-lv-4709-3.webp",
+        "caption": "圖 3：Jump + Throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2066,7 +2858,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-3819-1.webp",
+        "caption": "圖 1：Move along the wall until the box is about to cover the first line of the antenna.（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-3819-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/ascent-lv-3819-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2093,7 +2898,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-4710-1.webp",
+        "caption": "圖 1：Stand here looking at this wall（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-4710-2.webp",
+        "caption": "圖 2：Aim at this spot and Jump + Throw ur Gravnet"
+      },
+      {
+        "src": "screenshots/ascent-lv-4710-3.webp",
+        "caption": "圖 3：It lands here"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2119,7 +2937,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-4712-1.webp",
+        "caption": "圖 1：Stand in this spot inside A main（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-4712-2.webp",
+        "caption": "圖 2：Lineup the Middle Hud line with this spot"
+      },
+      {
+        "src": "screenshots/ascent-lv-4712-3.webp",
+        "caption": "圖 3：It lands here"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2145,7 +2976,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-2471-1.webp",
+        "caption": "圖 1：Line yourself up with this corner as shown（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-2471-2.webp",
+        "caption": "圖 2：Look for this cloud formation"
+      },
+      {
+        "src": "screenshots/ascent-lv-2471-3.webp",
+        "caption": "圖 3：Regular throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2171,7 +3015,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-4711-1.webp",
+        "caption": "圖 1：Stand here inside A Main（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-4711-2.webp",
+        "caption": "圖 2：Aim at this spot in the sky"
+      },
+      {
+        "src": "screenshots/ascent-lv-4711-3.webp",
+        "caption": "圖 3：It lands here and grabs Hell and Dice"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2197,7 +3054,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-4713-1.webp",
+        "caption": "圖 1：Stand here at A Site（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-4713-2.webp",
+        "caption": "圖 2：Aim here at the clouds"
+      },
+      {
+        "src": "screenshots/ascent-lv-4713-3.webp",
+        "caption": "圖 3：It lands here"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2224,7 +3094,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-4714-1.webp",
+        "caption": "圖 1：Stand here outside B Main（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-4714-2.webp",
+        "caption": "圖 2：LineUp ur crosshair with this antenna"
+      },
+      {
+        "src": "screenshots/ascent-lv-4714-3.webp",
+        "caption": "圖 3：Jump and Throw to execute the lineup"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2250,7 +3133,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-4717-1.webp",
+        "caption": "圖 1：Go to here at B Lobby（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-4717-2.webp",
+        "caption": "圖 2：Lineup ur hud at this spot"
+      },
+      {
+        "src": "screenshots/ascent-lv-4717-3.webp",
+        "caption": "圖 3：Lands here"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2276,7 +3172,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-2470-1.webp",
+        "caption": "圖 1：Go into this corner as shown in the picture（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-2470-2.webp",
+        "caption": "圖 2：Aim around this spot here as shown in the picture"
+      },
+      {
+        "src": "screenshots/ascent-lv-2470-3.webp",
+        "caption": "圖 3：When you run throw immediately"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2302,7 +3211,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-5336-1.webp",
+        "caption": "圖 1：Stand here (pic 1)（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-5336-2.webp",
+        "caption": "圖 2：Aim same (pic 2)"
+      },
+      {
+        "src": "screenshots/ascent-lv-5336-3.webp",
+        "caption": "圖 3：Throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2328,7 +3250,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-4727-1.webp",
+        "caption": "圖 1：Stand here inside Garden（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-4727-2.webp",
+        "caption": "圖 2：Line up the middle hud line with here at the window"
+      },
+      {
+        "src": "screenshots/ascent-lv-4727-3.webp",
+        "caption": "圖 3：Throw and it lands here"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2354,7 +3289,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-4722-1.webp",
+        "caption": "圖 1：Stand here inside tiles（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-4722-2.webp",
+        "caption": "圖 2：Aim to the right of this lamp shade"
+      },
+      {
+        "src": "screenshots/ascent-lv-4722-3.webp",
+        "caption": "圖 3：Throw and it lands here"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2380,7 +3328,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-lv-4723-1.webp",
+        "caption": "圖 1：Stand at this spot on A Site（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/ascent-lv-4723-2.webp",
+        "caption": "圖 2：Align the top left of your sensor with this corner"
+      },
+      {
+        "src": "screenshots/ascent-lv-4723-3.webp",
+        "caption": "圖 3：Throw ur Gravnet and it lands here"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2406,7 +3367,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-lv-2716-1.webp",
+        "caption": "圖 1：(Stand on the ground next to the bottles)（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/split-lv-2716-2.webp",
+        "caption": "圖 2：(Aim towards the tip of the line sticking out)"
+      },
+      {
+        "src": "screenshots/split-lv-2716-3.webp",
+        "caption": "圖 3：(Throw lol)"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2428,7 +3402,24 @@
     },
     "targets": [],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-lv-8883-1.webp",
+        "caption": "圖 1：go near stack and put ur sensor where the image place（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/split-lv-8883-2.webp",
+        "caption": "圖 2：2nd sensor where the 2nd sensor is at"
+      },
+      {
+        "src": "screenshots/split-lv-8883-3.webp",
+        "caption": "圖 3：3rd line up with the light post to the building"
+      },
+      {
+        "src": "screenshots/split-lv-8883-4.webp",
+        "caption": "圖 4：jump throw wall at the last picture"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2450,7 +3441,28 @@
     },
     "targets": [],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-lv-8884-1.webp",
+        "caption": "圖 1：1st on the box near heaven diagonal（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/split-lv-8884-2.webp",
+        "caption": "圖 2：2nd on ramp"
+      },
+      {
+        "src": "screenshots/split-lv-8884-3.webp",
+        "caption": "圖 3：3rd line up with the 2nd t-rex tail from df spawn and a heaven look down"
+      },
+      {
+        "src": "screenshots/split-lv-8884-4.webp",
+        "caption": "圖 4：4th walk back wards till u hit a wall look at the gray part above the led and jump thr…"
+      },
+      {
+        "src": "screenshots/split-lv-8884-5.webp",
+        "caption": "圖 5"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2477,7 +3489,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-lv-2714-1.webp",
+        "caption": "圖 1：(Back up into corner on top of trash)（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/split-lv-2714-2.webp",
+        "caption": "圖 2：(Aim in the tiny gap as shown)"
+      },
+      {
+        "src": "screenshots/split-lv-2714-3.webp",
+        "caption": "圖 3：(Jumpthrow and sneak through main for perfect timing)"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2504,7 +3529,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-lv-2478-1.webp",
+        "caption": "圖 1：Go to the middle of this box（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/split-lv-2478-2.webp",
+        "caption": "圖 2：Aim at the top of this building"
+      },
+      {
+        "src": "screenshots/split-lv-2478-3.webp",
+        "caption": "圖 3：Jump throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2531,7 +3569,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-lv-2715-1.webp",
+        "caption": "圖 1：(Back up into corner by the trash)（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/split-lv-2715-2.webp",
+        "caption": "圖 2：(Aim at the beam as shown)"
+      },
+      {
+        "src": "screenshots/split-lv-2715-3.webp",
+        "caption": "圖 3：(Jumpthrow)"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2558,7 +3609,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-lv-2479-1.webp",
+        "caption": "圖 1：Go to the middle of this box（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/split-lv-2479-2.webp",
+        "caption": "圖 2：Aim at the second line"
+      },
+      {
+        "src": "screenshots/split-lv-2479-3.webp",
+        "caption": "圖 3：Jump throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2585,7 +3649,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-lv-2480-1.webp",
+        "caption": "圖 1：Line yourself next to the garbage can（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/split-lv-2480-2.webp",
+        "caption": "圖 2：Aim at this powerline and the white line behind it"
+      },
+      {
+        "src": "screenshots/split-lv-2480-3.webp",
+        "caption": "圖 3：Jump throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2606,7 +3683,16 @@
     },
     "targets": [],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-lv-148-1.webp",
+        "caption": "整套佈置總覽（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/split-lv-148-2.webp",
+        "caption": "佈置步驟圖 1"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2627,7 +3713,16 @@
     },
     "targets": [],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-lv-147-1.webp",
+        "caption": "整套佈置總覽（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/split-lv-147-2.webp",
+        "caption": "佈置步驟圖 1"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -2886,7 +3981,16 @@
         "end": 105
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-ed-04-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:38）"
+      },
+      {
+        "src": "screenshots/split-ed-04-v2.webp",
+        "caption": "落點／效果（影片 1:43）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -2920,7 +4024,16 @@
         "end": 55
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-ed-05-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:22）"
+      },
+      {
+        "src": "screenshots/split-ed-05-v2.webp",
+        "caption": "落點／效果（影片 0:46）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -3174,7 +4287,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-lv-6001-1.webp",
+        "caption": "圖 1：Get as close as you can to the grey part of the wall（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/abyss-lv-6001-2.webp",
+        "caption": "圖 2：Use Ult"
+      },
+      {
+        "src": "screenshots/abyss-lv-6001-3.webp",
+        "caption": "圖 3：Line up the side of Annihilation with the corner in the photo"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -3201,7 +4327,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-lv-4697-1.webp",
+        "caption": "圖 1：Stand in this corner（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/abyss-lv-4697-2.webp",
+        "caption": "圖 2：Aim slightly up and left of this corner"
+      },
+      {
+        "src": "screenshots/abyss-lv-4697-3.webp",
+        "caption": "圖 3：Jump and throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -3591,7 +4730,24 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/bind-lv-4891-1.webp",
+        "caption": "圖 1：Plant the spike near truck.（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/bind-lv-4891-2.webp",
+        "caption": "圖 2：Move to the wood planks as the ping shows."
+      },
+      {
+        "src": "screenshots/bind-lv-4891-3.webp",
+        "caption": "圖 3：Look up, at the corner and aim towards the black square marked."
+      },
+      {
+        "src": "screenshots/bind-lv-4891-4.webp",
+        "caption": "圖 4：Make sure your ult looks like this and \"Reel them in\"."
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -3612,7 +4768,24 @@
     },
     "targets": [],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/bind-lv-3396-1.webp",
+        "caption": "圖 1：Goes here（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/bind-lv-3396-2.webp",
+        "caption": "圖 2：Aim and throw it"
+      },
+      {
+        "src": "screenshots/bind-lv-3396-3.webp",
+        "caption": "圖 3：Place a sonic sensor here"
+      },
+      {
+        "src": "screenshots/bind-lv-3396-4.webp",
+        "caption": "圖 4：Place a sonic sensor here"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -3638,7 +4811,16 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/bind-lv-8790-1.webp",
+        "caption": "圖 1：nhảy ném（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/bind-lv-8790-2.webp",
+        "caption": "圖 2"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -3665,7 +4847,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/bind-lv-7973-1.webp",
+        "caption": "圖 1：Everything is clear in the pictures <3（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/bind-lv-7973-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/bind-lv-7973-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -3692,7 +4887,24 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/bind-lv-4892-1.webp",
+        "caption": "圖 1：Place yourself in the spot marked.（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/bind-lv-4892-2.webp",
+        "caption": "圖 2：Aim at the bottom center of the square and use your E."
+      },
+      {
+        "src": "screenshots/bind-lv-4892-3.webp",
+        "caption": "圖 3：Jump until you can reach the truck's roof."
+      },
+      {
+        "src": "screenshots/bind-lv-4892-4.webp",
+        "caption": "圖 4：You can now shoot from an unexpected angle."
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -3718,7 +4930,24 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/bind-lv-4703-1.webp",
+        "caption": "圖 1：Stand here next to the blue line tape (image 1)（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/bind-lv-4703-2.webp",
+        "caption": "圖 2：Aim your HUD Line to the fence (image 2)"
+      },
+      {
+        "src": "screenshots/bind-lv-4703-3.webp",
+        "caption": "圖 3：Throw"
+      },
+      {
+        "src": "screenshots/bind-lv-4703-4.webp",
+        "caption": "圖 4"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -3745,7 +4974,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/bind-lv-3571-1.webp",
+        "caption": "圖 1：Stand in this corner（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/bind-lv-3571-2.webp",
+        "caption": "圖 2：Align your HUD like shown"
+      },
+      {
+        "src": "screenshots/bind-lv-3571-3.webp",
+        "caption": "圖 3：Jump and at the peak of your jump Left click"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -3766,7 +5008,20 @@
     },
     "targets": [],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/bind-lv-7247-1.webp",
+        "caption": "圖 1：Stand near the bench in A Site as shown.（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/bind-lv-7247-2.webp",
+        "caption": "圖 2：Aim at the bench as shown."
+      },
+      {
+        "src": "screenshots/bind-lv-7247-3.webp",
+        "caption": "圖 3：Place sensor as shown."
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -3792,7 +5047,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/bind-lv-2467-1.webp",
+        "caption": "圖 1：Go into this corner as shown（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/bind-lv-2467-2.webp",
+        "caption": "圖 2：Line your crosshair with this leaf"
+      },
+      {
+        "src": "screenshots/bind-lv-2467-3.webp",
+        "caption": "圖 3：Regular throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -3819,7 +5087,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/bind-lv-3815-1.webp",
+        "caption": "圖 1：Stand to the barrier-rocks corner.（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/bind-lv-3815-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/bind-lv-3815-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -3847,7 +5128,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/bind-lv-4702-1.webp",
+        "caption": "圖 1：Stand next to the corner until you can see the traffic cone（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/bind-lv-4702-2.webp",
+        "caption": "圖 2：Aim (image 2)"
+      },
+      {
+        "src": "screenshots/bind-lv-4702-3.webp",
+        "caption": "圖 3：Jump + Throw at the same time"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -3873,7 +5167,16 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/bind-lv-3816-1.webp",
+        "caption": "圖 1：Stand on the right corner of the B-link pillar before the barrier.（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/bind-lv-3816-2.webp",
+        "caption": "圖 2"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -3899,7 +5202,28 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/bind-lv-3569-1.webp",
+        "caption": "圖 1：Stand against the line on the wall（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/bind-lv-3569-2.webp",
+        "caption": "圖 2：Align the HUD like shown (Image 3) then crouch (Image 4)"
+      },
+      {
+        "src": "screenshots/bind-lv-3569-3.webp",
+        "caption": "圖 3：Left click"
+      },
+      {
+        "src": "screenshots/bind-lv-3569-4.webp",
+        "caption": "圖 4"
+      },
+      {
+        "src": "screenshots/bind-lv-3569-5.webp",
+        "caption": "圖 5"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -3925,7 +5249,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/bind-lv-3570-1.webp",
+        "caption": "圖 1：Stand at the corner of the box Back Site（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/bind-lv-3570-2.webp",
+        "caption": "圖 2：Aim like shown"
+      },
+      {
+        "src": "screenshots/bind-lv-3570-3.webp",
+        "caption": "圖 3：Left click"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -3952,7 +5289,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/bind-lv-7500-1.webp",
+        "caption": "圖 1：Stand in Hookah/B Window, on the tile in front of the rug（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/bind-lv-7500-2.webp",
+        "caption": "圖 2：Look at designated spot in the pattern on the wall"
+      },
+      {
+        "src": "screenshots/bind-lv-7500-3.webp",
+        "caption": "圖 3：Jump Throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -3979,7 +5329,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/bind-lv-2468-1.webp",
+        "caption": "圖 1：Go into this corner as shown（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/bind-lv-2468-2.webp",
+        "caption": "圖 2：Line up ur HUD as shown in the picture"
+      },
+      {
+        "src": "screenshots/bind-lv-2468-3.webp",
+        "caption": "圖 3：Jump and throw at the same time"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -4352,7 +5715,16 @@
     "id": "split-bili-01",
     "agent": "deadlock",
     "map": "split",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-bili-01-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:20）"
+      },
+      {
+        "src": "screenshots/split-bili-01-v2.webp",
+        "caption": "落點／效果（影片 0:28）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -4385,7 +5757,16 @@
     "id": "split-bili-02",
     "agent": "deadlock",
     "map": "split",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-bili-02-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:34）"
+      },
+      {
+        "src": "screenshots/split-bili-02-v2.webp",
+        "caption": "落點／效果（影片 0:38）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -4418,7 +5799,16 @@
     "id": "split-bili-03",
     "agent": "deadlock",
     "map": "split",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-bili-03-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:44）"
+      },
+      {
+        "src": "screenshots/split-bili-03-v2.webp",
+        "caption": "落點／效果（影片 0:50）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -4451,7 +5841,16 @@
     "id": "split-bili-04",
     "agent": "deadlock",
     "map": "split",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-bili-04-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:59）"
+      },
+      {
+        "src": "screenshots/split-bili-04-v2.webp",
+        "caption": "落點／效果（影片 1:07）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -4485,7 +5884,16 @@
     "id": "split-bili-05",
     "agent": "deadlock",
     "map": "split",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-bili-05-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:22）"
+      },
+      {
+        "src": "screenshots/split-bili-05-v2.webp",
+        "caption": "落點／效果（影片 1:32）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -4519,7 +5927,16 @@
     "id": "split-bili-06",
     "agent": "deadlock",
     "map": "split",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-bili-06-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:49）"
+      },
+      {
+        "src": "screenshots/split-bili-06-v2.webp",
+        "caption": "落點／效果（影片 1:59）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -4553,7 +5970,16 @@
     "id": "split-bili-07",
     "agent": "deadlock",
     "map": "split",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-bili-07-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:10）"
+      },
+      {
+        "src": "screenshots/split-bili-07-v2.webp",
+        "caption": "落點／效果（影片 2:17）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -4587,7 +6013,16 @@
     "id": "split-bili-08",
     "agent": "deadlock",
     "map": "split",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-bili-08-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:25）"
+      },
+      {
+        "src": "screenshots/split-bili-08-v2.webp",
+        "caption": "落點／效果（影片 2:29）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "attack",
@@ -4616,7 +6051,16 @@
     "id": "split-bili-09",
     "agent": "deadlock",
     "map": "split",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-bili-09-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:26）"
+      },
+      {
+        "src": "screenshots/split-bili-09-v2.webp",
+        "caption": "落點／效果（影片 3:40）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -4649,7 +6093,16 @@
     "id": "split-bili-10",
     "agent": "deadlock",
     "map": "split",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-bili-10-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:56）"
+      },
+      {
+        "src": "screenshots/split-bili-10-v2.webp",
+        "caption": "落點／效果（影片 4:13）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -4682,7 +6135,16 @@
     "id": "split-bili-11",
     "agent": "deadlock",
     "map": "split",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-bili-11-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 4:28）"
+      },
+      {
+        "src": "screenshots/split-bili-11-v2.webp",
+        "caption": "落點／效果（影片 4:40）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -4716,7 +6178,16 @@
     "id": "split-bili-12",
     "agent": "deadlock",
     "map": "split",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-bili-12-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 4:52）"
+      },
+      {
+        "src": "screenshots/split-bili-12-v2.webp",
+        "caption": "落點／效果（影片 4:56）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -4750,7 +6221,16 @@
     "id": "split-bili-13",
     "agent": "deadlock",
     "map": "split",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-bili-13-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 5:04）"
+      },
+      {
+        "src": "screenshots/split-bili-13-v2.webp",
+        "caption": "落點／效果（影片 5:10）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -4784,7 +6264,16 @@
     "id": "split-bili-14",
     "agent": "deadlock",
     "map": "split",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/split-bili-14-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 5:22）"
+      },
+      {
+        "src": "screenshots/split-bili-14-v2.webp",
+        "caption": "落點／效果（影片 5:31）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -4818,7 +6307,16 @@
     "id": "ascent-bili-01",
     "agent": "deadlock",
     "map": "ascent",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-bili-01-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:17）"
+      },
+      {
+        "src": "screenshots/ascent-bili-01-v2.webp",
+        "caption": "落點／效果（影片 0:25）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -4852,7 +6350,16 @@
     "id": "ascent-bili-02",
     "agent": "deadlock",
     "map": "ascent",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-bili-02-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:34）"
+      },
+      {
+        "src": "screenshots/ascent-bili-02-v2.webp",
+        "caption": "落點／效果（影片 0:40）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -4886,7 +6393,16 @@
     "id": "ascent-bili-03",
     "agent": "deadlock",
     "map": "ascent",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-bili-03-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:47）"
+      },
+      {
+        "src": "screenshots/ascent-bili-03-v2.webp",
+        "caption": "落點／效果（影片 0:52）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -4919,7 +6435,16 @@
     "id": "ascent-bili-04",
     "agent": "deadlock",
     "map": "ascent",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-bili-04-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:56）"
+      },
+      {
+        "src": "screenshots/ascent-bili-04-v2.webp",
+        "caption": "落點／效果（影片 1:01）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -4952,7 +6477,16 @@
     "id": "ascent-bili-05",
     "agent": "deadlock",
     "map": "ascent",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-bili-05-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:07）"
+      },
+      {
+        "src": "screenshots/ascent-bili-05-v2.webp",
+        "caption": "落點／效果（影片 1:11）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "attack",
@@ -4985,7 +6519,16 @@
     "id": "ascent-bili-06",
     "agent": "deadlock",
     "map": "ascent",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-bili-06-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:17）"
+      },
+      {
+        "src": "screenshots/ascent-bili-06-v2.webp",
+        "caption": "落點／效果（影片 1:22）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "attack",
@@ -5013,7 +6556,16 @@
     "id": "ascent-bili-07",
     "agent": "deadlock",
     "map": "ascent",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-bili-07-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:28）"
+      },
+      {
+        "src": "screenshots/ascent-bili-07-v2.webp",
+        "caption": "落點／效果（影片 1:32）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "attack",
@@ -5042,7 +6594,16 @@
     "id": "ascent-bili-08",
     "agent": "deadlock",
     "map": "ascent",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-bili-08-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:41）"
+      },
+      {
+        "src": "screenshots/ascent-bili-08-v2.webp",
+        "caption": "落點／效果（影片 1:49）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -5076,7 +6637,16 @@
     "id": "ascent-bili-09",
     "agent": "deadlock",
     "map": "ascent",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-bili-09-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:02）"
+      },
+      {
+        "src": "screenshots/ascent-bili-09-v2.webp",
+        "caption": "落點／效果（影片 2:10）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -5110,7 +6680,16 @@
     "id": "ascent-bili-10",
     "agent": "deadlock",
     "map": "ascent",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-bili-10-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:20）"
+      },
+      {
+        "src": "screenshots/ascent-bili-10-v2.webp",
+        "caption": "落點／效果（影片 2:28）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -5144,7 +6723,16 @@
     "id": "ascent-bili-11",
     "agent": "deadlock",
     "map": "ascent",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-bili-11-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:38）"
+      },
+      {
+        "src": "screenshots/ascent-bili-11-v2.webp",
+        "caption": "落點／效果（影片 2:47）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -5177,7 +6765,16 @@
     "id": "ascent-bili-12",
     "agent": "deadlock",
     "map": "ascent",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-bili-12-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:55）"
+      },
+      {
+        "src": "screenshots/ascent-bili-12-v2.webp",
+        "caption": "落點／效果（影片 3:01）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -5211,7 +6808,16 @@
     "id": "ascent-bili-13",
     "agent": "deadlock",
     "map": "ascent",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-bili-13-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:07）"
+      },
+      {
+        "src": "screenshots/ascent-bili-13-v2.webp",
+        "caption": "落點／效果（影片 3:10）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "attack",
@@ -5239,7 +6845,16 @@
     "id": "ascent-bili-14",
     "agent": "deadlock",
     "map": "ascent",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-bili-14-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:16）"
+      },
+      {
+        "src": "screenshots/ascent-bili-14-v2.webp",
+        "caption": "落點／效果（影片 3:20）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "attack",
@@ -5272,7 +6887,16 @@
     "id": "ascent-bili-15",
     "agent": "deadlock",
     "map": "ascent",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-bili-15-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:29）"
+      },
+      {
+        "src": "screenshots/ascent-bili-15-v2.webp",
+        "caption": "落點／效果（影片 3:35）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "attack",
@@ -5306,7 +6930,16 @@
     "id": "ascent-bili-16",
     "agent": "deadlock",
     "map": "ascent",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-bili-16-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:50）"
+      },
+      {
+        "src": "screenshots/ascent-bili-16-v2.webp",
+        "caption": "落點／效果（影片 4:05）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -5345,7 +6978,16 @@
     "id": "ascent-bili-17",
     "agent": "deadlock",
     "map": "ascent",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-bili-17-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 4:37）"
+      },
+      {
+        "src": "screenshots/ascent-bili-17-v2.webp",
+        "caption": "落點／效果（影片 4:43）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "defense",
@@ -5378,7 +7020,16 @@
     "id": "ascent-bili-18",
     "agent": "deadlock",
     "map": "ascent",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-bili-18-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 4:53）"
+      },
+      {
+        "src": "screenshots/ascent-bili-18-v2.webp",
+        "caption": "落點／效果（影片 5:01）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -5407,7 +7058,16 @@
     "id": "ascent-bili-19",
     "agent": "deadlock",
     "map": "ascent",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-bili-19-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 5:19）"
+      },
+      {
+        "src": "screenshots/ascent-bili-19-v2.webp",
+        "caption": "落點／效果（影片 5:31）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -5440,7 +7100,16 @@
     "id": "ascent-bili-20",
     "agent": "deadlock",
     "map": "ascent",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-bili-20-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 5:41）"
+      },
+      {
+        "src": "screenshots/ascent-bili-20-v2.webp",
+        "caption": "落點／效果（影片 5:47）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -5468,7 +7137,16 @@
     "id": "ascent-bili-21",
     "agent": "deadlock",
     "map": "ascent",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-bili-21-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 5:58）"
+      },
+      {
+        "src": "screenshots/ascent-bili-21-v2.webp",
+        "caption": "落點／效果（影片 6:04）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -5522,7 +7200,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-lv-5481-1.webp",
+        "caption": "圖 1：Align your character in this wood.（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/corrode-lv-5481-2.webp",
+        "caption": "圖 2：Aim at this detail in the tower."
+      },
+      {
+        "src": "screenshots/corrode-lv-5481-3.webp",
+        "caption": "圖 3：Jump + throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -5549,7 +7240,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-lv-5528-1.webp",
+        "caption": "圖 1：Use for enemies standing backsite（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/corrode-lv-5528-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/corrode-lv-5528-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -5576,7 +7280,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-lv-5530-1.webp",
+        "caption": "圖 1：Use for netting enemies while lurking（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/corrode-lv-5530-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/corrode-lv-5530-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -5603,7 +7320,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-lv-5482-1.webp",
+        "caption": "圖 1：Align deadlock in this detail in the wall.（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/corrode-lv-5482-2.webp",
+        "caption": "圖 2：Align your crosshair exactly like the image 2."
+      },
+      {
+        "src": "screenshots/corrode-lv-5482-3.webp",
+        "caption": "圖 3：Jump + throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -5630,7 +7360,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-lv-5527-1.webp",
+        "caption": "圖 1：Use for netting enemies in B Elbow（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/corrode-lv-5527-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/corrode-lv-5527-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -5656,7 +7399,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-lv-5526-1.webp",
+        "caption": "圖 1：Use for netting enemies Tower（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/corrode-lv-5526-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/corrode-lv-5526-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -5682,7 +7438,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-lv-5721-1.webp",
+        "caption": "圖 1：Go to the place marked in photo 1（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/corrode-lv-5721-2.webp",
+        "caption": "圖 2：Aim at the spot shown in photo 2"
+      },
+      {
+        "src": "screenshots/corrode-lv-5721-3.webp",
+        "caption": "圖 3：Left click"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -5709,7 +7478,28 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-lv-5479-1.webp",
+        "caption": "圖 1：Jump on the little house inside the bomb site B.（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/corrode-lv-5479-2.webp",
+        "caption": "圖 2：Align your crosshair all down in this corner."
+      },
+      {
+        "src": "screenshots/corrode-lv-5479-3.webp",
+        "caption": "圖 3：This is the spot to align the top of the hurricane (ult icon) (image 3 and 4)"
+      },
+      {
+        "src": "screenshots/corrode-lv-5479-4.webp",
+        "caption": "圖 4：Just throw the wall."
+      },
+      {
+        "src": "screenshots/corrode-lv-5479-5.webp",
+        "caption": "圖 5"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -5736,7 +7526,12 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-lv-5529-1.webp",
+        "caption": "圖 1：Use for lurking mid while netting backsite（截圖來源：lineupsvalorant.com）"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -5763,7 +7558,28 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-lv-5480-1.webp",
+        "caption": "圖 1：Jump on the little house inside the B site.（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/corrode-lv-5480-2.webp",
+        "caption": "圖 2：Align your crosshair full down in this corner."
+      },
+      {
+        "src": "screenshots/corrode-lv-5480-3.webp",
+        "caption": "圖 3：You will align a little detail of the Deadlock's shirts in this corner (3 and 4 image)"
+      },
+      {
+        "src": "screenshots/corrode-lv-5480-4.webp",
+        "caption": "圖 4：Just throw it."
+      },
+      {
+        "src": "screenshots/corrode-lv-5480-5.webp",
+        "caption": "圖 5"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -5789,7 +7605,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-lv-5720-1.webp",
+        "caption": "圖 1：Stand at the gate (photo 1)（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/corrode-lv-5720-2.webp",
+        "caption": "圖 2：Aim at the spot shown in photo 2"
+      },
+      {
+        "src": "screenshots/corrode-lv-5720-3.webp",
+        "caption": "圖 3：Left click"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -5810,14 +7639,40 @@
     },
     "targets": [],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-lv-387-1.webp",
+        "caption": "整套佈置總覽（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/corrode-lv-387-2.webp",
+        "caption": "佈置步驟圖 1"
+      },
+      {
+        "src": "screenshots/corrode-lv-387-3.webp",
+        "caption": "佈置步驟圖 2"
+      },
+      {
+        "src": "screenshots/corrode-lv-387-4.webp",
+        "caption": "佈置步驟圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
     "id": "corrode-bili-01",
     "agent": "deadlock",
     "map": "corrode",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-bili-01-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:17）"
+      },
+      {
+        "src": "screenshots/corrode-bili-01-v2.webp",
+        "caption": "落點／效果（影片 0:23）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -5851,7 +7706,16 @@
     "id": "corrode-bili-02",
     "agent": "deadlock",
     "map": "corrode",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-bili-02-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:35）"
+      },
+      {
+        "src": "screenshots/corrode-bili-02-v2.webp",
+        "caption": "落點／效果（影片 0:47）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -5880,7 +7744,16 @@
     "id": "corrode-bili-03",
     "agent": "deadlock",
     "map": "corrode",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-bili-03-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:56）"
+      },
+      {
+        "src": "screenshots/corrode-bili-03-v2.webp",
+        "caption": "落點／效果（影片 1:01）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -5913,7 +7786,16 @@
     "id": "corrode-bili-04",
     "agent": "deadlock",
     "map": "corrode",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-bili-04-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:08）"
+      },
+      {
+        "src": "screenshots/corrode-bili-04-v2.webp",
+        "caption": "落點／效果（影片 1:16）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -5947,7 +7829,16 @@
     "id": "corrode-bili-05",
     "agent": "deadlock",
     "map": "corrode",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-bili-05-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:23）"
+      },
+      {
+        "src": "screenshots/corrode-bili-05-v2.webp",
+        "caption": "落點／效果（影片 1:29）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -5980,7 +7871,16 @@
     "id": "corrode-bili-06",
     "agent": "deadlock",
     "map": "corrode",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-bili-06-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:14）"
+      },
+      {
+        "src": "screenshots/corrode-bili-06-v2.webp",
+        "caption": "落點／效果（影片 0:32）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -6015,7 +7915,16 @@
     "id": "corrode-bili-07",
     "agent": "deadlock",
     "map": "corrode",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-bili-07-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:41）"
+      },
+      {
+        "src": "screenshots/corrode-bili-07-v2.webp",
+        "caption": "落點／效果（影片 0:44）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -6049,7 +7958,16 @@
     "id": "corrode-bili-08",
     "agent": "deadlock",
     "map": "corrode",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-bili-08-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:05）"
+      },
+      {
+        "src": "screenshots/corrode-bili-08-v2.webp",
+        "caption": "落點／效果（影片 2:11）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -6082,7 +8000,16 @@
     "id": "corrode-bili-09",
     "agent": "deadlock",
     "map": "corrode",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-bili-09-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:52）"
+      },
+      {
+        "src": "screenshots/corrode-bili-09-v2.webp",
+        "caption": "落點／效果（影片 0:59）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -6111,7 +8038,16 @@
     "id": "corrode-bili-10",
     "agent": "deadlock",
     "map": "corrode",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-bili-10-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:20）"
+      },
+      {
+        "src": "screenshots/corrode-bili-10-v2.webp",
+        "caption": "落點／效果（影片 2:29）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -6145,7 +8081,16 @@
     "id": "corrode-bili-11",
     "agent": "deadlock",
     "map": "corrode",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-bili-11-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:38）"
+      },
+      {
+        "src": "screenshots/corrode-bili-11-v2.webp",
+        "caption": "落點／效果（影片 2:44）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -6179,7 +8124,16 @@
     "id": "corrode-bili-12",
     "agent": "deadlock",
     "map": "corrode",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-bili-12-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:52）"
+      },
+      {
+        "src": "screenshots/corrode-bili-12-v2.webp",
+        "caption": "落點／效果（影片 2:58）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -6213,7 +8167,16 @@
     "id": "corrode-bili-13",
     "agent": "deadlock",
     "map": "corrode",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-bili-13-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:11）"
+      },
+      {
+        "src": "screenshots/corrode-bili-13-v2.webp",
+        "caption": "落點／效果（影片 3:23）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -6250,7 +8213,16 @@
     "id": "corrode-bili-14",
     "agent": "deadlock",
     "map": "corrode",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-bili-14-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:34）"
+      },
+      {
+        "src": "screenshots/corrode-bili-14-v2.webp",
+        "caption": "落點／效果（影片 3:37）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "attack",
@@ -6279,7 +8251,16 @@
     "id": "corrode-bili-15",
     "agent": "deadlock",
     "map": "corrode",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-bili-15-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:43）"
+      },
+      {
+        "src": "screenshots/corrode-bili-15-v2.webp",
+        "caption": "落點／效果（影片 3:50）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -6312,7 +8293,16 @@
     "id": "corrode-bili-16",
     "agent": "deadlock",
     "map": "corrode",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-bili-16-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:56）"
+      },
+      {
+        "src": "screenshots/corrode-bili-16-v2.webp",
+        "caption": "落點／效果（影片 4:02）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -6346,7 +8336,16 @@
     "id": "corrode-bili-17",
     "agent": "deadlock",
     "map": "corrode",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-bili-17-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 4:14）"
+      },
+      {
+        "src": "screenshots/corrode-bili-17-v2.webp",
+        "caption": "落點／效果（影片 4:26）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -6379,7 +8378,16 @@
     "id": "corrode-bili-18",
     "agent": "deadlock",
     "map": "corrode",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-bili-18-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:05）"
+      },
+      {
+        "src": "screenshots/corrode-bili-18-v2.webp",
+        "caption": "落點／效果（影片 1:08）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "attack",
@@ -6413,7 +8421,16 @@
     "id": "corrode-bili-19",
     "agent": "deadlock",
     "map": "corrode",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-bili-19-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:13）"
+      },
+      {
+        "src": "screenshots/corrode-bili-19-v2.webp",
+        "caption": "落點／效果（影片 1:17）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -6447,7 +8464,16 @@
     "id": "corrode-bili-20",
     "agent": "deadlock",
     "map": "corrode",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-bili-20-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 4:40）"
+      },
+      {
+        "src": "screenshots/corrode-bili-20-v2.webp",
+        "caption": "落點／效果（影片 4:49）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -6481,7 +8507,16 @@
     "id": "corrode-bili-21",
     "agent": "deadlock",
     "map": "corrode",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-bili-21-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 5:05）"
+      },
+      {
+        "src": "screenshots/corrode-bili-21-v2.webp",
+        "caption": "落點／效果（影片 5:19）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -6534,7 +8569,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-lv-2473-1.webp",
+        "caption": "圖 1：Go under this window in a long（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/haven-lv-2473-2.webp",
+        "caption": "圖 2：Look at this beam as shown in the picture"
+      },
+      {
+        "src": "screenshots/haven-lv-2473-3.webp",
+        "caption": "圖 3：Regular throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -6562,7 +8610,24 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-lv-5430-1.webp",
+        "caption": "圖 1：2. Plant spike and go to the point as shown in the picture（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/haven-lv-5430-2.webp",
+        "caption": "圖 2：Wait >:)"
+      },
+      {
+        "src": "screenshots/haven-lv-5430-3.webp",
+        "caption": "圖 3"
+      },
+      {
+        "src": "screenshots/haven-lv-5430-4.webp",
+        "caption": "圖 4"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -6588,7 +8653,24 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-lv-3862-1.webp",
+        "caption": "圖 1：Stand at the highest part, pointing between the edge and the ground.（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/haven-lv-3862-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/haven-lv-3862-3.webp",
+        "caption": "圖 3"
+      },
+      {
+        "src": "screenshots/haven-lv-3862-4.webp",
+        "caption": "圖 4"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -6614,7 +8696,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-lv-8745-1.webp",
+        "caption": "圖 1：line up with yellow strip on the ground（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/haven-lv-8745-2.webp",
+        "caption": "圖 2：use the corner of your ability rectangle (where it shows the left click) with the bump…"
+      },
+      {
+        "src": "screenshots/haven-lv-8745-3.webp",
+        "caption": "圖 3：toss"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -6642,7 +8737,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-lv-7967-1.webp",
+        "caption": "圖 1：2. You can see it in the picture（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/haven-lv-7967-2.webp",
+        "caption": "圖 2：Perfect for stopping the enemy planter"
+      },
+      {
+        "src": "screenshots/haven-lv-7967-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -6669,7 +8777,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-lv-5050-1.webp",
+        "caption": "圖 1：Stand backsite, on trop of the strap（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/haven-lv-5050-2.webp",
+        "caption": "圖 2：Aim crosshair below second wall panel window"
+      },
+      {
+        "src": "screenshots/haven-lv-5050-3.webp",
+        "caption": "圖 3：Regular release"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -6695,7 +8816,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-lv-8743-1.webp",
+        "caption": "圖 1：Line up a step or two away from green window（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/haven-lv-8743-2.webp",
+        "caption": "圖 2：position crosshair next to indicated leaf"
+      },
+      {
+        "src": "screenshots/haven-lv-8743-3.webp",
+        "caption": "圖 3：toss for a wall at the end of C long"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -6721,7 +8855,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-lv-4104-1.webp",
+        "caption": "圖 1：Align crosshair with the edge of the wall.（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/haven-lv-4104-2.webp",
+        "caption": "圖 2：Align crosshair with the corner of the wooden beam."
+      },
+      {
+        "src": "screenshots/haven-lv-4104-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -6747,7 +8894,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-lv-4102-1.webp",
+        "caption": "圖 1：Align crosshair with the back right corner of the wall.（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/haven-lv-4102-2.webp",
+        "caption": "圖 2：Align crosshair with the top of the third pillar from the left."
+      },
+      {
+        "src": "screenshots/haven-lv-4102-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -6774,7 +8934,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-lv-2475-1.webp",
+        "caption": "圖 1：Go into this ping as shown in the picture（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/haven-lv-2475-2.webp",
+        "caption": "圖 2：AIm at the first leaf"
+      },
+      {
+        "src": "screenshots/haven-lv-2475-3.webp",
+        "caption": "圖 3：Jump throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -6800,7 +8973,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-lv-4103-1.webp",
+        "caption": "圖 1：Align crosshair with the edge of the wall.（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/haven-lv-4103-2.webp",
+        "caption": "圖 2：Align crosshair with the meeting point of the two rooves."
+      },
+      {
+        "src": "screenshots/haven-lv-4103-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -6827,7 +9013,28 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-lv-2882-1.webp",
+        "caption": "圖 1：(Stand in the center of the faded yellow line)（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/haven-lv-2882-2.webp",
+        "caption": "圖 2：(Look at the tree and walk back a step till you see the branch)"
+      },
+      {
+        "src": "screenshots/haven-lv-2882-3.webp",
+        "caption": "圖 3：(Aim at the center of the branch)"
+      },
+      {
+        "src": "screenshots/haven-lv-2882-4.webp",
+        "caption": "圖 4：(Jump throw)"
+      },
+      {
+        "src": "screenshots/haven-lv-2882-5.webp",
+        "caption": "圖 5"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -6854,7 +9061,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-lv-2474-1.webp",
+        "caption": "圖 1：Go into this corner marked by the ping as shown in the picture（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/haven-lv-2474-2.webp",
+        "caption": "圖 2：Aim at this beam"
+      },
+      {
+        "src": "screenshots/haven-lv-2474-3.webp",
+        "caption": "圖 3：Jump throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -6880,7 +9100,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-lv-4101-1.webp",
+        "caption": "圖 1：Align crosshair with the edge of the wall and boxes.（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/haven-lv-4101-2.webp",
+        "caption": "圖 2：Align crosshair with the midpoint between the corner of the roof and the wooden pole."
+      },
+      {
+        "src": "screenshots/haven-lv-4101-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -6906,7 +9139,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-lv-2881-1.webp",
+        "caption": "圖 1：(Stand behind the box in the back of site C)（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/haven-lv-2881-2.webp",
+        "caption": "圖 2：(Aim at the ping using the tip of your shield icon)"
+      },
+      {
+        "src": "screenshots/haven-lv-2881-3.webp",
+        "caption": "圖 3：(Standing throw)"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -6947,7 +9193,16 @@
         "end": 41
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-ed-02-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:32）"
+      },
+      {
+        "src": "screenshots/haven-ed-02-v2.webp",
+        "caption": "落點／效果（影片 0:38）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -7280,7 +9535,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/sunset-lv-3189-1.webp",
+        "caption": "圖 1：Stand in the corner shown（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/sunset-lv-3189-2.webp",
+        "caption": "圖 2：Aim at the top part of main, lined up with the edge of the big tower then throw"
+      },
+      {
+        "src": "screenshots/sunset-lv-3189-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -7614,7 +9882,16 @@
     "id": "haven-bili-01",
     "agent": "deadlock",
     "map": "haven",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-bili-01-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:19）"
+      },
+      {
+        "src": "screenshots/haven-bili-01-v2.webp",
+        "caption": "落點／效果（影片 0:23）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -7643,7 +9920,16 @@
     "id": "haven-bili-02",
     "agent": "deadlock",
     "map": "haven",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-bili-02-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:32）"
+      },
+      {
+        "src": "screenshots/haven-bili-02-v2.webp",
+        "caption": "落點／效果（影片 0:38）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -7672,7 +9958,16 @@
     "id": "haven-bili-03",
     "agent": "deadlock",
     "map": "haven",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-bili-03-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:46）"
+      },
+      {
+        "src": "screenshots/haven-bili-03-v2.webp",
+        "caption": "落點／效果（影片 0:50）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -7705,7 +10000,16 @@
     "id": "haven-bili-04",
     "agent": "deadlock",
     "map": "haven",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-bili-04-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:58）"
+      },
+      {
+        "src": "screenshots/haven-bili-04-v2.webp",
+        "caption": "落點／效果（影片 1:04）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -7733,7 +10037,16 @@
     "id": "haven-bili-05",
     "agent": "deadlock",
     "map": "haven",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-bili-05-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:08）"
+      },
+      {
+        "src": "screenshots/haven-bili-05-v2.webp",
+        "caption": "落點／效果（影片 1:10）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -7761,7 +10074,16 @@
     "id": "haven-bili-06",
     "agent": "deadlock",
     "map": "haven",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-bili-06-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:16）"
+      },
+      {
+        "src": "screenshots/haven-bili-06-v2.webp",
+        "caption": "落點／效果（影片 1:23）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -7794,7 +10116,16 @@
     "id": "haven-bili-07",
     "agent": "deadlock",
     "map": "haven",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-bili-07-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:32）"
+      },
+      {
+        "src": "screenshots/haven-bili-07-v2.webp",
+        "caption": "落點／效果（影片 1:40）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -7823,7 +10154,16 @@
     "id": "haven-bili-08",
     "agent": "deadlock",
     "map": "haven",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-bili-08-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:53）"
+      },
+      {
+        "src": "screenshots/haven-bili-08-v2.webp",
+        "caption": "落點／效果（影片 2:04）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -7856,7 +10196,16 @@
     "id": "haven-bili-09",
     "agent": "deadlock",
     "map": "haven",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-bili-09-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:14）"
+      },
+      {
+        "src": "screenshots/haven-bili-09-v2.webp",
+        "caption": "落點／效果（影片 2:20）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -7889,7 +10238,16 @@
     "id": "haven-bili-10",
     "agent": "deadlock",
     "map": "haven",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-bili-10-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:29）"
+      },
+      {
+        "src": "screenshots/haven-bili-10-v2.webp",
+        "caption": "落點／效果（影片 2:34）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -7922,7 +10280,16 @@
     "id": "haven-bili-11",
     "agent": "deadlock",
     "map": "haven",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-bili-11-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:38）"
+      },
+      {
+        "src": "screenshots/haven-bili-11-v2.webp",
+        "caption": "落點／效果（影片 2:43）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -7955,7 +10322,16 @@
     "id": "haven-bili-12",
     "agent": "deadlock",
     "map": "haven",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-bili-12-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:49）"
+      },
+      {
+        "src": "screenshots/haven-bili-12-v2.webp",
+        "caption": "落點／效果（影片 2:53）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "attack",
@@ -7989,7 +10365,16 @@
     "id": "haven-bili-13",
     "agent": "deadlock",
     "map": "haven",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-bili-13-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:01）"
+      },
+      {
+        "src": "screenshots/haven-bili-13-v2.webp",
+        "caption": "落點／效果（影片 3:08）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -8022,7 +10407,16 @@
     "id": "haven-bili-14",
     "agent": "deadlock",
     "map": "haven",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-bili-14-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:16）"
+      },
+      {
+        "src": "screenshots/haven-bili-14-v2.webp",
+        "caption": "落點／效果（影片 3:22）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -8055,7 +10449,16 @@
     "id": "haven-bili-15",
     "agent": "deadlock",
     "map": "haven",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-bili-15-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:28）"
+      },
+      {
+        "src": "screenshots/haven-bili-15-v2.webp",
+        "caption": "落點／效果（影片 3:29）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "attack",
@@ -8083,7 +10486,16 @@
     "id": "haven-bili-16",
     "agent": "deadlock",
     "map": "haven",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-bili-16-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:38）"
+      },
+      {
+        "src": "screenshots/haven-bili-16-v2.webp",
+        "caption": "落點／效果（影片 3:47）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -8117,7 +10529,16 @@
     "id": "haven-bili-17",
     "agent": "deadlock",
     "map": "haven",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-bili-17-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:59）"
+      },
+      {
+        "src": "screenshots/haven-bili-17-v2.webp",
+        "caption": "落點／效果（影片 4:07）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -8151,7 +10572,16 @@
     "id": "haven-bili-18",
     "agent": "deadlock",
     "map": "haven",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-bili-18-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 4:22）"
+      },
+      {
+        "src": "screenshots/haven-bili-18-v2.webp",
+        "caption": "落點／效果（影片 4:32）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -8185,7 +10615,16 @@
     "id": "haven-bili-19",
     "agent": "deadlock",
     "map": "haven",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-bili-19-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 4:44）"
+      },
+      {
+        "src": "screenshots/haven-bili-19-v2.webp",
+        "caption": "落點／效果（影片 4:52）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -8219,7 +10658,16 @@
     "id": "haven-bili-20",
     "agent": "deadlock",
     "map": "haven",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/haven-bili-20-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 5:01）"
+      },
+      {
+        "src": "screenshots/haven-bili-20-v2.webp",
+        "caption": "落點／效果（影片 5:07）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -8253,7 +10701,16 @@
     "id": "sunset-bili-01",
     "agent": "deadlock",
     "map": "sunset",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/sunset-bili-01-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:16）"
+      },
+      {
+        "src": "screenshots/sunset-bili-01-v2.webp",
+        "caption": "落點／效果（影片 0:23）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -8282,7 +10739,16 @@
     "id": "sunset-bili-02",
     "agent": "deadlock",
     "map": "sunset",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/sunset-bili-02-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:34）"
+      },
+      {
+        "src": "screenshots/sunset-bili-02-v2.webp",
+        "caption": "落點／效果（影片 0:43）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -8311,7 +10777,16 @@
     "id": "sunset-bili-03",
     "agent": "deadlock",
     "map": "sunset",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/sunset-bili-03-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:49）"
+      },
+      {
+        "src": "screenshots/sunset-bili-03-v2.webp",
+        "caption": "落點／效果（影片 0:53）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -8346,7 +10821,16 @@
     "id": "sunset-bili-04",
     "agent": "deadlock",
     "map": "sunset",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/sunset-bili-04-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:59）"
+      },
+      {
+        "src": "screenshots/sunset-bili-04-v2.webp",
+        "caption": "落點／效果（影片 1:05）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -8379,7 +10863,16 @@
     "id": "sunset-bili-05",
     "agent": "deadlock",
     "map": "sunset",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/sunset-bili-05-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:10）"
+      },
+      {
+        "src": "screenshots/sunset-bili-05-v2.webp",
+        "caption": "落點／效果（影片 1:13）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -8408,7 +10901,16 @@
     "id": "sunset-bili-06",
     "agent": "deadlock",
     "map": "sunset",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/sunset-bili-06-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:20）"
+      },
+      {
+        "src": "screenshots/sunset-bili-06-v2.webp",
+        "caption": "落點／效果（影片 1:29）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -8441,7 +10943,16 @@
     "id": "sunset-bili-07",
     "agent": "deadlock",
     "map": "sunset",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/sunset-bili-07-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:41）"
+      },
+      {
+        "src": "screenshots/sunset-bili-07-v2.webp",
+        "caption": "落點／效果（影片 1:50）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -8474,7 +10985,16 @@
     "id": "sunset-bili-08",
     "agent": "deadlock",
     "map": "sunset",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/sunset-bili-08-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:07）"
+      },
+      {
+        "src": "screenshots/sunset-bili-08-v2.webp",
+        "caption": "落點／效果（影片 2:20）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -8507,7 +11027,16 @@
     "id": "sunset-bili-09",
     "agent": "deadlock",
     "map": "sunset",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/sunset-bili-09-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:05）"
+      },
+      {
+        "src": "screenshots/sunset-bili-09-v2.webp",
+        "caption": "落點／效果（影片 3:20）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -8541,7 +11070,16 @@
     "id": "sunset-bili-10",
     "agent": "deadlock",
     "map": "sunset",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/sunset-bili-10-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:34）"
+      },
+      {
+        "src": "screenshots/sunset-bili-10-v2.webp",
+        "caption": "落點／效果（影片 3:43）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -8575,7 +11113,16 @@
     "id": "sunset-bili-11",
     "agent": "deadlock",
     "map": "sunset",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/sunset-bili-11-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:52）"
+      },
+      {
+        "src": "screenshots/sunset-bili-11-v2.webp",
+        "caption": "落點／效果（影片 3:58）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "attack",
@@ -8608,7 +11155,16 @@
     "id": "sunset-bili-12",
     "agent": "deadlock",
     "map": "sunset",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/sunset-bili-12-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 4:11）"
+      },
+      {
+        "src": "screenshots/sunset-bili-12-v2.webp",
+        "caption": "落點／效果（影片 4:20）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -8642,7 +11198,16 @@
     "id": "sunset-bili-13",
     "agent": "deadlock",
     "map": "sunset",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/sunset-bili-13-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 4:31）"
+      },
+      {
+        "src": "screenshots/sunset-bili-13-v2.webp",
+        "caption": "落點／效果（影片 4:40）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -8676,7 +11241,16 @@
     "id": "sunset-bili-14",
     "agent": "deadlock",
     "map": "sunset",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/sunset-bili-14-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 4:49）"
+      },
+      {
+        "src": "screenshots/sunset-bili-14-v2.webp",
+        "caption": "落點／效果（影片 4:56）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -8710,7 +11284,16 @@
     "id": "sunset-bili-15",
     "agent": "deadlock",
     "map": "sunset",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/sunset-bili-15-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 5:11）"
+      },
+      {
+        "src": "screenshots/sunset-bili-15-v2.webp",
+        "caption": "落點／效果（影片 5:26）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -8744,7 +11327,16 @@
     "id": "sunset-bili-16",
     "agent": "deadlock",
     "map": "sunset",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/sunset-bili-16-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 5:37）"
+      },
+      {
+        "src": "screenshots/sunset-bili-16-v2.webp",
+        "caption": "落點／效果（影片 5:44）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -8797,7 +11389,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/breeze-lv-3774-1.webp",
+        "caption": "圖 1：Stand anywhere on the middle of the marked box behind B Site (marked with a red line i…（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/breeze-lv-3774-2.webp",
+        "caption": "圖 2：Aim on the edge of the wall from the position you decided in the first step and throw …"
+      },
+      {
+        "src": "screenshots/breeze-lv-3774-3.webp",
+        "caption": "圖 3：Crouch and aim down sights for better precision, you can shoot through the edge of the…"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -8824,7 +11429,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/fracture-lv-7968-1.webp",
+        "caption": "圖 1：Everything is clear in the pictures <3（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/fracture-lv-7968-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/fracture-lv-7968-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -8852,7 +11470,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/fracture-lv-5424-1.webp",
+        "caption": "圖 1：2. You can see it in the picture（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/fracture-lv-5424-2.webp",
+        "caption": "圖 2：This method can be used to catch those who go to the site"
+      },
+      {
+        "src": "screenshots/fracture-lv-5424-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -8879,7 +11510,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/fracture-lv-2483-1.webp",
+        "caption": "圖 1：Get into this ping as shown in the picture（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/fracture-lv-2483-2.webp",
+        "caption": "圖 2：Aim at the start of the line on the wall as shown"
+      },
+      {
+        "src": "screenshots/fracture-lv-2483-3.webp",
+        "caption": "圖 3：Jump throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -8907,7 +11551,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/fracture-lv-2757-1.webp",
+        "caption": "圖 1：Stand in a dish, by the rubble as shown.（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/fracture-lv-2757-2.webp",
+        "caption": "圖 2：Shoot your ult in the middle off the stone slab."
+      },
+      {
+        "src": "screenshots/fracture-lv-2757-3.webp",
+        "caption": "圖 3：It will bounce and hit the wall or floor depending on how high you put it."
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -8933,7 +11590,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/fracture-lv-2481-1.webp",
+        "caption": "圖 1：Stand next to this door in arcade（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/fracture-lv-2481-2.webp",
+        "caption": "圖 2：Aim at the corner of this roof"
+      },
+      {
+        "src": "screenshots/fracture-lv-2481-3.webp",
+        "caption": "圖 3：Regular throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -8959,7 +11629,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/fracture-lv-2482-1.webp",
+        "caption": "圖 1：Stand in this corner as shown in the picture（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/fracture-lv-2482-2.webp",
+        "caption": "圖 2：Aim at this roof"
+      },
+      {
+        "src": "screenshots/fracture-lv-2482-3.webp",
+        "caption": "圖 3：Regular throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -8986,7 +11669,24 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/icebox-lv-4934-1.webp",
+        "caption": "圖 1：Stand at attacker side next to the small boxes in mid before the barrier drops.（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/icebox-lv-4934-2.webp",
+        "caption": "圖 2：Make sure that the Horizontal line between barrier and sensor is inside the snow spot …"
+      },
+      {
+        "src": "screenshots/icebox-lv-4934-3.webp",
+        "caption": "圖 3：Make a jump throw. Right before you start dropping back down, throw the gravnet."
+      },
+      {
+        "src": "screenshots/icebox-lv-4934-4.webp",
+        "caption": "圖 4"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -9013,7 +11713,28 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/icebox-lv-3557-1.webp",
+        "caption": "圖 1：Stand against this wall then walk until the rope touches the corner of the wall（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/icebox-lv-3557-2.webp",
+        "caption": "圖 2：Aim like shown (Image 4)"
+      },
+      {
+        "src": "screenshots/icebox-lv-3557-3.webp",
+        "caption": "圖 3：Left click"
+      },
+      {
+        "src": "screenshots/icebox-lv-3557-4.webp",
+        "caption": "圖 4"
+      },
+      {
+        "src": "screenshots/icebox-lv-3557-5.webp",
+        "caption": "圖 5"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -9041,7 +11762,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/icebox-lv-4935-1.webp",
+        "caption": "圖 1：Stand on top of the two gray/orange-striped boxes inside of A-Belt.（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/icebox-lv-4935-2.webp",
+        "caption": "圖 2：Align your crosshair with the placement shown in the picture."
+      },
+      {
+        "src": "screenshots/icebox-lv-4935-3.webp",
+        "caption": "圖 3：Make an early jump-throw to make sure it lands inside of tube."
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -9068,7 +11802,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/icebox-lv-5412-1.webp",
+        "caption": "圖 1：Everything is clear in the pictures :3（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/icebox-lv-5412-2.webp",
+        "caption": "圖 2"
+      },
+      {
+        "src": "screenshots/icebox-lv-5412-3.webp",
+        "caption": "圖 3"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -9094,7 +11841,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/pearl-lv-7375-1.webp",
+        "caption": "圖 1：Stand in this corner（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/pearl-lv-7375-2.webp",
+        "caption": "圖 2：Align the edge of your HUD with the edge of the box"
+      },
+      {
+        "src": "screenshots/pearl-lv-7375-3.webp",
+        "caption": "圖 3：Stand still and fire"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -9121,7 +11881,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/pearl-lv-2476-1.webp",
+        "caption": "圖 1：Go into this corner as shown（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/pearl-lv-2476-2.webp",
+        "caption": "圖 2：Aim at the lightning"
+      },
+      {
+        "src": "screenshots/pearl-lv-2476-3.webp",
+        "caption": "圖 3：Jump throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -9147,7 +11920,20 @@
       }
     ],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/pearl-lv-2477-1.webp",
+        "caption": "圖 1：Go into this corner as shown（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/pearl-lv-2477-2.webp",
+        "caption": "圖 2：Aim at this rafter"
+      },
+      {
+        "src": "screenshots/pearl-lv-2477-3.webp",
+        "caption": "圖 3：Regular throw"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -9168,7 +11954,28 @@
     },
     "targets": [],
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/pearl-lv-149-1.webp",
+        "caption": "整套佈置總覽（截圖來源：lineupsvalorant.com）"
+      },
+      {
+        "src": "screenshots/pearl-lv-149-2.webp",
+        "caption": "佈置步驟圖 1"
+      },
+      {
+        "src": "screenshots/pearl-lv-149-3.webp",
+        "caption": "佈置步驟圖 2"
+      },
+      {
+        "src": "screenshots/pearl-lv-149-4.webp",
+        "caption": "佈置步驟圖 3"
+      },
+      {
+        "src": "screenshots/pearl-lv-149-5.webp",
+        "caption": "佈置步驟圖 4"
+      }
+    ],
     "createdAt": "2026-12-20"
   },
   {
@@ -9632,7 +12439,16 @@
     "id": "abyss-bili-01",
     "agent": "deadlock",
     "map": "abyss",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-bili-01-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:16）"
+      },
+      {
+        "src": "screenshots/abyss-bili-01-v2.webp",
+        "caption": "落點／效果（影片 0:20）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -9661,7 +12477,16 @@
     "id": "abyss-bili-02",
     "agent": "deadlock",
     "map": "abyss",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-bili-02-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:26）"
+      },
+      {
+        "src": "screenshots/abyss-bili-02-v2.webp",
+        "caption": "落點／效果（影片 0:32）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -9699,7 +12524,16 @@
     "id": "abyss-bili-03",
     "agent": "deadlock",
     "map": "abyss",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-bili-03-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:37）"
+      },
+      {
+        "src": "screenshots/abyss-bili-03-v2.webp",
+        "caption": "落點／效果（影片 0:41）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -9727,7 +12561,16 @@
     "id": "abyss-bili-04",
     "agent": "deadlock",
     "map": "abyss",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-bili-04-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:59）"
+      },
+      {
+        "src": "screenshots/abyss-bili-04-v2.webp",
+        "caption": "落點／效果（影片 1:19）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -9762,7 +12605,16 @@
     "id": "abyss-bili-05",
     "agent": "deadlock",
     "map": "abyss",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-bili-05-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:40）"
+      },
+      {
+        "src": "screenshots/abyss-bili-05-v2.webp",
+        "caption": "落點／效果（影片 1:41）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -9790,7 +12642,16 @@
     "id": "abyss-bili-06",
     "agent": "deadlock",
     "map": "abyss",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-bili-06-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:47）"
+      },
+      {
+        "src": "screenshots/abyss-bili-06-v2.webp",
+        "caption": "落點／效果（影片 1:52）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -9823,7 +12684,16 @@
     "id": "abyss-bili-07",
     "agent": "deadlock",
     "map": "abyss",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-bili-07-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:59）"
+      },
+      {
+        "src": "screenshots/abyss-bili-07-v2.webp",
+        "caption": "落點／效果（影片 2:05）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -9857,7 +12727,16 @@
     "id": "abyss-bili-08",
     "agent": "deadlock",
     "map": "abyss",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-bili-08-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:14）"
+      },
+      {
+        "src": "screenshots/abyss-bili-08-v2.webp",
+        "caption": "落點／效果（影片 2:23）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -9891,7 +12770,16 @@
     "id": "abyss-bili-09",
     "agent": "deadlock",
     "map": "abyss",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-bili-09-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:35）"
+      },
+      {
+        "src": "screenshots/abyss-bili-09-v2.webp",
+        "caption": "落點／效果（影片 2:46）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -9919,7 +12807,16 @@
     "id": "abyss-bili-10",
     "agent": "deadlock",
     "map": "abyss",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-bili-10-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:53）"
+      },
+      {
+        "src": "screenshots/abyss-bili-10-v2.webp",
+        "caption": "落點／效果（影片 2:58）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -9947,7 +12844,16 @@
     "id": "abyss-bili-11",
     "agent": "deadlock",
     "map": "abyss",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-bili-11-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:08）"
+      },
+      {
+        "src": "screenshots/abyss-bili-11-v2.webp",
+        "caption": "落點／效果（影片 3:16）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -9981,7 +12887,16 @@
     "id": "abyss-bili-12",
     "agent": "deadlock",
     "map": "abyss",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-bili-12-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:23）"
+      },
+      {
+        "src": "screenshots/abyss-bili-12-v2.webp",
+        "caption": "落點／效果（影片 3:29）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -10014,7 +12929,16 @@
     "id": "abyss-bili-13",
     "agent": "deadlock",
     "map": "abyss",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-bili-13-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:40）"
+      },
+      {
+        "src": "screenshots/abyss-bili-13-v2.webp",
+        "caption": "落點／效果（影片 3:49）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "attack",
@@ -10048,7 +12972,16 @@
     "id": "abyss-bili-14",
     "agent": "deadlock",
     "map": "abyss",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-bili-14-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:58）"
+      },
+      {
+        "src": "screenshots/abyss-bili-14-v2.webp",
+        "caption": "落點／效果（影片 4:05）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "attack",
@@ -10076,7 +13009,16 @@
     "id": "abyss-bili-15",
     "agent": "deadlock",
     "map": "abyss",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-bili-15-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 4:25）"
+      },
+      {
+        "src": "screenshots/abyss-bili-15-v2.webp",
+        "caption": "落點／效果（影片 4:44）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -10110,7 +13052,16 @@
     "id": "abyss-bili-16",
     "agent": "deadlock",
     "map": "abyss",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-bili-16-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 4:59）"
+      },
+      {
+        "src": "screenshots/abyss-bili-16-v2.webp",
+        "caption": "落點／效果（影片 5:07）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -10144,7 +13095,16 @@
     "id": "abyss-bili-17",
     "agent": "deadlock",
     "map": "abyss",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-bili-17-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 5:20）"
+      },
+      {
+        "src": "screenshots/abyss-bili-17-v2.webp",
+        "caption": "落點／效果（影片 5:32）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -10178,7 +13138,16 @@
     "id": "abyss-bili-18",
     "agent": "deadlock",
     "map": "abyss",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-bili-18-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:46）"
+      },
+      {
+        "src": "screenshots/abyss-bili-18-v2.webp",
+        "caption": "落點／效果（影片 0:58）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "attack",
@@ -10212,7 +13181,16 @@
     "id": "abyss-bili-19",
     "agent": "deadlock",
     "map": "abyss",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-bili-19-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:41）"
+      },
+      {
+        "src": "screenshots/abyss-bili-19-v2.webp",
+        "caption": "落點／效果（影片 1:52）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -10246,7 +13224,16 @@
     "id": "abyss-bili-20",
     "agent": "deadlock",
     "map": "abyss",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-bili-20-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:05）"
+      },
+      {
+        "src": "screenshots/abyss-bili-20-v2.webp",
+        "caption": "落點／效果（影片 2:16）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "attack",
@@ -10281,7 +13268,16 @@
     "id": "fracture-bili-01",
     "agent": "deadlock",
     "map": "fracture",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/fracture-bili-01-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:20）"
+      },
+      {
+        "src": "screenshots/fracture-bili-01-v2.webp",
+        "caption": "落點／效果（影片 0:26）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -10321,7 +13317,16 @@
     "id": "fracture-bili-02",
     "agent": "deadlock",
     "map": "fracture",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/fracture-bili-02-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:35）"
+      },
+      {
+        "src": "screenshots/fracture-bili-02-v2.webp",
+        "caption": "落點／效果（影片 0:43）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -10361,7 +13366,16 @@
     "id": "fracture-bili-03",
     "agent": "deadlock",
     "map": "fracture",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/fracture-bili-03-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:49）"
+      },
+      {
+        "src": "screenshots/fracture-bili-03-v2.webp",
+        "caption": "落點／效果（影片 0:53）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -10400,7 +13414,16 @@
     "id": "fracture-bili-04",
     "agent": "deadlock",
     "map": "fracture",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/fracture-bili-04-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:14）"
+      },
+      {
+        "src": "screenshots/fracture-bili-04-v2.webp",
+        "caption": "落點／效果（影片 1:35）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -10435,7 +13458,16 @@
     "id": "fracture-bili-05",
     "agent": "deadlock",
     "map": "fracture",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/fracture-bili-05-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:58）"
+      },
+      {
+        "src": "screenshots/fracture-bili-05-v2.webp",
+        "caption": "落點／效果（影片 2:11）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -10475,7 +13507,16 @@
     "id": "fracture-bili-06",
     "agent": "deadlock",
     "map": "fracture",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/fracture-bili-06-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:26）"
+      },
+      {
+        "src": "screenshots/fracture-bili-06-v2.webp",
+        "caption": "落點／效果（影片 2:35）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -10509,7 +13550,16 @@
     "id": "fracture-bili-07",
     "agent": "deadlock",
     "map": "fracture",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/fracture-bili-07-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:46）"
+      },
+      {
+        "src": "screenshots/fracture-bili-07-v2.webp",
+        "caption": "落點／效果（影片 2:52）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -10548,7 +13598,16 @@
     "id": "fracture-bili-08",
     "agent": "deadlock",
     "map": "fracture",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/fracture-bili-08-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:59）"
+      },
+      {
+        "src": "screenshots/fracture-bili-08-v2.webp",
+        "caption": "落點／效果（影片 3:05）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -10587,7 +13646,16 @@
     "id": "fracture-bili-09",
     "agent": "deadlock",
     "map": "fracture",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/fracture-bili-09-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:13）"
+      },
+      {
+        "src": "screenshots/fracture-bili-09-v2.webp",
+        "caption": "落點／效果（影片 3:20）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -10626,7 +13694,16 @@
     "id": "fracture-bili-10",
     "agent": "deadlock",
     "map": "fracture",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/fracture-bili-10-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:28）"
+      },
+      {
+        "src": "screenshots/fracture-bili-10-v2.webp",
+        "caption": "落點／效果（影片 3:35）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "attack",
@@ -10661,7 +13738,16 @@
     "id": "fracture-bili-11",
     "agent": "deadlock",
     "map": "fracture",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/fracture-bili-11-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 4:02）"
+      },
+      {
+        "src": "screenshots/fracture-bili-11-v2.webp",
+        "caption": "落點／效果（影片 4:26）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -10701,7 +13787,16 @@
     "id": "pearl-bili-01",
     "agent": "deadlock",
     "map": "pearl",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/pearl-bili-01-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:20）"
+      },
+      {
+        "src": "screenshots/pearl-bili-01-v2.webp",
+        "caption": "落點／效果（影片 0:28）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -10741,7 +13836,16 @@
     "id": "pearl-bili-02",
     "agent": "deadlock",
     "map": "pearl",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/pearl-bili-02-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:41）"
+      },
+      {
+        "src": "screenshots/pearl-bili-02-v2.webp",
+        "caption": "落點／效果（影片 0:52）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -10775,7 +13879,16 @@
     "id": "pearl-bili-03",
     "agent": "deadlock",
     "map": "pearl",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/pearl-bili-03-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:01）"
+      },
+      {
+        "src": "screenshots/pearl-bili-03-v2.webp",
+        "caption": "落點／效果（影片 1:08）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -10815,7 +13928,16 @@
     "id": "pearl-bili-04",
     "agent": "deadlock",
     "map": "pearl",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/pearl-bili-04-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:20）"
+      },
+      {
+        "src": "screenshots/pearl-bili-04-v2.webp",
+        "caption": "落點／效果（影片 1:32）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -10854,7 +13976,16 @@
     "id": "pearl-bili-05",
     "agent": "deadlock",
     "map": "pearl",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/pearl-bili-05-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:43）"
+      },
+      {
+        "src": "screenshots/pearl-bili-05-v2.webp",
+        "caption": "落點／效果（影片 1:49）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -10894,7 +14025,16 @@
     "id": "pearl-bili-06",
     "agent": "deadlock",
     "map": "pearl",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/pearl-bili-06-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:56）"
+      },
+      {
+        "src": "screenshots/pearl-bili-06-v2.webp",
+        "caption": "落點／效果（影片 2:01）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "attack",
@@ -10934,7 +14074,16 @@
     "id": "pearl-bili-07",
     "agent": "deadlock",
     "map": "pearl",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/pearl-bili-07-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:07）"
+      },
+      {
+        "src": "screenshots/pearl-bili-07-v2.webp",
+        "caption": "落點／效果（影片 2:11）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -10973,7 +14122,16 @@
     "id": "pearl-bili-08",
     "agent": "deadlock",
     "map": "pearl",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/pearl-bili-08-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:19）"
+      },
+      {
+        "src": "screenshots/pearl-bili-08-v2.webp",
+        "caption": "落點／效果（影片 2:23）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "attack",
@@ -11008,7 +14166,16 @@
     "id": "pearl-bili-09",
     "agent": "deadlock",
     "map": "pearl",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/pearl-bili-09-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:29）"
+      },
+      {
+        "src": "screenshots/pearl-bili-09-v2.webp",
+        "caption": "落點／效果（影片 2:35）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "attack",
@@ -11048,7 +14215,16 @@
     "id": "pearl-bili-10",
     "agent": "deadlock",
     "map": "pearl",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/pearl-bili-10-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:49）"
+      },
+      {
+        "src": "screenshots/pearl-bili-10-v2.webp",
+        "caption": "落點／效果（影片 3:01）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -11087,7 +14263,16 @@
     "id": "pearl-bili-11",
     "agent": "deadlock",
     "map": "pearl",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/pearl-bili-11-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:23）"
+      },
+      {
+        "src": "screenshots/pearl-bili-11-v2.webp",
+        "caption": "落點／效果（影片 3:41）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -11127,7 +14312,16 @@
     "id": "pearl-bili-12",
     "agent": "deadlock",
     "map": "pearl",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/pearl-bili-12-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:53）"
+      },
+      {
+        "src": "screenshots/pearl-bili-12-v2.webp",
+        "caption": "落點／效果（影片 4:02）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -11167,7 +14361,16 @@
     "id": "pearl-bili-13",
     "agent": "deadlock",
     "map": "pearl",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/pearl-bili-13-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 4:14）"
+      },
+      {
+        "src": "screenshots/pearl-bili-13-v2.webp",
+        "caption": "落點／效果（影片 4:25）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -11208,7 +14411,16 @@
     "id": "pearl-bili-14",
     "agent": "deadlock",
     "map": "pearl",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/pearl-bili-14-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 4:34）"
+      },
+      {
+        "src": "screenshots/pearl-bili-14-v2.webp",
+        "caption": "落點／效果（影片 4:40）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -11248,7 +14460,16 @@
     "id": "breeze-bili-01",
     "agent": "deadlock",
     "map": "breeze",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/breeze-bili-01-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:14）"
+      },
+      {
+        "src": "screenshots/breeze-bili-01-v2.webp",
+        "caption": "落點／效果（影片 0:20）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -11287,7 +14508,16 @@
     "id": "breeze-bili-02",
     "agent": "deadlock",
     "map": "breeze",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/breeze-bili-02-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:38）"
+      },
+      {
+        "src": "screenshots/breeze-bili-02-v2.webp",
+        "caption": "落點／效果（影片 0:58）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -11323,7 +14553,16 @@
     "id": "breeze-bili-03",
     "agent": "deadlock",
     "map": "breeze",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/breeze-bili-03-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:11）"
+      },
+      {
+        "src": "screenshots/breeze-bili-03-v2.webp",
+        "caption": "落點／效果（影片 1:17）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -11363,7 +14602,16 @@
     "id": "breeze-bili-04",
     "agent": "deadlock",
     "map": "breeze",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/breeze-bili-04-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:29）"
+      },
+      {
+        "src": "screenshots/breeze-bili-04-v2.webp",
+        "caption": "落點／效果（影片 1:40）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -11402,7 +14650,16 @@
     "id": "breeze-bili-05",
     "agent": "deadlock",
     "map": "breeze",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/breeze-bili-05-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:58）"
+      },
+      {
+        "src": "screenshots/breeze-bili-05-v2.webp",
+        "caption": "落點／效果（影片 2:02）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -11442,7 +14699,16 @@
     "id": "breeze-bili-06",
     "agent": "deadlock",
     "map": "breeze",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/breeze-bili-06-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:49）"
+      },
+      {
+        "src": "screenshots/breeze-bili-06-v2.webp",
+        "caption": "落點／效果（影片 2:56）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -11482,7 +14748,16 @@
     "id": "breeze-bili-07",
     "agent": "deadlock",
     "map": "breeze",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/breeze-bili-07-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:02）"
+      },
+      {
+        "src": "screenshots/breeze-bili-07-v2.webp",
+        "caption": "落點／效果（影片 3:07）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -11522,7 +14797,16 @@
     "id": "breeze-bili-08",
     "agent": "deadlock",
     "map": "breeze",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/breeze-bili-08-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:13）"
+      },
+      {
+        "src": "screenshots/breeze-bili-08-v2.webp",
+        "caption": "落點／效果（影片 3:20）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -11562,7 +14846,16 @@
     "id": "breeze-bili-09",
     "agent": "deadlock",
     "map": "breeze",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/breeze-bili-09-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:26）"
+      },
+      {
+        "src": "screenshots/breeze-bili-09-v2.webp",
+        "caption": "落點／效果（影片 3:32）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -11603,7 +14896,16 @@
     "id": "breeze-bili-10",
     "agent": "deadlock",
     "map": "breeze",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/breeze-bili-10-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:46）"
+      },
+      {
+        "src": "screenshots/breeze-bili-10-v2.webp",
+        "caption": "落點／效果（影片 3:56）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -11643,7 +14945,16 @@
     "id": "breeze-bili-11",
     "agent": "deadlock",
     "map": "breeze",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/breeze-bili-11-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 4:10）"
+      },
+      {
+        "src": "screenshots/breeze-bili-11-v2.webp",
+        "caption": "落點／效果（影片 4:16）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -11683,7 +14994,16 @@
     "id": "breeze-bili-12",
     "agent": "deadlock",
     "map": "breeze",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/breeze-bili-12-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 4:29）"
+      },
+      {
+        "src": "screenshots/breeze-bili-12-v2.webp",
+        "caption": "落點／效果（影片 4:43）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -11724,7 +15044,16 @@
     "id": "icebox-bili-01",
     "agent": "deadlock",
     "map": "icebox",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/icebox-bili-01-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 0:47）"
+      },
+      {
+        "src": "screenshots/icebox-bili-01-v2.webp",
+        "caption": "落點／效果（影片 0:53）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "defense",
@@ -11763,7 +15092,16 @@
     "id": "icebox-bili-02",
     "agent": "deadlock",
     "map": "icebox",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/icebox-bili-02-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:07）"
+      },
+      {
+        "src": "screenshots/icebox-bili-02-v2.webp",
+        "caption": "落點／效果（影片 1:20）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -11802,7 +15140,16 @@
     "id": "icebox-bili-03",
     "agent": "deadlock",
     "map": "icebox",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/icebox-bili-03-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 1:35）"
+      },
+      {
+        "src": "screenshots/icebox-bili-03-v2.webp",
+        "caption": "落點／效果（影片 1:47）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "C",
     "side": "defense",
@@ -11841,7 +15188,16 @@
     "id": "icebox-bili-04",
     "agent": "deadlock",
     "map": "icebox",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/icebox-bili-04-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:01）"
+      },
+      {
+        "src": "screenshots/icebox-bili-04-v2.webp",
+        "caption": "落點／效果（影片 2:11）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "Q",
     "side": "defense",
@@ -11875,7 +15231,16 @@
     "id": "icebox-bili-05",
     "agent": "deadlock",
     "map": "icebox",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/icebox-bili-05-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:26）"
+      },
+      {
+        "src": "screenshots/icebox-bili-05-v2.webp",
+        "caption": "落點／效果（影片 2:38）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -11915,7 +15280,16 @@
     "id": "icebox-bili-06",
     "agent": "deadlock",
     "map": "icebox",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/icebox-bili-06-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 2:55）"
+      },
+      {
+        "src": "screenshots/icebox-bili-06-v2.webp",
+        "caption": "落點／效果（影片 3:08）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "E",
     "side": "attack",
@@ -11955,7 +15329,16 @@
     "id": "icebox-bili-07",
     "agent": "deadlock",
     "map": "icebox",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/icebox-bili-07-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:23）"
+      },
+      {
+        "src": "screenshots/icebox-bili-07-v2.webp",
+        "caption": "落點／效果（影片 3:32）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
@@ -11995,7 +15378,16 @@
     "id": "icebox-bili-08",
     "agent": "deadlock",
     "map": "icebox",
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/icebox-bili-08-v1.webp",
+        "caption": "瞄準畫面（推估時間點，影片 3:56）"
+      },
+      {
+        "src": "screenshots/icebox-bili-08-v2.webp",
+        "caption": "落點／效果（影片 4:19）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "ability": "X",
     "side": "attack",
