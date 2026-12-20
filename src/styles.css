@@ -741,6 +741,10 @@ a {
   border-top: 1px solid var(--line);
 }
 
+.sheet-toggle {
+  display: none;
+}
+
 /* ---------- 手機 ---------- */
 @media (max-width: 820px) {
   .topbar {
@@ -767,13 +771,52 @@ a {
     padding: 4px 8px;
   }
 
+  /* 打開說明時把地圖分頁和篩選列藏起來，空間留給地圖 */
+  .app.panel-open .map-tabs,
+  .app.panel-open .toolbar,
+  .app.panel-open .brand .small {
+    display: none;
+  }
+  .app.panel-open .topbar {
+    padding: 6px 12px;
+  }
+  .app.panel-open .brand img {
+    width: 26px;
+    height: 26px;
+  }
+
+  .sheet-toggle {
+    display: block;
+    width: calc(100% + 32px);
+    margin: -16px -16px 10px;
+    padding: 8px;
+    background: var(--bg-3);
+    border: none;
+    border-bottom: 1px solid var(--line);
+    border-radius: 14px 14px 0 0;
+    color: var(--muted);
+    font-size: 13px;
+    position: sticky;
+    top: -16px;
+    z-index: 2;
+  }
+  .panel.collapsed {
+    height: auto;
+    max-height: none;
+    overflow: hidden;
+  }
+  /* 收起時只留標題列 */
+  .panel.collapsed .detail > :not(.detail-head) {
+    display: none;
+  }
+
   /* 面板改成下半部抽屜，只在有選取或編輯時出現，地圖縮到上半部 */
   .layout {
     flex-direction: column;
   }
   .panel {
     width: auto;
-    height: 50vh;
+    height: 52vh;
     flex-shrink: 0;
     border-left: none;
     border-top: 1px solid var(--line);

@@ -41,8 +41,11 @@ interface Props {
   svg?: ReactNode;
   children?: ReactNode;
   cursor?: CSSProperties['cursor'];
-  /** key 改變時把 point 平移到畫面中央（若已在中央區域內且 always 為 false 則不動） */
-  focus?: { key: string; point: Point; always?: boolean } | null;
+  /**
+   * key 改變時把 points 移到畫面中央（若已在中央區域內且 always 為 false 則不動）。
+   * fit 為 true 時同時縮放，讓所有 points 塞進畫面
+   */
+  focus?: { key: string; points: Point[]; always?: boolean; fit?: boolean } | null;
 }
 
 export function MapCanvas({ image, resetKey, onMapClick, svg, children, cursor, focus }: Props) {
@@ -100,8 +103,20 @@ export function MapCanvas({ image, resetKey, onMapClick, svg, children, cursor, 
     // 版面可能在同一次 render 改變（抽屜出現），直接量最新尺寸，並更新 sizeRef 讓 ResizeObserver 不重複位移
     const { w, h } = measure();
     const v = viewRef.current;
-    const px = v.tx + focus.point.x * side * v.scale;
-    const py = v.ty + focus.point.y * side * v.scale;
+    const xs = focus.points.map((p) => p.x);
+    const ys = focus.points.map((p) => p.y);
+    const cx = (Math.min(...xs) + Math.max(...xs)) / 2;
+    const cy = (Math.min(...ys) + Math.max(...ys)) / 2;
+    if (focus.fit) {
+      // 讓站位到落點的範圍佔畫面約 60%，最少放大到看得清楚、最多 4 倍
+      const bw = (Math.max(...xs) - Math.min(...xs)) * side;
+      const bh = (Math.max(...ys) - Math.min(...ys)) * side;
+      const scale = clamp(Math.min((w * 0.6) / Math.max(bw, 1), (h * 0.6) / Math.max(bh, 1)), 1.2, 4);
+      setView({ scale, tx: w / 2 - cx * side * scale, ty: h / 2 - cy * side * scale });
+      return;
+    }
+    const px = v.tx + cx * side * v.scale;
+    const py = v.ty + cy * side * v.scale;
     const m = 0.2;
     const inside = px > w * m && px < w * (1 - m) && py > h * m && py < h * (1 - m);
     if (focus.always || !inside) setView({ ...v, tx: v.tx + w / 2 - px, ty: v.ty + h / 2 - py });

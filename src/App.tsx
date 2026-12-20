@@ -59,6 +59,9 @@ export default function App() {
   const [showCallouts, setShowCallouts] = useState(() => loadPref('showCallouts', true));
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [edit, setEdit] = useState<EditState | null>(null);
+  // 手機上說明面板可以收起，只留標題列，讓地圖幾乎全螢幕
+  const [sheetCollapsed, setSheetCollapsed] = useState(false);
+  useEffect(() => setSheetCollapsed(false), [selectedId]);
 
   const map = game.maps.find((m) => m.id === mapId)!;
 
@@ -187,7 +190,7 @@ export default function App() {
   const placing = edit && (edit.step === 'stand' || edit.step === 'targets');
 
   return (
-    <div className="app">
+    <div className={`app ${selected || edit ? 'panel-open' : ''}`}>
       <header className="topbar">
         <div className="brand">
           <img src={asset(agent.icon)} alt="" />
@@ -310,9 +313,10 @@ export default function App() {
               selected && !edit
                 ? {
                     key: selected.id,
-                    point: centerOf([selected.stand, ...selected.targets]),
-                    // 手機上抽屜會擋住地圖，一律置中
-                    always: matchMedia('(max-width: 820px)').matches,
+                    points: [selected.stand, ...selected.targets],
+                    // 手機上地圖區很小，一律置中並放大到點位
+                    always: isMobile(),
+                    fit: isMobile(),
                   }
                 : null
             }
@@ -342,7 +346,15 @@ export default function App() {
           {!edit && onSide.length > 0 && visible.length === 0 && <div className="empty-hint">沒有符合篩選條件的點位</div>}
         </section>
 
-        <aside className="panel" key={edit ? `edit-${edit.draft.id}` : (selectedId ?? 'list')}>
+        <aside
+          className={`panel ${selected && !edit && sheetCollapsed ? 'collapsed' : ''}`}
+          key={edit ? `edit-${edit.draft.id}` : (selectedId ?? 'list')}
+        >
+          {selected && !edit && (
+            <button className="sheet-toggle" onClick={() => setSheetCollapsed((c) => !c)}>
+              {sheetCollapsed ? '▲ 展開說明' : '▼ 收起說明，看地圖'}
+            </button>
+          )}
           {edit && Editor ? (
             <Suspense fallback={<div className="muted">載入編輯器…</div>}>
               <Editor
@@ -376,11 +388,7 @@ export default function App() {
   );
 }
 
-function centerOf(points: Point[]): Point {
-  const xs = points.map((p) => p.x);
-  const ys = points.map((p) => p.y);
-  return { x: (Math.min(...xs) + Math.max(...xs)) / 2, y: (Math.min(...ys) + Math.max(...ys)) / 2 };
-}
+const isMobile = () => matchMedia('(max-width: 820px)').matches;
 
 // ---- 標記元件 ----
 
