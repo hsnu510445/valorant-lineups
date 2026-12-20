@@ -2878,7 +2878,13 @@
     "id": "split-ed-04",
     "agent": "deadlock",
     "map": "split",
-    "videos": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1cYCXzCEWa",
+        "start": 95,
+        "end": 105
+      }
+    ],
     "screenshots": [],
     "createdAt": "2026-12-20",
     "ability": "C",
@@ -2886,10 +2892,11 @@
     "site": "B",
     "tags": [
       "待驗證",
-      "佈置"
+      "佈置",
+      "多來源"
     ],
     "title": "B 防守：天羅地網封 B Main",
-    "description": "原文：\"Place your wall on main, this will ensure no one can enter site with ease. Use one of your sound sensors on default and the other on pillar.\"\n整套 B 防守：牆封 B Main，聲波一顆放預設下包點、一顆放柱子。目標是對方一進點就拿人頭，不是打回防（也可以自己改成回防用）。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Setups On Split〉(2025-02) https://esportsdriven.com/valorant/guides/2340/x",
+    "description": "🎬 B 站影片印證（爱睡觉无畏契约〈钢索 霓虹町 B点防守道具〉2026-12-14，最新）：天羅地網封 B Main 走道。\n原文：\"Place your wall on main, this will ensure no one can enter site with ease. Use one of your sound sensors on default and the other on pillar.\"\n整套 B 防守：牆封 B Main，聲波一顆放預設下包點、一顆放柱子。目標是對方一進點就拿人頭，不是打回防（也可以自己改成回防用）。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Setups On Split〉(2025-02) https://esportsdriven.com/valorant/guides/2340/x",
     "stand": {
       "x": 0.34,
       "y": 0.85
@@ -2905,7 +2912,13 @@
     "id": "split-ed-05",
     "agent": "deadlock",
     "map": "split",
-    "videos": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1cYCXzCEWa",
+        "start": 0,
+        "end": 55
+      }
+    ],
     "screenshots": [],
     "createdAt": "2026-12-20",
     "ability": "Q",
@@ -2913,10 +2926,11 @@
     "site": "B",
     "tags": [
       "待驗證",
-      "佈置"
+      "佈置",
+      "多來源"
     ],
     "title": "B 防守：聲波放 B 預設下包點",
-    "description": "搭配「天羅地網封 B Main」，第一顆聲波。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Split〉(2025-02) https://esportsdriven.com/valorant/guides/2340/x",
+    "description": "🎬 B 站影片印證（爱睡觉无畏契约 2026-12-14）：聲波放在 B Main 出口地上、以及包點箱子旁，示範了好幾個位置。影片 0:55～1:31 還有看守 B 樓梯 / Heaven 方向的聲波位置。\n搭配「天羅地網封 B Main」，第一顆聲波。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Split〉(2025-02) https://esportsdriven.com/valorant/guides/2340/x",
     "stand": {
       "x": 0.36,
       "y": 0.87
@@ -3132,6 +3146,2354 @@
       {
         "x": 0.354,
         "y": 0.274
+      }
+    ]
+  },
+  {
+    "id": "abyss-lv-6001",
+    "agent": "deadlock",
+    "ability": "X",
+    "map": "abyss",
+    "side": "attack",
+    "site": "A",
+    "title": "大招：A Main → A Security（ult From A Main to A Security）",
+    "description": "原標題：Deadlock ult From A Main to A Security\n從 A Main（A 要道） 到 A Security（A 警衛室）\n\n步驟（原文）：\n1. Get as close as you can to the grey part of the wall\n2. Use Ult\n3. Line up the side of Annihilation with the corner in the photo\n4. Fire away\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（TeoIsTheo，2025-7-30 上傳）https://lineupsvalorant.com/?id=6001",
+    "tags": [
+      "待驗證",
+      "大招"
+    ],
+    "stand": {
+      "x": 0.6337,
+      "y": 0.1922
+    },
+    "targets": [
+      {
+        "x": 0.259,
+        "y": 0.1031
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "abyss-lv-4697",
+    "agent": "deadlock",
+    "ability": "C",
+    "map": "abyss",
+    "side": "defense",
+    "site": "A",
+    "title": "天羅地網：A Site → A Tower（Quick A Tower Wall）",
+    "description": "原標題：Quick A Tower Wall\n從 A Site（A 據點） 到 A Tower（A 塔樓）\n\n步驟（原文）：\n1. Stand in this corner\n2. Aim slightly up and left of this corner\n3. Jump and throw\nCuts off tower from link and vent\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（WizarTheGreat，2024-12-11 上傳）https://lineupsvalorant.com/?id=4697",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.4838,
+      "y": 0.1517
+    },
+    "targets": [
+      {
+        "x": 0.4899,
+        "y": 0.255
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "abyss-ed-01",
+    "agent": "deadlock",
+    "map": "abyss",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：天羅地網封 A Main（聽到腳步再丟）",
+    "description": "原文：\"Place your wall on Main, and only do that when you hear steps to or after waiting a few seconds.\"\n整套 A 防守：聽到腳步聲（或等幾秒）再把牆丟在 A Main；聲波一顆放在 Main 口，把衝進來的決鬥者跟隊友隔開；另一顆放在你守後點時的右手邊。\n文章說這套夠煩，擺完可以轉去 B 點。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Abyss〉(2025) https://esportsdriven.com/valorant/guides/2338/x",
+    "stand": {
+      "x": 0.5,
+      "y": 0.15
+    },
+    "targets": [
+      {
+        "x": 0.6,
+        "y": 0.19
+      }
+    ]
+  },
+  {
+    "id": "abyss-ed-02",
+    "agent": "deadlock",
+    "map": "abyss",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：聲波放 A Main 口（隔開衝點的決鬥者）",
+    "description": "原文：\"Place a sensor trip right at main to isolate enemies from their duelist in case they dash forward.\"\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Abyss〉(2025) https://esportsdriven.com/valorant/guides/2338/x",
+    "stand": {
+      "x": 0.57,
+      "y": 0.18
+    },
+    "targets": []
+  },
+  {
+    "id": "abyss-ed-03",
+    "agent": "deadlock",
+    "map": "abyss",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：聲波放在守後點時的右手邊",
+    "description": "原文：\"Place your second sound sensor to your right as you play back site.\"\n守後點時保護自己，懲罰走到你身邊的人。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Abyss〉(2025) https://esportsdriven.com/valorant/guides/2338/x",
+    "stand": {
+      "x": 0.42,
+      "y": 0.12
+    },
+    "targets": []
+  },
+  {
+    "id": "abyss-ed-04",
+    "agent": "deadlock",
+    "map": "abyss",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：天羅地網丟在 B Main 旁、偏右（核心藏起來）",
+    "description": "原文：\"Place your wall next to main, but throw it further to the right. This ensures that the core of the wall is hidden.\"\n牆丟在 Main 旁邊但偏右，讓牆的核心（中間的大球）藏起來，對方不曝光就打不到；再加一顆煙更難拆。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Abyss〉(2025) https://esportsdriven.com/valorant/guides/2338/x",
+    "stand": {
+      "x": 0.42,
+      "y": 0.85
+    },
+    "targets": [
+      {
+        "x": 0.57,
+        "y": 0.88
+      }
+    ]
+  },
+  {
+    "id": "abyss-ed-05",
+    "agent": "deadlock",
+    "map": "abyss",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：聲波放 Danger 的上坡",
+    "description": "原文：\"Place both of your sound sensors one on Danger walk up ... and the second towards the wall\"\n一顆放 Danger 上坡，懲罰從那裡跳下來的人；另一顆朝牆的方向，被硬推時左右兩邊都能打。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Abyss〉(2025) https://esportsdriven.com/valorant/guides/2338/x",
+    "stand": {
+      "x": 0.52,
+      "y": 0.95
+    },
+    "targets": []
+  },
+  {
+    "id": "abyss-ed-06",
+    "agent": "deadlock",
+    "map": "abyss",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：聲波朝 B Main 牆的方向",
+    "description": "搭配「天羅地網丟在 B Main 旁」，第二顆聲波朝牆的方向放。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Abyss〉(2025) https://esportsdriven.com/valorant/guides/2338/x",
+    "stand": {
+      "x": 0.5,
+      "y": 0.86
+    },
+    "targets": []
+  },
+  {
+    "id": "abyss-ed-07",
+    "agent": "deadlock",
+    "map": "abyss",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "A 進攻：重力網丟後點",
+    "description": "原文：\"Throw your net on back site ... Place your wall on heaven ... Place one sound sensor on the spike ... and another anywhere you'd like but we suggest towards back site.\"\n重力網丟後點幫決鬥者拿人頭；牆封 Heaven（下包後最重要要封的地方）；一顆聲波放在包上、另一顆朝後點。\n提醒：進攻時道具不要拿來守側翼，對方靜步就過去了。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Setups On Abyss〉(2025) https://esportsdriven.com/valorant/guides/2338/x",
+    "stand": {
+      "x": 0.6,
+      "y": 0.19
+    },
+    "targets": [
+      {
+        "x": 0.42,
+        "y": 0.12
+      }
+    ]
+  },
+  {
+    "id": "abyss-ed-08",
+    "agent": "deadlock",
+    "map": "abyss",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "下包後"
+    ],
+    "title": "A 下包後：天羅地網封 Heaven",
+    "description": "搭配 A 進攻：牆封 Heaven，是下包後最重要要封住的位置。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Abyss〉(2025) https://esportsdriven.com/valorant/guides/2338/x",
+    "stand": {
+      "x": 0.5,
+      "y": 0.16
+    },
+    "targets": [
+      {
+        "x": 0.47,
+        "y": 0.25
+      }
+    ]
+  },
+  {
+    "id": "abyss-ed-09",
+    "agent": "deadlock",
+    "map": "abyss",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點",
+      "下包後"
+    ],
+    "title": "B 進攻：天羅地網朝 CT 封",
+    "description": "原文：\"Place your wall towards CT, this disallows enemies from walking out and isolates heaven retakers. At the beginning of the execute, throw your net on back site or heaven ... Place one sound sensor on spike and the other on the opposite side.\"\n牆朝 CT 方向封，讓對方走不出來、也把 Heaven 回防的人隔開；進點一開始重力網丟後點或 Heaven；聲波一顆放包上、一顆放對面，自己守 Main 顧側翼。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Setups On Abyss〉(2025) https://esportsdriven.com/valorant/guides/2338/x",
+    "stand": {
+      "x": 0.45,
+      "y": 0.85
+    },
+    "targets": [
+      {
+        "x": 0.32,
+        "y": 0.8
+      }
+    ]
+  },
+  {
+    "id": "abyss-ed-10",
+    "agent": "deadlock",
+    "map": "abyss",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "B 進攻：重力網丟後點或 Heaven",
+    "description": "搭配 B 進攻：進點一開始把重力網丟到後點或 Heaven（看情況），隊友走進去就輕鬆了。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Setups On Abyss〉(2025) https://esportsdriven.com/valorant/guides/2338/x",
+    "stand": {
+      "x": 0.6,
+      "y": 0.86
+    },
+    "targets": [
+      {
+        "x": 0.33,
+        "y": 0.86
+      }
+    ]
+  },
+  {
+    "id": "abyss-ed-11",
+    "agent": "deadlock",
+    "map": "abyss",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "重力網：A Main 右側牆角 → A 後點右側",
+    "description": "站位：靠住右邊的牆角。\n瞄點：準心對準岩石之間的葉子（看文章截圖），丟出。\n用途：落在 A 後點偏右，也就是大部分哨衛會守的位置，推 A 很有效。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Lineups On Abyss〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2350/x",
+    "stand": {
+      "x": 0.62,
+      "y": 0.2
+    },
+    "targets": [
+      {
+        "x": 0.42,
+        "y": 0.1
+      }
+    ]
+  },
+  {
+    "id": "abyss-ed-12",
+    "agent": "deadlock",
+    "map": "abyss",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點",
+      "跳投"
+    ],
+    "title": "重力網：B Main 箱子 → B 後點（跳投）",
+    "description": "站位：靠住 B Main 的箱子。\n瞄點：照文章截圖瞄準，跳投。落地要一點時間，正好讓決鬥者進點。\n用途：打 B 後點，最常有人守的位置。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Lineups On Abyss〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2350/x",
+    "stand": {
+      "x": 0.62,
+      "y": 0.86
+    },
+    "targets": [
+      {
+        "x": 0.33,
+        "y": 0.86
+      }
+    ]
+  },
+  {
+    "id": "abyss-ed-13",
+    "agent": "deadlock",
+    "map": "abyss",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "Mid",
+    "tags": [
+      "待驗證",
+      "跳投",
+      "反狙擊"
+    ],
+    "title": "重力網：中路 → 狙擊位（跳投）",
+    "description": "站位：靠住牆右側的角落。\n瞄點：準心放在兩本藍色書的上方，跳投。\n用途：中路大多數狙擊手開局會架的角度，用來反狙擊。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Lineups On Abyss〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2350/x",
+    "stand": {
+      "x": 0.55,
+      "y": 0.53
+    },
+    "targets": [
+      {
+        "x": 0.38,
+        "y": 0.47
+      }
+    ]
+  },
+  {
+    "id": "abyss-ed-14",
+    "agent": "deadlock",
+    "map": "abyss",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "大招",
+      "進點"
+    ],
+    "title": "大招：A Main → A 點常守位置",
+    "description": "站位：A Main。\n瞄點：照文章截圖，對準牆的邊緣，讓大招飛得更遠。\n用途：進攻 A 點時抓常守的位置。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Lineups On Abyss〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2350/x",
+    "stand": {
+      "x": 0.63,
+      "y": 0.19
+    },
+    "targets": [
+      {
+        "x": 0.45,
+        "y": 0.13
+      }
+    ]
+  },
+  {
+    "id": "bind-lv-4891",
+    "agent": "deadlock",
+    "ability": "X",
+    "map": "bind",
+    "side": "attack",
+    "site": "A",
+    "title": "大招：A Short → A Truck（Postplant Deadlock ult From A Short to A）",
+    "description": "原標題：Postplant Deadlock ult From A Short to A Truck\n從 A Short（A 捷徑） 到 A Truck\n\n步驟（原文）：\n1. Plant the spike near truck.\n2. Move to the wood planks as the ping shows.\n3. Look up, at the corner and aim towards the black square marked.\n4. Make sure your ult looks like this and \"Reel them in\".\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（?，? 上傳）https://lineupsvalorant.com/?id=4891",
+    "tags": [
+      "待驗證",
+      "下包後",
+      "大招"
+    ],
+    "stand": {
+      "x": 0.6244,
+      "y": 0.4965
+    },
+    "targets": [
+      {
+        "x": 0.74,
+        "y": 0.37
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bind-lv-3396",
+    "agent": "deadlock",
+    "ability": "Q",
+    "map": "bind",
+    "side": "defense",
+    "site": "A",
+    "title": "聲波：A Teleporter → A Site（Setup Barrier Mesh and Sonic Sensor A De）",
+    "description": "原標題：Setup Barrier Mesh and Sonic Sensor A Defence\n從 A Teleporter（A 傳送門） 到 A Site（A 據點）\n\n步驟（原文）：\n1. Goes here\n2. Aim and throw it\n3. Place a sonic sensor here\n4. Place a sonic sensor here\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（SoulKnight，2024-2-3 上傳）https://lineupsvalorant.com/?id=3396",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.6058,
+      "y": 0.4111
+    },
+    "targets": [],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bind-lv-8790",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "bind",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Long → B Site（Net B）",
+    "description": "原標題：Deadlock Net B\n從 B Long（B 長廊） 到 B Site（B 據點）\n\n步驟（原文）：\nnhảy ném\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（thinhxun，2026-11-15 上傳）https://lineupsvalorant.com/?id=8790",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.1927,
+      "y": 0.5152
+    },
+    "targets": [
+      {
+        "x": 0.2919,
+        "y": 0.3122
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bind-lv-7973",
+    "agent": "deadlock",
+    "ability": "X",
+    "map": "bind",
+    "side": "attack",
+    "site": "B",
+    "title": "大招：B Short → B Site（Ult From B Short to B Site）",
+    "description": "原標題：Deadlock Ult From B Short to B Site\n從 B Short（B 捷徑） 到 B Site（B 據點）\n\n步驟（原文）：\nEverything is clear in the pictures <3\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（sentiw，2026-7-1 上傳）https://lineupsvalorant.com/?id=7973",
+    "tags": [
+      "待驗證",
+      "大招"
+    ],
+    "stand": {
+      "x": 0.3966,
+      "y": 0.5295
+    },
+    "targets": [
+      {
+        "x": 0.2919,
+        "y": 0.3122
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bind-lv-4892",
+    "agent": "deadlock",
+    "ability": "C",
+    "map": "bind",
+    "side": "defense",
+    "site": "A",
+    "title": "天羅地網：A Site → A Site（Wall Boost From A Truck）",
+    "description": "原標題：Deadlock Wall Boost From A Truck\n從 A Site（A 據點） 到 A Site（A 據點）\n\n步驟（原文）：\n1. Place yourself in the spot marked.\n2. Aim at the bottom center of the square and use your E.\n3. Jump until you can reach the truck's roof.\n4. You can now shoot from an unexpected angle.\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（?，? 上傳）https://lineupsvalorant.com/?id=4892",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.7341,
+      "y": 0.3334
+    },
+    "targets": [
+      {
+        "x": 0.7341,
+        "y": 0.3334
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bind-lv-4703",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "bind",
+    "side": "defense",
+    "site": "B",
+    "title": "重力網：B Hall → B Site（Bind B Site Deadlock Net）",
+    "description": "原標題：Bind B Site Deadlock Net\n從 B Hall（B 走廊） 到 B Site（B 據點）\n\n步驟（原文）：\n1. Stand here next to the blue line tape (image 1)\n2. Aim your HUD Line to the fence (image 2)\n3. Throw\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（YoItsVince，2024-12-13 上傳）https://lineupsvalorant.com/?id=4703",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.2854,
+      "y": 0.2016
+    },
+    "targets": [
+      {
+        "x": 0.2919,
+        "y": 0.3122
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bind-lv-3571",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "bind",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Short → B Site（Bind Pushing B Back Site Gravnet）",
+    "description": "原標題：Bind Pushing B Back Site Gravnet\n從 B Short（B 捷徑） 到 B Site（B 據點）\n\n步驟（原文）：\n1. Stand in this corner\n2. Align your HUD like shown\n3. Jump and at the peak of your jump Left click\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（Lemon，2024-3-14 上傳）https://lineupsvalorant.com/?id=3571",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.3966,
+      "y": 0.5295
+    },
+    "targets": [
+      {
+        "x": 0.2919,
+        "y": 0.3122
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bind-lv-7247",
+    "agent": "deadlock",
+    "ability": "Q",
+    "map": "bind",
+    "side": "defense",
+    "site": "A",
+    "title": "聲波：A Site → A Showers（A Site to A Showers Sensor (defence)）",
+    "description": "原標題：A Site to A Showers Sensor (defence)\n從 A Site（A 據點） 到 A Showers\n\n步驟（原文）：\n1. Stand near the bench in A Site as shown.\n2. Aim at the bench as shown.\n3. Place sensor as shown.\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（itsOmarr_TTV，2026-1-11 上傳）https://lineupsvalorant.com/?id=7247",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.7341,
+      "y": 0.3334
+    },
+    "targets": [],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bind-lv-2467",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "bind",
+    "side": "attack",
+    "site": "A",
+    "title": "重力網：A Short → A Gate（Gravnet Lineup for Backsite for A Site）",
+    "description": "原標題：Deadlock Gravnet Lineup for Backsite for A Site\n從 A Short（A 捷徑） 到 A Gate\n\n步驟（原文）：\n1. Go into this corner as shown\n2. Line your crosshair with this leaf\n3. Regular throw\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（W6YS，2023-7-4 上傳）https://lineupsvalorant.com/?id=2467",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.6244,
+      "y": 0.4965
+    },
+    "targets": [
+      {
+        "x": 0.76,
+        "y": 0.25
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bind-lv-3815",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "bind",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Lobby → B Teleporter（For B-long Pickers）",
+    "description": "原標題：For B-long Pickers\n從 B Lobby 到 B Teleporter（B 傳送門）\n\n步驟（原文）：\n1. Stand to the barrier-rocks corner.\n\n2. Align the diamond of the ultimate at the vertex point of the metal roof and the wall.\n\n3. Do a jump throw (the throw must be upward).\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（VesperI10，2024-6-6 上傳）https://lineupsvalorant.com/?id=3815",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.24,
+      "y": 0.66
+    },
+    "targets": [
+      {
+        "x": 0.1507,
+        "y": 0.4349
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bind-lv-4702",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "bind",
+    "side": "defense",
+    "site": "A",
+    "title": "重力網：Defenders → A Truck（Bind A Default Anti-plant）",
+    "description": "原標題：Bind A Default Anti-plant\n從 Defenders（守備方 重生點） 到 A Truck\n\n步驟（原文）：\n1. Stand next to the corner until you can see the traffic cone\n2. Aim (image 2)\n3. Jump + Throw at the same time\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（YoItsVince，2024-12-13 上傳）https://lineupsvalorant.com/?id=4702",
+    "tags": [
+      "待驗證",
+      "阻止下包",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.5169,
+      "y": 0.1037
+    },
+    "targets": [
+      {
+        "x": 0.74,
+        "y": 0.37
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bind-lv-3816",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "bind",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Link → B Window（For B Hooka Pickers）",
+    "description": "原標題：For B Hooka Pickers\n從 B Link（B 小徑） 到 B Window（B 窗口）\n\n步驟（原文）：\n1. Stand on the right corner of the B-link pillar before the barrier.\n\n2. Aim at the piece of metal on the roof, just halfway horizontally (and the top edge of the metal protrusion) of the piece of metal with the antenna.\n\n3. Do a normal throw.\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（VesperI10，2024-6-6 上傳）https://lineupsvalorant.com/?id=3816",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.4223,
+      "y": 0.5922
+    },
+    "targets": [
+      {
+        "x": 0.3227,
+        "y": 0.4468
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bind-lv-3569",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "bind",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Site → B Window（Bind Hooka and Hooka Drop GOD Gravnet）",
+    "description": "原標題：Bind Hooka and Hooka Drop GOD Gravnet\n從 B Site（B 據點） 到 B Window（B 窗口）\n\n步驟（原文）：\n1. Stand against the line on the wall\n2. Align the HUD like shown (Image 3) then crouch (Image 4)\n3. Left click\n\n(Make sure the hud is aligned as close as possible. This is because the lineup lands on the ledge in hooka allowing it to hit people dropping out of hooka AND IN hooka)\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（Lemon，2024-3-14 上傳）https://lineupsvalorant.com/?id=3569",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.2919,
+      "y": 0.3122
+    },
+    "targets": [
+      {
+        "x": 0.3227,
+        "y": 0.4468
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bind-lv-3570",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "bind",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Site → B Front（Bind B Site Garden Gravnet）",
+    "description": "原標題：Bind B Site Garden Gravnet\n從 B Site（B 據點） 到 B Front\n\n步驟（原文）：\n1. Stand at the corner of the box Back Site\n2. Aim like shown\n3. Left click\n\nThis will hit anyone coming out of Garden and Elbow.\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（Lemon，2024-3-14 上傳）https://lineupsvalorant.com/?id=3570",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.2919,
+      "y": 0.3122
+    },
+    "targets": [
+      {
+        "x": 0.27,
+        "y": 0.38
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bind-lv-7500",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "bind",
+    "side": "defense",
+    "site": "B",
+    "title": "重力網：B Window → B Short（Gravnet From Hookah(b Window) to B Short）",
+    "description": "原標題：Deadlock Gravnet From Hookah(b Window) to B Short\n從 B Window（B 窗口） 到 B Short（B 捷徑）\n\n步驟（原文）：\n1. Stand in Hookah/B Window, on the tile in front of the rug\n2. Look at designated spot in the pattern on the wall\n3. Jump Throw\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（datboo，2026-4-3 上傳）https://lineupsvalorant.com/?id=7500",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.3227,
+      "y": 0.4468
+    },
+    "targets": [
+      {
+        "x": 0.3966,
+        "y": 0.5295
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bind-lv-2468",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "bind",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Teleporter → B Site（Gravnet Lineup to Stop Defenders Pushing）",
+    "description": "原標題：Deadlock Gravnet Lineup to Stop Defenders Pushing From CT\n從 B Teleporter（B 傳送門） 到 B Site（B 據點）\n\n步驟（原文）：\n1. Go into this corner as shown\n2. Line up ur HUD as shown in the picture\n3. Jump and throw at the same time\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（W6YS，2023-7-4 上傳）https://lineupsvalorant.com/?id=2468",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.1507,
+      "y": 0.4349
+    },
+    "targets": [
+      {
+        "x": 0.2919,
+        "y": 0.3122
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "bind-ed-01",
+    "agent": "deadlock",
+    "map": "bind",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：天羅地網丟在 A Short 的箱子上",
+    "description": "原文：\"Place your wall on top of the boxes on A short, which will allow it to expand blocking enemies from walking through or jumping above it. Use sound sensor to detect enemies from both default and lambs.\"\n牆丟在 A Short 的箱子上面，展開後對方走不過去、也跳不過去。兩顆聲波分別看守預設下包點和 Lamps。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Bind〉(2025) https://esportsdriven.com/valorant/guides/2341/x",
+    "stand": {
+      "x": 0.71,
+      "y": 0.36
+    },
+    "targets": [
+      {
+        "x": 0.62,
+        "y": 0.48
+      }
+    ]
+  },
+  {
+    "id": "bind-ed-02",
+    "agent": "deadlock",
+    "map": "bind",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：聲波看守預設下包點",
+    "description": "搭配「天羅地網丟在 A Short 的箱子上」。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Bind〉(2025) https://esportsdriven.com/valorant/guides/2341/x",
+    "stand": {
+      "x": 0.73,
+      "y": 0.34
+    },
+    "targets": []
+  },
+  {
+    "id": "bind-ed-03",
+    "agent": "deadlock",
+    "map": "bind",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：聲波看守 Lamps",
+    "description": "搭配「天羅地網丟在 A Short 的箱子上」。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Bind〉(2025) https://esportsdriven.com/valorant/guides/2341/x",
+    "stand": {
+      "x": 0.6,
+      "y": 0.34
+    },
+    "targets": []
+  },
+  {
+    "id": "bind-ed-04",
+    "agent": "deadlock",
+    "map": "bind",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：天羅地網封 Garden",
+    "description": "原文：\"Place your wall on garden as it is the harder chokepoint to hold. Put one of your sound sensors under hookah ... and use your other sound sensor on the green box to play from back site.\"\nGarden 是比較難守的入口，牆封這裡；一顆聲波放 Hookah 下方（聽有沒有人跳下來），另一顆放綠色箱子上，自己守後點。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Bind〉(2025) https://esportsdriven.com/valorant/guides/2341/x",
+    "stand": {
+      "x": 0.29,
+      "y": 0.32
+    },
+    "targets": [
+      {
+        "x": 0.25,
+        "y": 0.42
+      }
+    ]
+  },
+  {
+    "id": "bind-ed-05",
+    "agent": "deadlock",
+    "map": "bind",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：聲波放 Hookah 下方",
+    "description": "搭配「天羅地網封 Garden」，聽 Hookah 有沒有人跳下來。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Bind〉(2025) https://esportsdriven.com/valorant/guides/2341/x",
+    "stand": {
+      "x": 0.31,
+      "y": 0.4
+    },
+    "targets": []
+  },
+  {
+    "id": "bind-ed-06",
+    "agent": "deadlock",
+    "map": "bind",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：聲波放綠色箱子上",
+    "description": "搭配「天羅地網封 Garden」，第二顆聲波放綠色箱子上，自己守後點。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Bind〉(2025) https://esportsdriven.com/valorant/guides/2341/x",
+    "stand": {
+      "x": 0.28,
+      "y": 0.29
+    },
+    "targets": []
+  },
+  {
+    "id": "bind-ed-07",
+    "agent": "deadlock",
+    "map": "bind",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "A 進攻：重力網丟後點",
+    "description": "原文：\"Throw your gravnet on back site ... Wall to cut site in half ... Place one of your sound sensors on spike and another on lambs for post plant.\"\n重力網丟後點；牆把包點切成兩半（擋不住子彈）；下包後聲波一顆放包上、一顆放 Lamps。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Setups On Bind〉(2025) https://esportsdriven.com/valorant/guides/2341/x",
+    "stand": {
+      "x": 0.63,
+      "y": 0.49
+    },
+    "targets": [
+      {
+        "x": 0.76,
+        "y": 0.26
+      }
+    ]
+  },
+  {
+    "id": "bind-ed-08",
+    "agent": "deadlock",
+    "map": "bind",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "A 進攻：天羅地網把包點切成兩半",
+    "description": "搭配 A 進攻。注意牆擋不住子彈。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Bind〉(2025) https://esportsdriven.com/valorant/guides/2341/x",
+    "stand": {
+      "x": 0.66,
+      "y": 0.42
+    },
+    "targets": [
+      {
+        "x": 0.72,
+        "y": 0.33
+      }
+    ]
+  },
+  {
+    "id": "bind-ed-09",
+    "agent": "deadlock",
+    "map": "bind",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點",
+      "下包後"
+    ],
+    "title": "B 進攻：天羅地網一定封 CT（不要封 Elbow）",
+    "description": "原文：\"Use your gravnet on back site or cubby ... Throw your wall on CT, and always on CT not elbow as it is the main choke point enemies retake from. Also blocking CT stops enemies from going to elbow. Finally use your sound sensors on spike and elbow.\"\n重力網丟後點或 Cubby（可以配隊友的道具）；牆一定封 CT 而不是 Elbow，因為 CT 是主要回防路線，封了 CT 對方也到不了 Elbow；聲波一顆放包上、一顆放 Elbow（可改成 CT）。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Setups On Bind〉(2025) https://esportsdriven.com/valorant/guides/2341/x",
+    "stand": {
+      "x": 0.3,
+      "y": 0.33
+    },
+    "targets": [
+      {
+        "x": 0.28,
+        "y": 0.22
+      }
+    ]
+  },
+  {
+    "id": "bind-ed-10",
+    "agent": "deadlock",
+    "map": "bind",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "B 進攻：重力網丟後點或 Cubby",
+    "description": "搭配 B 進攻，可以跟隊友的道具一起用。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Setups On Bind〉(2025) https://esportsdriven.com/valorant/guides/2341/x",
+    "stand": {
+      "x": 0.25,
+      "y": 0.45
+    },
+    "targets": [
+      {
+        "x": 0.27,
+        "y": 0.27
+      }
+    ]
+  },
+  {
+    "id": "bind-ed-11",
+    "agent": "deadlock",
+    "map": "bind",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點",
+      "跳投",
+      "反狙擊"
+    ],
+    "title": "重力網：攻方出生點角落 → A Showers（跳投）",
+    "description": "站位：出生點的角落。\n瞄點：準心放在兩棵樹中間，跳投，等它落到 Showers。\n用途：Showers 是狙擊手常守的位置，配合決鬥者衝點或反狙擊。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Lineups On Bind〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2346/x",
+    "stand": {
+      "x": 0.62,
+      "y": 0.9
+    },
+    "targets": [
+      {
+        "x": 0.84,
+        "y": 0.43
+      }
+    ]
+  },
+  {
+    "id": "bind-ed-12",
+    "agent": "deadlock",
+    "map": "bind",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點",
+      "跳投",
+      "反狙擊"
+    ],
+    "title": "重力網：B Long 角落 → Garden（跳投）",
+    "description": "站位：角落（看文章截圖）。\n瞄點：準心對齊天線和路燈，跳投。\n用途：落在 Garden，打守在那裡的人。拿 Long 和 Garden 時很好用，可以反狙擊、或反制靠閃光探頭的 Skye/Breach。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Lineups On Bind〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2346/x",
+    "stand": {
+      "x": 0.22,
+      "y": 0.58
+    },
+    "targets": [
+      {
+        "x": 0.25,
+        "y": 0.43
+      }
+    ]
+  },
+  {
+    "id": "bind-ed-13",
+    "agent": "deadlock",
+    "map": "bind",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "大招",
+      "進點"
+    ],
+    "title": "大招：A Short 長椅 → Lamps",
+    "description": "站位：A Short 的長椅旁。\n瞄點：準心對準文章截圖的牆面，開大。\n用途：直接打 Lamps 上的人，可以在安全的角度做，進點很好用。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Lineups On Bind〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2346/x",
+    "stand": {
+      "x": 0.62,
+      "y": 0.48
+    },
+    "targets": [
+      {
+        "x": 0.58,
+        "y": 0.34
+      }
+    ]
+  },
+  {
+    "id": "bind-ed-14",
+    "agent": "deadlock",
+    "map": "bind",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "大招",
+      "進點",
+      "反狙擊"
+    ],
+    "title": "大招：B Long 噴泉上 → Garden",
+    "description": "站位：站在 B Long 的噴泉上面。\n瞄點：準心對準牆上的紋線，開大。\n用途：抓 Garden 的人，對方有狙擊手時特別好用。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Lineups On Bind〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2346/x",
+    "stand": {
+      "x": 0.26,
+      "y": 0.63
+    },
+    "targets": [
+      {
+        "x": 0.25,
+        "y": 0.43
+      }
+    ]
+  },
+  {
+    "id": "split-bili-01",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "A 進攻：路口台階 → 資訊室門口（瞄正前方窗口）",
+    "description": "影片 0:13：跳上 A 路口的台階，眼前有三個點位可選。第一個：準心對準正前方的窗口丟出，重力網會落在資訊室（Screens）門口，把架路口的敵人都網住。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈霓虹町钢锁点位教学 无畏契约钢索大招〉B 站 2025-11-27",
+    "stand": {
+      "x": 0.53,
+      "y": 0.2
+    },
+    "targets": [
+      {
+        "x": 0.18,
+        "y": 0.25
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1V7UqBjEka",
+        "start": 13,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "id": "split-bili-02",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "A 進攻：路口台階 → 整個平台（瞄陽台小燈）",
+    "description": "影片 0:31：同一個站位，準心對準陽台上的那盞小燈，這樣就能覆蓋整個平台的區域。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈霓虹町钢锁点位教学 无畏契约钢索大招〉B 站 2025-11-27",
+    "stand": {
+      "x": 0.53,
+      "y": 0.2
+    },
+    "targets": [
+      {
+        "x": 0.31,
+        "y": 0.18
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1V7UqBjEka",
+        "start": 31,
+        "end": 40
+      }
+    ]
+  },
+  {
+    "id": "split-bili-03",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "A 進攻：路口台階 → 鐵板（瞄左邊大樓頂）",
+    "description": "影片 0:40：要清鐵板（Heaven / Rafters）時，準心移到左邊大樓的頂部，可以稍微靠外一點，容錯更高，直接丟就可以。鐵板上的人一被抓住就很難退回去。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈霓虹町钢锁点位教学 无畏契约钢索大招〉B 站 2025-11-27",
+    "stand": {
+      "x": 0.53,
+      "y": 0.2
+    },
+    "targets": [
+      {
+        "x": 0.354,
+        "y": 0.274
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1V7UqBjEka",
+        "start": 40,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "id": "split-bili-04",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "大招",
+      "進點"
+    ],
+    "title": "大招：A 路口燈旁 → 二樓架槍的人",
+    "description": "影片 0:53：有大招時，靠住路口那盞燈的位置，準心對準前方突出屋簷的左邊開大，能把二樓架槍的敵人抓走。對方絕對想不到的角度。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈霓虹町钢锁点位教学 无畏契约钢索大招〉B 站 2025-11-27",
+    "stand": {
+      "x": 0.52,
+      "y": 0.21
+    },
+    "targets": [
+      {
+        "x": 0.354,
+        "y": 0.274
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1V7UqBjEka",
+        "start": 53,
+        "end": 70
+      }
+    ]
+  },
+  {
+    "id": "split-bili-05",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "Mid",
+    "tags": [
+      "待驗證",
+      "跳投",
+      "連招"
+    ],
+    "title": "中路：小窗口 → 電梯房（可配 Gekko）",
+    "description": "影片 1:11：靠住小窗口，瞄點是頭上那塊小一點的黃色招牌中心，掏出捕網（E）原地跳投，會把電梯房的敵人全部網住。\n連招：讓 Gekko 站在你身後（瞄點可以稍微偏下一點），兩人同時跳投出捕網和 Mosh Pit，開局就能幹掉電梯房的人。\n「電梯房」對應地圖上的哪個區域我判斷不出來，先標在中路通風口。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈霓虹町钢锁点位教学 无畏契约钢索大招〉B 站 2025-11-27",
+    "stand": {
+      "x": 0.6,
+      "y": 0.55
+    },
+    "targets": [
+      {
+        "x": 0.43,
+        "y": 0.45
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1V7UqBjEka",
+        "start": 71,
+        "end": 97
+      }
+    ]
+  },
+  {
+    "id": "split-bili-06",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "大招",
+      "跳投"
+    ],
+    "title": "大招：B 路口箱子上跳躍開大 → 二樓平台（難）",
+    "description": "影片 1:38：開局跳上路口的箱子，原地跳一下會看到水管轉角有一個圓形凸起。然後開大、繼續跳，在空中用指示器瞄準那個位置，對好的瞬間按左鍵（跟甩狙原理差不多）。能把站在二樓平台的人直接抓走。\n作者說這個點位有點難，建議先在自訂模式練熟。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈霓虹町钢锁点位教学 无畏契约钢索大招〉B 站 2025-11-27",
+    "stand": {
+      "x": 0.6,
+      "y": 0.82
+    },
+    "targets": [
+      {
+        "x": 0.37,
+        "y": 0.75
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1V7UqBjEka",
+        "start": 98,
+        "end": 124
+      }
+    ]
+  },
+  {
+    "id": "split-bili-07",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點",
+      "跳投"
+    ],
+    "title": "B 進攻：黃色錐筒 → 包點和箱子後面（跳投）",
+    "description": "影片 2:04：靠住黃色的錐筒，用大招圖示的頂部對準影片中的位置，原地跳投。這顆會把包點和箱子後面的敵人都網住，進點輕鬆很多。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈霓虹町钢锁点位教学 无畏契约钢索大招〉B 站 2025-11-27",
+    "stand": {
+      "x": 0.6,
+      "y": 0.83
+    },
+    "targets": [
+      {
+        "x": 0.34,
+        "y": 0.88
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1V7UqBjEka",
+        "start": 124,
+        "end": 140
+      }
+    ]
+  },
+  {
+    "id": "split-bili-08",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "下包後",
+      "隔牆震"
+    ],
+    "title": "B 下包後：聲波貼在角落的圓筒上（隔牆震拆包）",
+    "description": "影片 2:20：如果包下在影片中的位置，可以在角落的圓筒上貼一顆聲感陷阱。對方不管真拆還是假拆都會觸發隔牆震，再拉出來就能輕鬆帶走。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈霓虹町钢锁点位教学 无畏契约钢索大招〉B 站 2025-11-27",
+    "stand": {
+      "x": 0.37,
+      "y": 0.89
+    },
+    "targets": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1V7UqBjEka",
+        "start": 140,
+        "end": 152
+      }
+    ]
+  },
+  {
+    "id": "split-bili-09",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：天羅地網從二樓角落丟 / 樓下第二塊磚右側",
+    "description": "影片 3:13：靠住二樓的角落，用技能介面下方的小白點對準影片中的位置，掏出阻禦屏障（C）直接丟。\n有時間的話也可以直接走到樓下，把屏障放在第二塊磚的右側。這道牆很噁心：大球（核心）看不見，看得見的小球打了沒用，有用的小球又藏在台階下面，轉身去打就成了活靶子。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈霓虹町钢锁点位教学 无畏契约钢索大招〉B 站 2025-11-27",
+    "stand": {
+      "x": 0.34,
+      "y": 0.23
+    },
+    "targets": [
+      {
+        "x": 0.44,
+        "y": 0.22
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1V7UqBjEka",
+        "start": 193,
+        "end": 225
+      }
+    ]
+  },
+  {
+    "id": "split-bili-10",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：天羅地網放在路口地上的交叉點",
+    "description": "影片 3:43～4:10：先是各種聲波點位（影片裡一個一個示範，每個都好用，盡量換著用）。\n然後找到路口地面上的交叉點，把阻禦屏障放上去。這個點位會把兩邊的小球都藏在牆後，對手進點會非常困難。後面 4:10 還有更多聲波點位。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈霓虹町钢锁点位教学 无畏契约钢索大招〉B 站 2025-11-27",
+    "stand": {
+      "x": 0.4,
+      "y": 0.86
+    },
+    "targets": [
+      {
+        "x": 0.47,
+        "y": 0.87
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1V7UqBjEka",
+        "start": 223,
+        "end": 258
+      }
+    ]
+  },
+  {
+    "id": "split-bili-11",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "大招守包：A 點柱子旁的包（A 大路口 / 二樓 / 資訊室）",
+    "description": "影片 4:19：包下在 A 點的柱子旁時，三個開大位置都能把拆包的人抓走：\n1. 來到 A 大路口，瞄準這面牆的右邊部分\n2. 在二樓時，對準這條灰線的中間部分\n3. 從資訊室（Screens）瞄準同樣的點位\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈霓虹町钢锁点位教学 无畏契约钢索大招〉B 站 2025-11-27",
+    "stand": {
+      "x": 0.48,
+      "y": 0.21
+    },
+    "targets": [
+      {
+        "x": 0.31,
+        "y": 0.18
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1V7UqBjEka",
+        "start": 259,
+        "end": 283
+      }
+    ]
+  },
+  {
+    "id": "split-bili-12",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "大招守包：包在廣告牌附近 → 從二樓斜下瞄圓球",
+    "description": "影片 4:47：如果包下在廣告牌附近，可以從二樓瞄準那顆圓球，找一個斜著向下的角度，這樣不管對方在哪邊拆都能抓回去。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈霓虹町钢锁点位教学 无畏契约钢索大招〉B 站 2025-11-27",
+    "stand": {
+      "x": 0.37,
+      "y": 0.75
+    },
+    "targets": [
+      {
+        "x": 0.33,
+        "y": 0.88
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1V7UqBjEka",
+        "start": 287,
+        "end": 298
+      }
+    ]
+  },
+  {
+    "id": "split-bili-13",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "大招守包：包在 CT 門口 → 樓梯口柱子旁瞄廣告牌底部",
+    "description": "影片 4:58：有條件的話可以把包下在守方家門口（CT）的位置，然後靠住樓梯口的這根柱子，準心對準廣告牌的底部開大。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈霓虹町钢锁点位教学 无畏契约钢索大招〉B 站 2025-11-27",
+    "stand": {
+      "x": 0.33,
+      "y": 0.79
+    },
+    "targets": [
+      {
+        "x": 0.29,
+        "y": 0.86
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1V7UqBjEka",
+        "start": 298,
+        "end": 312
+      }
+    ]
+  },
+  {
+    "id": "split-bili-14",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "大招守包：常規包位 → 瞄門上最左邊的燈箱 / B 大路口瞄箱子",
+    "description": "影片 5:13：常規的下包位，瞄準門上最左邊的那個燈箱開大；或者在 B 大路口對準這個箱子開大。\n作者總結：鋼鎖有大的情況下，對手就不要再想強拆了。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈霓虹町钢锁点位教学 无畏契约钢索大招〉B 站 2025-11-27",
+    "stand": {
+      "x": 0.47,
+      "y": 0.87
+    },
+    "targets": [
+      {
+        "x": 0.35,
+        "y": 0.87
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1V7UqBjEka",
+        "start": 313,
+        "end": 334
+      }
+    ]
+  },
+  {
+    "id": "ascent-bili-01",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "大招",
+      "進點"
+    ],
+    "title": "B 進攻：大招從通道左角 → 後點（容錯高）",
+    "description": "影片 0:10：靠住通道左邊的角落，準心對準第二個窗格的上部（容錯很高，差不多就行）。第一時間就能把守後點的人抓走，就算對方一聽到聲音馬上往點內跑也沒用，因為覆蓋的是路口到箱子的區域。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈亚海悬城钢索道具点位 无畏契约钢锁教学〉B 站 2026-05-04",
+    "stand": {
+      "x": 0.4,
+      "y": 0.71
+    },
+    "targets": [
+      {
+        "x": 0.26,
+        "y": 0.76
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 10,
+        "end": 28
+      }
+    ]
+  },
+  {
+    "id": "ascent-bili-02",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "大招",
+      "進點"
+    ],
+    "title": "B 進攻：大招從通道轉角 → 台階和市場架槍位",
+    "description": "影片 0:28：如果對方喜歡站市場，靠住通道裡的轉角，瞄點是窗戶上靠外側的交叉點，大招指示朝向右邊時就對了。可以覆蓋整個台階和市場裡的架槍位，只要有人絕對跑不掉。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈亚海悬城钢索道具点位 无畏契约钢锁教学〉B 站 2026-05-04",
+    "stand": {
+      "x": 0.38,
+      "y": 0.7
+    },
+    "targets": [
+      {
+        "x": 0.29,
+        "y": 0.6
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 28,
+        "end": 42
+      }
+    ]
+  },
+  {
+    "id": "ascent-bili-03",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "B 進攻：重力網從路口燈下 → 後點",
+    "description": "影片 0:43：沒有大招時，來到路口的這盞燈下面，準心對準窗口的左下角，掏出捕網（E）直接丟。能把後點的人全部網住或趕走。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈亚海悬城钢索道具点位 无畏契约钢锁教学〉B 站 2026-05-04",
+    "stand": {
+      "x": 0.37,
+      "y": 0.71
+    },
+    "targets": [
+      {
+        "x": 0.26,
+        "y": 0.76
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 43,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "id": "ascent-bili-04",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "B 進攻：重力網從路口燈下 → 市場附近",
+    "description": "影片 0:53：同一個位置，把準心移到右邊露出的半個窗戶頂部，就能把市場附近的人全部網住。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈亚海悬城钢索道具点位 无畏契约钢锁教学〉B 站 2026-05-04",
+    "stand": {
+      "x": 0.37,
+      "y": 0.71
+    },
+    "targets": [
+      {
+        "x": 0.3,
+        "y": 0.55
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 53,
+        "end": 62
+      }
+    ]
+  },
+  {
+    "id": "ascent-bili-05",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "B 進攻：聲波掛在路口燈上、朝右（震一道的人）",
+    "description": "影片 1:02：把監聽器掛在這盞燈上，讓它朝向右邊。守在一道的敵人只要一開槍就會被震，等他吃了震再出去，輕鬆搞定。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈亚海悬城钢索道具点位 无畏契约钢锁教学〉B 站 2026-05-04",
+    "stand": {
+      "x": 0.37,
+      "y": 0.71
+    },
+    "targets": [
+      {
+        "x": 0.33,
+        "y": 0.68
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 62,
+        "end": 73
+      }
+    ]
+  },
+  {
+    "id": "ascent-bili-06",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "下包後"
+    ],
+    "title": "B 進點後：回頭貼聲波，躲進船屋",
+    "description": "影片 1:13：進入包點以後，回過頭在影片中的位置貼一個震，然後躲進船屋裡面。回防的人一出來就會被震。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈亚海悬城钢索道具点位 无畏契约钢锁教学〉B 站 2026-05-04",
+    "stand": {
+      "x": 0.3,
+      "y": 0.74
+    },
+    "targets": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 73,
+        "end": 83
+      }
+    ]
+  },
+  {
+    "id": "ascent-bili-07",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "下包後",
+      "隔牆震"
+    ],
+    "title": "B 下包後：包下在假門旁，聲波藏在招牌後面",
+    "description": "影片 1:23：把爆能器安裝在這扇假門附近，然後把震貼在牌子後面。這塊沒有實體的牌子會把聲波完全遮住，走近以後聽得見卻看不見，只要一滴包就會被震。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈亚海悬城钢索道具点位 无畏契约钢锁教学〉B 站 2026-05-04",
+    "stand": {
+      "x": 0.25,
+      "y": 0.73
+    },
+    "targets": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 83,
+        "end": 95
+      }
+    ]
+  },
+  {
+    "id": "ascent-bili-08",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "大招守包（B）：包在角落 → 通道另一邊轉角瞄小窗戶右上",
+    "description": "影片 1:35：有大招時，把爆能器裝在影片中的角落，然後來到通道另一邊的轉角處，瞄點是小窗戶的右上角，找一個斜向下的角度開大，這樣就能把對方穩穩掛上去。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈亚海悬城钢索道具点位 无畏契约钢锁教学〉B 站 2026-05-04",
+    "stand": {
+      "x": 0.36,
+      "y": 0.69
+    },
+    "targets": [
+      {
+        "x": 0.27,
+        "y": 0.75
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 95,
+        "end": 112
+      }
+    ]
+  },
+  {
+    "id": "ascent-bili-09",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "大招守包（B）：箱後包 → 市場瞄窗戶右下角",
+    "description": "影片 1:56：或是下一個常規的箱後包，然後來到市場，準心對準這扇窗戶的右下角（差不多就行）。這個大招籠罩箱子和船屋中間的部分，對方很難跑掉。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈亚海悬城钢索道具点位 无畏契约钢锁教学〉B 站 2026-05-04",
+    "stand": {
+      "x": 0.29,
+      "y": 0.56
+    },
+    "targets": [
+      {
+        "x": 0.27,
+        "y": 0.8
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 116,
+        "end": 133
+      }
+    ]
+  },
+  {
+    "id": "ascent-bili-10",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "大招守包（B）：跳上箱子 → 瞄上排中間小窗戶頂部",
+    "description": "影片 2:14：還有一個點位：跳上這個箱子，瞄點是上排中間的小窗戶頂部，找一個向下的角度開大，也能把對方從包點拉出來。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈亚海悬城钢索道具点位 无畏契约钢锁教学〉B 站 2026-05-04",
+    "stand": {
+      "x": 0.3,
+      "y": 0.72
+    },
+    "targets": [
+      {
+        "x": 0.27,
+        "y": 0.76
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 134,
+        "end": 151
+      }
+    ]
+  },
+  {
+    "id": "ascent-bili-11",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "A 進攻：重力網落在台階縫隙（樓上樓下都抓）",
+    "description": "影片 2:32：靠住箱子的轉角處，用 Q 技能圖示的右邊對準城牆上的小缺口，丟出。這顆會落在台階的縫隙裡，把樓上和樓下的敵人全部抓住。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈亚海悬城钢索道具点位 无畏契约钢锁教学〉B 站 2026-05-04",
+    "stand": {
+      "x": 0.47,
+      "y": 0.2
+    },
+    "targets": [
+      {
+        "x": 0.36,
+        "y": 0.17
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 152,
+        "end": 170
+      }
+    ]
+  },
+  {
+    "id": "ascent-bili-12",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "大招",
+      "進點"
+    ],
+    "title": "A 進攻：大招從門口 → 平台、箱後、樓下",
+    "description": "影片 2:50：靠住門口的這個位置，準心對準下方顏色深一點的磚塊，直接開大。這個大招可以覆蓋平台、箱後以及樓下的位置，一般來說肯定能抓到一個。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈亚海悬城钢索道具点位 无畏契约钢锁教学〉B 站 2026-05-04",
+    "stand": {
+      "x": 0.44,
+      "y": 0.19
+    },
+    "targets": [
+      {
+        "x": 0.35,
+        "y": 0.15
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 170,
+        "end": 183
+      }
+    ]
+  },
+  {
+    "id": "ascent-bili-13",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "下包後"
+    ],
+    "title": "A 進點後：聲波貼在樓下箱子頂部",
+    "description": "影片 3:04：進入包點以後，可以在樓下的箱子頂部貼一個震，回防的人只要一出掩體就會中招。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈亚海悬城钢索道具点位 无畏契约钢锁教学〉B 站 2026-05-04",
+    "stand": {
+      "x": 0.36,
+      "y": 0.16
+    },
+    "targets": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 184,
+        "end": 191
+      }
+    ]
+  },
+  {
+    "id": "ascent-bili-14",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "A 進攻：天羅地網穿過地面出現在二樓",
+    "description": "影片 3:11：來到樓下，頂住這個轉角，準心對準下排線條的第一個交叉點，掏出阻禦屏障（C）直接丟。這道牆會穿過地面出現在二樓，又好玩又實用。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈亚海悬城钢索道具点位 无畏契约钢锁教学〉B 站 2026-05-04",
+    "stand": {
+      "x": 0.37,
+      "y": 0.17
+    },
+    "targets": [
+      {
+        "x": 0.3,
+        "y": 0.2
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 191,
+        "end": 203
+      }
+    ]
+  },
+  {
+    "id": "ascent-bili-15",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "下包後",
+      "隔牆震"
+    ],
+    "title": "A 下包後：聲波掛在垂下來的繩子尾端",
+    "description": "影片 3:23：把包下在這個角落，然後找到另一邊垂下來的那根繩子，把聲感陷阱掛在它的尾部，稍微調整讓它朝向爆能器。對方過來拆包時就會吃個滿震，我們躲進酒窖。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈亚海悬城钢索道具点位 无畏契约钢锁教学〉B 站 2026-05-04",
+    "stand": {
+      "x": 0.33,
+      "y": 0.13
+    },
+    "targets": [
+      {
+        "x": 0.36,
+        "y": 0.14
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 203,
+        "end": 218
+      }
+    ]
+  },
+  {
+    "id": "ascent-bili-16",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "大招守包（A）：酒窖 / 二樓水管 / CT 玻璃門",
+    "description": "影片 3:38 起三個開大位置：\n1. 躲進酒窖，踩上最裡面的小圓筒，準心對準頭頂小窗戶的上部，找向下的角度開大（3:38）\n2. 貼住二樓那根豎著的管子，瞄點是頭頂石頭下方的尖角，向下開大；好處是不會被煙擋住，而且掛得很高，救下來也會摔傷（3:55）\n3. 包下在通往二樓的台階旁，來到 CT 方向，準心對準玻璃門上方的黑色小方塊，從很詭異的角度把人拉走（4:11）\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈亚海悬城钢索道具点位 无畏契约钢锁教学〉B 站 2026-05-04",
+    "stand": {
+      "x": 0.47,
+      "y": 0.08
+    },
+    "targets": [
+      {
+        "x": 0.35,
+        "y": 0.14
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 218,
+        "end": 250
+      },
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 251,
+        "end": 270
+      }
+    ]
+  },
+  {
+    "id": "ascent-bili-17",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "大招"
+    ],
+    "title": "B 防守：大招從箱子轉角瞄右邊第二個窗格",
+    "description": "影片 4:32：來到防守方 B 點，靠住箱子的轉角處，準心對準右邊第二個窗格開大。通道裡的人聽到開大的聲音就會往回跑，然後正好被抓住。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈亚海悬城钢索道具点位 无畏契约钢锁教学〉B 站 2026-05-04",
+    "stand": {
+      "x": 0.28,
+      "y": 0.74
+    },
+    "targets": [
+      {
+        "x": 0.38,
+        "y": 0.71
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 272,
+        "end": 285
+      }
+    ]
+  },
+  {
+    "id": "ascent-bili-18",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置",
+      "隔牆震"
+    ],
+    "title": "B 防守：聲波貼在開關房左牆 / 門口路燈",
+    "description": "影片 4:46：把監聽器貼在開關房左邊的牆上，有人吸球就會被震，再拉出去輕鬆帶走。門口的路燈上也可以掛，對方進點時根本沒時間搜。原則是：只要震到了人，下回合就換個位置放。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈亚海悬城钢索道具点位 无畏契约钢锁教学〉B 站 2026-05-04",
+    "stand": {
+      "x": 0.31,
+      "y": 0.72
+    },
+    "targets": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 286,
+        "end": 304
+      }
+    ]
+  },
+  {
+    "id": "ascent-bili-19",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "連招"
+    ],
+    "title": "B 防守：重力網 + Phoenix 燃燒彈雙人連招（路口）",
+    "description": "影片 5:07：雙人點位。靠住高箱旁的角落，用 Q 技能圖示的右上角對準門口的路燈，掏出捕網直接丟。同時讓 Phoenix 到台階旁的轉角，瞄點是屋簷的左邊頂點，看到鋼鎖的手雷出現在視野中時丟出。兩個道具差不多同時落地，把路口的人一波帶走。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈亚海悬城钢索道具点位 无畏契约钢锁教学〉B 站 2026-05-04",
+    "stand": {
+      "x": 0.27,
+      "y": 0.75
+    },
+    "targets": [
+      {
+        "x": 0.38,
+        "y": 0.71
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 307,
+        "end": 336
+      }
+    ]
+  },
+  {
+    "id": "ascent-bili-20",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：聲波貼在門的開關旁（關門必觸發）",
+    "description": "影片 5:37：對方進點後要做的第一件事就是關門，所以在門的開關旁貼一個震，開關的聲音會 100% 觸發。其他點位影片快速過了一遍（5:44）。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈亚海悬城钢索道具点位 无畏契约钢锁教学〉B 站 2026-05-04",
+    "stand": {
+      "x": 0.33,
+      "y": 0.72
+    },
+    "targets": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 337,
+        "end": 350
+      }
+    ]
+  },
+  {
+    "id": "ascent-bili-21",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "defense",
+    "site": "Mid",
+    "tags": [
+      "待驗證",
+      "支援",
+      "跳投"
+    ],
+    "title": "跨圖支援：箱子轉角 → 瞄塔樓線條底部（跳投）",
+    "description": "影片 5:52：跨圖支援的點位。來到箱子的轉角處，用技能介面線條的頭對準塔樓上這條線的底部，往前走一步，跳投一顆捕網。落點從畫面判斷不出來，先標在中路。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈亚海悬城钢索道具点位 无畏契约钢锁教学〉B 站 2026-05-04",
+    "stand": {
+      "x": 0.28,
+      "y": 0.72
+    },
+    "targets": [
+      {
+        "x": 0.4,
+        "y": 0.49
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1M3ReBLEZY",
+        "start": 352,
+        "end": 366
       }
     ]
   }
