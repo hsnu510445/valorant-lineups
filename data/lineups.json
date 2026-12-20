@@ -6510,5 +6510,2268 @@
         "end": 323
       }
     ]
+  },
+  {
+    "id": "haven-lv-2473",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "haven",
+    "side": "attack",
+    "site": "A",
+    "title": "重力網：A Long → A Site（Gravnet for Backsite on A Site）",
+    "description": "原標題：Deadlock Gravnet for Backsite on A Site\n從 A Long（A 長廊） 到 A Site（A 據點）\n\n步驟（原文）：\n1. Go under this window in a long\n2. Look at this beam as shown in the picture\n3. Regular throw\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（W6YS，2023-7-4 上傳）https://lineupsvalorant.com/?id=2473",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.5759,
+      "y": 0.177
+    },
+    "targets": [
+      {
+        "x": 0.4015,
+        "y": 0.1695
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "haven-lv-5430",
+    "agent": "deadlock",
+    "ability": "X",
+    "map": "haven",
+    "side": "attack",
+    "site": "A",
+    "title": "大招：A Link → A Site（Postplant Deadlock ult From A Link to A ）",
+    "description": "原標題：Postplant Deadlock ult From A Link to A Site\n從 A Link（A 小徑） 到 A Site（A 據點）\n\n步驟（原文）：\n1 - 2. Plant spike and go to the point as shown in the picture\n3. Wait >:)\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（sentiw，2025-6-25 上傳）https://lineupsvalorant.com/?id=5430",
+    "tags": [
+      "待驗證",
+      "下包後",
+      "大招"
+    ],
+    "stand": {
+      "x": 0.2898,
+      "y": 0.3244
+    },
+    "targets": [
+      {
+        "x": 0.4015,
+        "y": 0.1695
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "haven-lv-3862",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "haven",
+    "side": "attack",
+    "site": "A",
+    "title": "重力網：A Lobby → A Long（For A Long Pickers）",
+    "description": "原標題：For A Long Pickers\n從 A Lobby（A 大廳） 到 A Long（A 長廊）\n\n步驟（原文）：\n1. Stand at the highest part, pointing between the edge and the ground.\n\n2. Aim at the end of the middle branch.\n\n3. Do a normal throw.\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（VesperI10，2024-6-16 上傳）https://lineupsvalorant.com/?id=3862",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.6239,
+      "y": 0.3848
+    },
+    "targets": [
+      {
+        "x": 0.5759,
+        "y": 0.177
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "haven-lv-8745",
+    "agent": "deadlock",
+    "ability": "C",
+    "map": "haven",
+    "side": "defense",
+    "site": "C",
+    "title": "天羅地網：C Site → C Long（Safe Wall From Back Site C to Cover C Lo）",
+    "description": "原標題：Safe Wall From Back Site C to Cover C Long top\n從 C Site（C 據點） 到 C Long（C 長廊）\n\n步驟（原文）：\n1. line up with yellow strip on the ground\n2. use the corner of your ability rectangle (where it shows the left click) with the bump of fabric that sticks up on the box\n3. toss\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（technotism，2026-11-12 上傳）https://lineupsvalorant.com/?id=8745",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.4177,
+      "y": 0.8211
+    },
+    "targets": [
+      {
+        "x": 0.6441,
+        "y": 0.8945
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "haven-lv-7967",
+    "agent": "deadlock",
+    "ability": "X",
+    "map": "haven",
+    "side": "defense",
+    "site": "C",
+    "title": "大招：C Link → C Site（Anti-plant Ult From C Link）",
+    "description": "原標題：Anti-plant Ult From C Link\n從 C Link（C 小徑） 到 C Site（C 據點）\n\n步驟（原文）：\n1 - 2. You can see it in the picture\n3. Perfect for stopping the enemy planter\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（sentiw，2026-7-1 上傳）https://lineupsvalorant.com/?id=7967",
+    "tags": [
+      "待驗證",
+      "阻止下包",
+      "大招"
+    ],
+    "stand": {
+      "x": 0.3431,
+      "y": 0.6493
+    },
+    "targets": [
+      {
+        "x": 0.4177,
+        "y": 0.8211
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "haven-lv-5050",
+    "agent": "deadlock",
+    "ability": "X",
+    "map": "haven",
+    "side": "defense",
+    "site": "A",
+    "title": "大招：A Site → A Short（Ult From Backsite to Sewers）",
+    "description": "原標題：Deadlock Ult From Backsite to Sewers\n從 A Site（A 據點） 到 A Short\n\n步驟（原文）：\n1. Stand backsite, on trop of the strap\n2. Aim crosshair below second wall panel window\n3. Regular release\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（p0rbles，2025-4-19 上傳）https://lineupsvalorant.com/?id=5050",
+    "tags": [
+      "待驗證",
+      "大招"
+    ],
+    "stand": {
+      "x": 0.4015,
+      "y": 0.1695
+    },
+    "targets": [
+      {
+        "x": 0.5,
+        "y": 0.38
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "haven-lv-8743",
+    "agent": "deadlock",
+    "ability": "C",
+    "map": "haven",
+    "side": "defense",
+    "site": "C",
+    "title": "天羅地網：C Site → C Long（Safe Wall From C Right Side Front to end）",
+    "description": "原標題：Safe Wall From C Right Side Front to end of Long.\n從 C Site（C 據點） 到 C Long（C 長廊）\n\n步驟（原文）：\n1. Line up a step or two away from green window\n2. position crosshair next to indicated leaf\n3. toss for a wall at the end of C long\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（technotism，2026-11-12 上傳）https://lineupsvalorant.com/?id=8743",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.4177,
+      "y": 0.8211
+    },
+    "targets": [
+      {
+        "x": 0.6441,
+        "y": 0.8945
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "haven-lv-4104",
+    "agent": "deadlock",
+    "ability": "C",
+    "map": "haven",
+    "side": "defense",
+    "site": "A",
+    "title": "天羅地網：A Site → A Short（Barrier Mesh A-sewer）",
+    "description": "原標題：Barrier Mesh A-sewer\n從 A Site（A 據點） 到 A Short\n\n步驟（原文）：\n1. Align crosshair with the edge of the wall.\n2. Align crosshair with the corner of the wooden beam.\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（teavee，2024-7-29 上傳）https://lineupsvalorant.com/?id=4104",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.4015,
+      "y": 0.1695
+    },
+    "targets": [
+      {
+        "x": 0.5,
+        "y": 0.38
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "haven-lv-4102",
+    "agent": "deadlock",
+    "ability": "C",
+    "map": "haven",
+    "side": "defense",
+    "site": "B",
+    "title": "天羅地網：B Site → B Main（Barrier Mesh B Push）",
+    "description": "原標題：Barrier Mesh B Push\n從 B Site（B 據點） 到 B Main\n\n步驟（原文）：\n1. Align crosshair with the back right corner of the wall.\n2. Align crosshair with the top of the third pillar from the left.\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（teavee，2024-7-29 上傳）https://lineupsvalorant.com/?id=4102",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.4011,
+      "y": 0.5014
+    },
+    "targets": [
+      {
+        "x": 0.5,
+        "y": 0.5
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "haven-lv-2475",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "haven",
+    "side": "attack",
+    "site": "C",
+    "title": "重力網：C Lobby → C Link（Gravnet Lineup to Stop C Rotate）",
+    "description": "原標題：Deadlock Gravnet Lineup to Stop C Rotate\n從 C Lobby（C 大廳） 到 C Link（C 小徑）\n\n步驟（原文）：\n1. Go into this ping as shown in the picture\n2. AIm at the first leaf\n3. Jump throw\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（W6YS，2023-7-4 上傳）https://lineupsvalorant.com/?id=2475",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.6644,
+      "y": 0.7659
+    },
+    "targets": [
+      {
+        "x": 0.3431,
+        "y": 0.6493
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "haven-lv-4103",
+    "agent": "deadlock",
+    "ability": "C",
+    "map": "haven",
+    "side": "defense",
+    "site": "A",
+    "title": "天羅地網：A Site → A Long（Barrier Mesh A-long）",
+    "description": "原標題：Barrier Mesh A-long\n從 A Site（A 據點） 到 A Long（A 長廊）\n\n步驟（原文）：\n1. Align crosshair with the edge of the wall.\n2. Align crosshair with the meeting point of the two rooves.\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（teavee，2024-7-29 上傳）https://lineupsvalorant.com/?id=4103",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.4015,
+      "y": 0.1695
+    },
+    "targets": [
+      {
+        "x": 0.5759,
+        "y": 0.177
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "haven-lv-2882",
+    "agent": "deadlock",
+    "ability": "C",
+    "map": "haven",
+    "side": "defense",
+    "site": "C",
+    "title": "天羅地網：C Site → C Long（Strong Wall From Back Left C Site to Sto）",
+    "description": "原標題：Strong Wall From Back Left C Site to Stop C Long Push\n從 C Site（C 據點） 到 C Long（C 長廊）\n\n步驟（原文）：\n1. (Stand in the center of the faded yellow line)\n2. (Look at the tree and walk back a step till you see the branch)\n3. (Aim at the center of the branch)\n4. (Jump throw)\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（YELLO，2023-8-23 上傳）https://lineupsvalorant.com/?id=2882",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.4177,
+      "y": 0.8211
+    },
+    "targets": [
+      {
+        "x": 0.6441,
+        "y": 0.8945
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "haven-lv-2474",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "haven",
+    "side": "attack",
+    "site": "A",
+    "title": "重力網：A Long → A Site（Gravnet Lineup to Stop Defenders Enterin）",
+    "description": "原標題：Deadlock Gravnet Lineup to Stop Defenders Entering A Site\n從 A Long（A 長廊） 到 A Site（A 據點）\n\n步驟（原文）：\n1. Go into this corner marked by the ping as shown in the picture\n2. Aim at this beam\n3. Jump throw\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（W6YS，2023-7-4 上傳）https://lineupsvalorant.com/?id=2474",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.5759,
+      "y": 0.177
+    },
+    "targets": [
+      {
+        "x": 0.4015,
+        "y": 0.1695
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "haven-lv-4101",
+    "agent": "deadlock",
+    "ability": "C",
+    "map": "haven",
+    "side": "defense",
+    "site": "C",
+    "title": "天羅地網：C Long → C Long（Barrier Mesh C-long + Ult Orb）",
+    "description": "原標題：Barrier Mesh C-long + Ult Orb\n從 C Long（C 長廊） 到 C Long（C 長廊）\n\n步驟（原文）：\n1. Align crosshair with the edge of the wall and boxes.\n2. Align crosshair with the midpoint between the corner of the roof and the wooden pole.\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（teavee，2024-7-29 上傳）https://lineupsvalorant.com/?id=4101",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.6441,
+      "y": 0.8945
+    },
+    "targets": [
+      {
+        "x": 0.6441,
+        "y": 0.8945
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "haven-lv-2881",
+    "agent": "deadlock",
+    "ability": "C",
+    "map": "haven",
+    "side": "defense",
+    "site": "C",
+    "title": "天羅地網：C Site → C Long（Strong Wall From Back Right C Site to St）",
+    "description": "原標題：Strong Wall From Back Right C Site to Stop C Long Push\n從 C Site（C 據點） 到 C Long（C 長廊）\n\n步驟（原文）：\n1. (Stand behind the box in the back of site C)\n2. (Aim at the ping using the tip of your shield icon)\n3. (Standing throw)\nStops enemies from rushing the site. They will have to shoot the center or expose themselves to shoot the edges.\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（YELLO，2023-8-23 上傳）https://lineupsvalorant.com/?id=2881",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.4177,
+      "y": 0.8211
+    },
+    "targets": [
+      {
+        "x": 0.6441,
+        "y": 0.8945
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "haven-ed-01",
+    "agent": "deadlock",
+    "map": "haven",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：天羅地網封 A Long（鋼鎖在 Haven 最強的點）",
+    "description": "原文：\"Deadlock's best site on Haven will always be A ... Place your wall on A long ... Use both of your sound sensors on A short and A long choke points.\"\nA 是鋼鎖在 Haven 最強的包點。牆封 A Long（對方主要的進攻路線），兩顆聲波分別放 A Short（Sewer）和 A Long 的入口，自己打聲波。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Haven〉(2025) https://esportsdriven.com/valorant/guides/2342/x",
+    "stand": {
+      "x": 0.42,
+      "y": 0.17
+    },
+    "targets": [
+      {
+        "x": 0.53,
+        "y": 0.18
+      }
+    ]
+  },
+  {
+    "id": "haven-ed-02",
+    "agent": "deadlock",
+    "map": "haven",
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1fXF3z1ELt",
+        "start": 26,
+        "end": 41
+      }
+    ],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置",
+      "多來源"
+    ],
+    "title": "A 防守：聲波放 A Short（Sewer）口",
+    "description": "🎬 B 站影片印證（无畏战术大师兄 2026-02）：聲波貼在 A 小窗戶的左下角，進點必中。\n搭配「天羅地網封 A Long」。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Haven〉(2025) https://esportsdriven.com/valorant/guides/2342/x",
+    "stand": {
+      "x": 0.47,
+      "y": 0.33
+    },
+    "targets": []
+  },
+  {
+    "id": "haven-ed-03",
+    "agent": "deadlock",
+    "map": "haven",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：聲波放 A Long 口",
+    "description": "搭配「天羅地網封 A Long」。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Haven〉(2025) https://esportsdriven.com/valorant/guides/2342/x",
+    "stand": {
+      "x": 0.5,
+      "y": 0.18
+    },
+    "targets": []
+  },
+  {
+    "id": "haven-ed-04",
+    "agent": "deadlock",
+    "map": "haven",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "C",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "C 防守：天羅地網丟深一點封 C Long",
+    "description": "原文：\"Throw your wall down C long, prioritize having it deeper as this will delay enemies further. Place your sound sensors on and around default so you can play from back site.\"\n只要有隊友幫你控 Garage，C 點就能完全鎖住。牆丟 C Long，越深越好，拖延更久；聲波放在預設下包點附近，自己守後點。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Haven〉(2025) https://esportsdriven.com/valorant/guides/2342/x",
+    "stand": {
+      "x": 0.42,
+      "y": 0.83
+    },
+    "targets": [
+      {
+        "x": 0.6,
+        "y": 0.88
+      }
+    ]
+  },
+  {
+    "id": "haven-ed-05",
+    "agent": "deadlock",
+    "map": "haven",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "C",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "C 防守：聲波放在 C 預設下包點附近",
+    "description": "搭配「天羅地網丟深一點封 C Long」，兩顆聲波放在預設位置附近，從後點打。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Haven〉(2025) https://esportsdriven.com/valorant/guides/2342/x",
+    "stand": {
+      "x": 0.44,
+      "y": 0.82
+    },
+    "targets": []
+  },
+  {
+    "id": "haven-ed-06",
+    "agent": "deadlock",
+    "map": "haven",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "A 進攻：重力網丟後點",
+    "description": "原文：\"Throw your gravnet on back site ... After you've taken site, throw your wall on CT to block the retake. Lastly use your sound sensors on spike and under heaven to catch the drop.\"\n重力網丟後點（最常有人守的位置）；拿下包點後牆封 CT 擋回防；聲波一顆放包上、一顆放 Heaven 下方，抓跳下來的人。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Setups On Haven〉(2025) https://esportsdriven.com/valorant/guides/2342/x",
+    "stand": {
+      "x": 0.55,
+      "y": 0.18
+    },
+    "targets": [
+      {
+        "x": 0.36,
+        "y": 0.14
+      }
+    ]
+  },
+  {
+    "id": "haven-ed-07",
+    "agent": "deadlock",
+    "map": "haven",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "下包後"
+    ],
+    "title": "A 下包後：天羅地網封 CT 擋回防",
+    "description": "搭配 A 進攻：拿下包點後牆封 CT。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Haven〉(2025) https://esportsdriven.com/valorant/guides/2342/x",
+    "stand": {
+      "x": 0.4,
+      "y": 0.2
+    },
+    "targets": [
+      {
+        "x": 0.31,
+        "y": 0.3
+      }
+    ]
+  },
+  {
+    "id": "haven-ed-08",
+    "agent": "deadlock",
+    "map": "haven",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "C",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "C 進攻：從 C Long 重力網丟後點或平台",
+    "description": "原文：\"Throw your gravnet on back site or platform. After you've taken site, make sure to wall CT ... Lastly use your sound sensors on Default and logs.\"\n重力網丟後點或平台；拿下包點後牆封 CT（主要回防路線）；聲波放預設位置和木頭堆，拖延並打下包後。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Setups On Haven〉(2025) https://esportsdriven.com/valorant/guides/2342/x",
+    "stand": {
+      "x": 0.62,
+      "y": 0.88
+    },
+    "targets": [
+      {
+        "x": 0.39,
+        "y": 0.84
+      }
+    ]
+  },
+  {
+    "id": "haven-ed-09",
+    "agent": "deadlock",
+    "map": "haven",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "attack",
+    "site": "C",
+    "tags": [
+      "待驗證",
+      "下包後"
+    ],
+    "title": "C 下包後：天羅地網封 CT",
+    "description": "搭配 C 進攻：拿下包點後一定要封 CT，那是主要的回防路線。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Haven〉(2025) https://esportsdriven.com/valorant/guides/2342/x",
+    "stand": {
+      "x": 0.43,
+      "y": 0.8
+    },
+    "targets": [
+      {
+        "x": 0.35,
+        "y": 0.67
+      }
+    ]
+  },
+  {
+    "id": "haven-ed-10",
+    "agent": "deadlock",
+    "map": "haven",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "跳投",
+      "反狙擊"
+    ],
+    "title": "重力網：A Lobby 木箱角落 → A Long 狙擊位（跳投）",
+    "description": "站位：A Lobby 靠木箱的角落。\n瞄點：照文章截圖瞄準，跳投。\n用途：解決 A Long 上的狙擊手。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Lineups On Haven〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2348/x",
+    "stand": {
+      "x": 0.62,
+      "y": 0.37
+    },
+    "targets": [
+      {
+        "x": 0.5,
+        "y": 0.17
+      }
+    ]
+  },
+  {
+    "id": "haven-ed-11",
+    "agent": "deadlock",
+    "map": "haven",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "C",
+    "tags": [
+      "待驗證",
+      "進點",
+      "跳投"
+    ],
+    "title": "重力網：C Lobby 角落 → C 後點（跳投）",
+    "description": "站位：坐在 C Lobby 的角落。\n瞄點：對齊背景的岩石很好找（看文章截圖），跳投。\n用途：打 C 後點，哨衛最常守的位置，可以配隊友的燃燒彈或手雷。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Lineups On Haven〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2348/x",
+    "stand": {
+      "x": 0.67,
+      "y": 0.77
+    },
+    "targets": [
+      {
+        "x": 0.39,
+        "y": 0.84
+      }
+    ]
+  },
+  {
+    "id": "haven-ed-12",
+    "agent": "deadlock",
+    "map": "haven",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "大招",
+      "回防",
+      "阻止下包"
+    ],
+    "title": "大招：A Heaven → 預設下包點（回防時抓下包的人）",
+    "description": "站位：A Heaven 任何地方，注意避開 A Short 和 A Long 的視線，開大時會暴露。\n瞄點：大招對準木箱。\n用途：守方回防時抓正在預設位置下包的人。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Lineups On Haven〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2348/x",
+    "stand": {
+      "x": 0.33,
+      "y": 0.14
+    },
+    "targets": [
+      {
+        "x": 0.4,
+        "y": 0.17
+      }
+    ]
+  },
+  {
+    "id": "haven-ed-13",
+    "agent": "deadlock",
+    "map": "haven",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "C",
+    "tags": [
+      "待驗證",
+      "大招",
+      "進點"
+    ],
+    "title": "大招：C Lobby → C 平台（換邊可打後點）",
+    "description": "站位：C Lobby。\n瞄點：大招對準文章截圖的牆面，會打到平台上的人；換到牆的另一邊可以打後點，但比較明顯、不太容易成功。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Lineups On Haven〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2348/x",
+    "stand": {
+      "x": 0.66,
+      "y": 0.78
+    },
+    "targets": [
+      {
+        "x": 0.44,
+        "y": 0.84
+      }
+    ]
+  },
+  {
+    "id": "sunset-lv-3189",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "sunset",
+    "side": "defense",
+    "site": "B",
+    "title": "重力網：B Site → B Main（Sunset Deadlock Nade）",
+    "description": "原標題：Sunset Deadlock Nade\n從 B Site（B 據點） 到 B Main（B 要道）\n\n步驟（原文）：\n1. Stand in the corner shown\n2. Aim at the top part of main, lined up with the edge of the big tower then throw\n\nThis will hit any attackers coming out of main.\nPaired with a one-way, this can be very strong.\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（Lemon，2023-10-29 上傳）https://lineupsvalorant.com/?id=3189",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.0437,
+      "y": 0.5624
+    },
+    "targets": [
+      {
+        "x": 0.0593,
+        "y": 0.6716
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "sunset-ed-01",
+    "agent": "deadlock",
+    "map": "sunset",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：天羅地網封 Elbow（不是 A Main）",
+    "description": "原文：\"Place your wall on Elbow, not A main. Place both your Sonic sensors both at Elbow and A main. And now wait to play off your abilities.\"\nA 點鋼鎖是魔王：牆封 Elbow 而不是 A Main；兩顆聲波分別放 Elbow 和 A Main，然後打聲波。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Sunset〉(2025，有截圖) https://esportsdriven.com/valorant/guides/2398/x",
+    "stand": {
+      "x": 0.75,
+      "y": 0.42
+    },
+    "targets": [
+      {
+        "x": 0.82,
+        "y": 0.5
+      }
+    ]
+  },
+  {
+    "id": "sunset-ed-02",
+    "agent": "deadlock",
+    "map": "sunset",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：聲波放 Elbow",
+    "description": "搭配「天羅地網封 Elbow」。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Sunset〉(2025，有截圖) https://esportsdriven.com/valorant/guides/2398/x",
+    "stand": {
+      "x": 0.8,
+      "y": 0.48
+    },
+    "targets": []
+  },
+  {
+    "id": "sunset-ed-03",
+    "agent": "deadlock",
+    "map": "sunset",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：聲波放 A Main",
+    "description": "搭配「天羅地網封 Elbow」。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Sunset〉(2025，有截圖) https://esportsdriven.com/valorant/guides/2398/x",
+    "stand": {
+      "x": 0.7,
+      "y": 0.52
+    },
+    "targets": []
+  },
+  {
+    "id": "sunset-ed-04",
+    "agent": "deadlock",
+    "map": "sunset",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：天羅地網封 B Main（記得關 Market 門）",
+    "description": "原文：\"Place your wall on B main. Make sure Market door is Closed. Place your Sonic Sensors on the cubby and stairs as shown.\"\nB 點最難守也最難回防，哨衛通常要錨在這裡：牆封 B Main；一定要把 Market 的門關起來；聲波放 Cubby 和樓梯。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Sunset〉(2025，有截圖) https://esportsdriven.com/valorant/guides/2398/x",
+    "stand": {
+      "x": 0.06,
+      "y": 0.55
+    },
+    "targets": [
+      {
+        "x": 0.07,
+        "y": 0.65
+      }
+    ]
+  },
+  {
+    "id": "sunset-ed-05",
+    "agent": "deadlock",
+    "map": "sunset",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：聲波放 Cubby",
+    "description": "搭配「天羅地網封 B Main」。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Sunset〉(2025，有截圖) https://esportsdriven.com/valorant/guides/2398/x",
+    "stand": {
+      "x": 0.1,
+      "y": 0.5
+    },
+    "targets": []
+  },
+  {
+    "id": "sunset-ed-06",
+    "agent": "deadlock",
+    "map": "sunset",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：聲波放樓梯",
+    "description": "搭配「天羅地網封 B Main」。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Sunset〉(2025，有截圖) https://esportsdriven.com/valorant/guides/2398/x",
+    "stand": {
+      "x": 0.15,
+      "y": 0.45
+    },
+    "targets": []
+  },
+  {
+    "id": "sunset-ed-07",
+    "agent": "deadlock",
+    "map": "sunset",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "下包後"
+    ],
+    "title": "A 進攻：拿下空間後天羅地網封 A Link",
+    "description": "原文：\"Place your wall on A Link. Place both of your Sonic Sensors on the green box and CT. Play in main or Elbow.\"\n進攻不能一開始就佈置，要先拿下空間。拿下後牆封 A Link；聲波放綠色箱子和 CT；自己守 Main 或 Elbow。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Sunset〉(2025，有截圖) https://esportsdriven.com/valorant/guides/2398/x",
+    "stand": {
+      "x": 0.75,
+      "y": 0.44
+    },
+    "targets": [
+      {
+        "x": 0.73,
+        "y": 0.36
+      }
+    ]
+  },
+  {
+    "id": "sunset-ed-08",
+    "agent": "deadlock",
+    "map": "sunset",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "下包後"
+    ],
+    "title": "A 下包後：聲波放綠色箱子和 CT",
+    "description": "搭配 A 進攻，兩顆聲波分別放綠色箱子和 CT。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Sunset〉(2025，有截圖) https://esportsdriven.com/valorant/guides/2398/x",
+    "stand": {
+      "x": 0.76,
+      "y": 0.4
+    },
+    "targets": []
+  },
+  {
+    "id": "sunset-ed-09",
+    "agent": "deadlock",
+    "map": "sunset",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點",
+      "下包後"
+    ],
+    "title": "B 進攻：天羅地網丟在 CT 前，把後點和 CT 切開",
+    "description": "原文：\"Place your sound sensor towards Market and CT. Throw your wall in front of CT blocking back site in half and CT. Optionally use your GravNets on back site.\"\nB 點比較難打（對方哨衛會守這裡）：聲波朝 Market 和 CT；牆丟在 CT 前面，把後點切一半並擋住 CT；可以把重力網丟後點。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調前後，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Setups On Sunset〉(2025，有截圖) https://esportsdriven.com/valorant/guides/2398/x",
+    "stand": {
+      "x": 0.08,
+      "y": 0.62
+    },
+    "targets": [
+      {
+        "x": 0.1,
+        "y": 0.45
+      }
+    ]
+  },
+  {
+    "id": "sunset-ed-10",
+    "agent": "deadlock",
+    "map": "sunset",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "重力網：A Main 任何地方 → 窗戶方向（排位最常用）",
+    "description": "站位：A Main 任何地方。\n瞄點：準心對準文章截圖的窗戶，一般投擲即可。\n用途：排位裡最常見的點位，能快速反制 A 點前壓。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調前後，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Lineups On Sunset〉(2025-05，有截圖) https://esportsdriven.com/valorant/guides/2399/x",
+    "stand": {
+      "x": 0.68,
+      "y": 0.56
+    },
+    "targets": [
+      {
+        "x": 0.75,
+        "y": 0.45
+      }
+    ]
+  },
+  {
+    "id": "sunset-ed-11",
+    "agent": "deadlock",
+    "map": "sunset",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "反狙擊"
+    ],
+    "title": "重力網：B 點小屋頂上 → B Main（抓狙擊 Jett）",
+    "description": "站位：站上 B 點的小屋頂。\n用途：B 點守方常常提早前壓，這顆能讓 B Main 的人蹲下、跑不掉（特別是拿狙的 Jett）。也能讓你偷繞的同時支援隊友。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調前後，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Lineups On Sunset〉(2025-05，有截圖) https://esportsdriven.com/valorant/guides/2399/x",
+    "stand": {
+      "x": 0.05,
+      "y": 0.6
+    },
+    "targets": [
+      {
+        "x": 0.07,
+        "y": 0.68
+      }
+    ]
+  },
+  {
+    "id": "sunset-ed-12",
+    "agent": "deadlock",
+    "map": "sunset",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "回防"
+    ],
+    "title": "重力網：A Link → 預設下包點（回防）",
+    "description": "站位：A Link。\n瞄點：準心放在木箱上方（看文章截圖），一般投擲。\n用途：落在預設下包點，回防 A 時打進攻方常守的位置。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調前後，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Lineups On Sunset〉(2025-05，有截圖) https://esportsdriven.com/valorant/guides/2399/x",
+    "stand": {
+      "x": 0.73,
+      "y": 0.34
+    },
+    "targets": [
+      {
+        "x": 0.75,
+        "y": 0.44
+      }
+    ]
+  },
+  {
+    "id": "sunset-ed-13",
+    "agent": "deadlock",
+    "map": "sunset",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "回防"
+    ],
+    "title": "重力網：CT 樓梯 → B 箱子後面（回防）",
+    "description": "站位：CT 的樓梯。\n瞄點：準心對準文章截圖的窗戶，丟出後開始回防。\n用途：B 點回防角度很多，這顆讓你更容易清箱子後面。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調前後，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Lineups On Sunset〉(2025-05，有截圖) https://esportsdriven.com/valorant/guides/2399/x",
+    "stand": {
+      "x": 0.13,
+      "y": 0.34
+    },
+    "targets": [
+      {
+        "x": 0.05,
+        "y": 0.56
+      }
+    ]
+  },
+  {
+    "id": "haven-bili-01",
+    "agent": "deadlock",
+    "map": "haven",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置",
+      "陰點"
+    ],
+    "title": "A 防守：聲波放在箱子上（進點必中、找不到）",
+    "description": "影片 0:14：把監聽器放在這個箱子上，對方進點時 100% 會被震到，而且它根本不在視野範圍內，再怎麼找也沒用。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈隐世修所钢锁教学 无畏契约钢索道具点位 钢索大招〉B 站 2026-02-03（50 萬播放）",
+    "stand": {
+      "x": 0.42,
+      "y": 0.18
+    },
+    "targets": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1fXF3z1ELt",
+        "start": 14,
+        "end": 26
+      }
+    ]
+  },
+  {
+    "id": "haven-bili-02",
+    "agent": "deadlock",
+    "map": "haven",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置",
+      "多來源"
+    ],
+    "title": "A 防守：聲波貼在 A 小（Sewer）窗戶左下角",
+    "description": "影片 0:26：A 小方向也有同樣的點位，把聲波貼在窗戶的左下角。這些都是必中的點位，非常好用。常規點位還有很多，影片 0:35 快速過了一遍。\n（esportsdriven 也建議聲波放 A Short）\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈隐世修所钢锁教学 无畏契约钢索道具点位 钢索大招〉B 站 2026-02-03（50 萬播放）",
+    "stand": {
+      "x": 0.48,
+      "y": 0.34
+    },
+    "targets": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1fXF3z1ELt",
+        "start": 26,
+        "end": 41
+      }
+    ]
+  },
+  {
+    "id": "haven-bili-03",
+    "agent": "deadlock",
+    "map": "haven",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "回防"
+    ],
+    "title": "A 回防：重力網瞄下排中間燈泡頂部 → A 大入口",
+    "description": "影片 0:41：回防時如果對手還沒進點，可以靠住這個角落，掏出捕網，對準下排中間燈泡的頂部直接丟。這顆會完美覆蓋 A 大的入口處。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈隐世修所钢锁教学 无畏契约钢索道具点位 钢索大招〉B 站 2026-02-03（50 萬播放）",
+    "stand": {
+      "x": 0.36,
+      "y": 0.2
+    },
+    "targets": [
+      {
+        "x": 0.52,
+        "y": 0.18
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1fXF3z1ELt",
+        "start": 41,
+        "end": 52
+      }
+    ]
+  },
+  {
+    "id": "haven-bili-04",
+    "agent": "deadlock",
+    "map": "haven",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "回防"
+    ],
+    "title": "A 回防（對方已進點）：聲波貼 AB 連箱子左上角 / 斜掛箱子上",
+    "description": "影片 0:52：如果對方已經進點，可以在 AB 連箱子的左上角貼一個聲感陷阱，對手一開槍就會被震，很輕鬆就能拿下。也可以把監聽器斜著掛在箱子上，讓它覆蓋門口的區域。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈隐世修所钢锁教学 无畏契约钢索道具点位 钢索大招〉B 站 2026-02-03（50 萬播放）",
+    "stand": {
+      "x": 0.31,
+      "y": 0.3
+    },
+    "targets": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1fXF3z1ELt",
+        "start": 52,
+        "end": 66
+      }
+    ]
+  },
+  {
+    "id": "haven-bili-05",
+    "agent": "deadlock",
+    "map": "haven",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：聲波放在能同時監控 BC 連和包點的位置",
+    "description": "影片 1:07：或者放在影片中的位置，同時監控 BC 連和包點。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈隐世修所钢锁教学 无畏契约钢索道具点位 钢索大招〉B 站 2026-02-03（50 萬播放）",
+    "stand": {
+      "x": 0.38,
+      "y": 0.55
+    },
+    "targets": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1fXF3z1ELt",
+        "start": 66,
+        "end": 71
+      }
+    ]
+  },
+  {
+    "id": "haven-bili-06",
+    "agent": "deadlock",
+    "map": "haven",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：天羅地網放第二塊地磚右下角（找大球就單向爆頭）",
+    "description": "影片 1:11：就在第二塊地磚的右下角放一個阻禦屏障。對方想要進點就必須打掉兩個小球；如果去找大球，就可以對他單向爆頭。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈隐世修所钢锁教学 无畏契约钢索道具点位 钢索大招〉B 站 2026-02-03（50 萬播放）",
+    "stand": {
+      "x": 0.38,
+      "y": 0.5
+    },
+    "targets": [
+      {
+        "x": 0.48,
+        "y": 0.5
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1fXF3z1ELt",
+        "start": 71,
+        "end": 85
+      }
+    ]
+  },
+  {
+    "id": "haven-bili-07",
+    "agent": "deadlock",
+    "map": "haven",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置",
+      "隔牆震"
+    ],
+    "title": "B 防守：聲波掛屋頂朝窗口 / 斜放台階右邊（隔牆震凹槽）",
+    "description": "影片 1:25：也可以把監聽器掛在屋頂上，面朝窗口的方向，對方正常走過來沒事，只要往窗口跳就會吃滿震。\n還有一個：把監聽器斜著放在台階的右邊，可以隔牆震到 B 區外面的凹槽位。常規的點位影片 1:40 快速過了一遍。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈隐世修所钢锁教学 无畏契约钢索道具点位 钢索大招〉B 站 2026-02-03（50 萬播放）",
+    "stand": {
+      "x": 0.43,
+      "y": 0.48
+    },
+    "targets": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1fXF3z1ELt",
+        "start": 85,
+        "end": 102
+      }
+    ]
+  },
+  {
+    "id": "haven-bili-08",
+    "agent": "deadlock",
+    "map": "haven",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "C",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "C 防守：跳上箱子朝路口窗戶丟天羅地網（只能硬打大球）",
+    "description": "影片 1:43：跳上箱子頂住這個轉角，朝著路口的窗戶丟一個阻禦屏障（差不多就行）。這個點位把前排的小球藏在牆後，後排的正好擋住下包區域，對方想進點就只能硬打大球，費時又費力。好用的聲波點位影片 1:59 快速過了一遍。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈隐世修所钢锁教学 无畏契约钢索道具点位 钢索大招〉B 站 2026-02-03（50 萬播放）",
+    "stand": {
+      "x": 0.42,
+      "y": 0.8
+    },
+    "targets": [
+      {
+        "x": 0.52,
+        "y": 0.82
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1fXF3z1ELt",
+        "start": 103,
+        "end": 128
+      }
+    ]
+  },
+  {
+    "id": "haven-bili-09",
+    "agent": "deadlock",
+    "map": "haven",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "defense",
+    "site": "C",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "C 防守：重力網，大招圖示對準牆上圖案右上角（對方打得慢時）",
+    "description": "影片 2:08：如果對手打得慢，可以靠住這個角落，用大招圖示對準牆上圖案的右上角，直接丟一顆捕網，把準備進點的敵人全部網住。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈隐世修所钢锁教学 无畏契约钢索道具点位 钢索大招〉B 站 2026-02-03（50 萬播放）",
+    "stand": {
+      "x": 0.4,
+      "y": 0.82
+    },
+    "targets": [
+      {
+        "x": 0.6,
+        "y": 0.86
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1fXF3z1ELt",
+        "start": 128,
+        "end": 143
+      }
+    ]
+  },
+  {
+    "id": "haven-bili-10",
+    "agent": "deadlock",
+    "map": "haven",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "A 進攻：重力網，靠台階上的罐子瞄中間葉子頂部",
+    "description": "影片 2:25：靠住台階上的罐子，準心對準中間這片葉子的頂部，掏出捕網直接丟。能把路口架槍的敵人留在原地。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈隐世修所钢锁教学 无畏契约钢索道具点位 钢索大招〉B 站 2026-02-03（50 萬播放）",
+    "stand": {
+      "x": 0.58,
+      "y": 0.18
+    },
+    "targets": [
+      {
+        "x": 0.45,
+        "y": 0.17
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1fXF3z1ELt",
+        "start": 145,
+        "end": 156
+      }
+    ]
+  },
+  {
+    "id": "haven-bili-11",
+    "agent": "deadlock",
+    "map": "haven",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "A 進攻：重力網，箱子旁角落瞄左邊燈泡頂部（樓下死點）",
+    "description": "影片 2:37：或在進點前靠住箱子旁的角落，瞄點是左邊這顆燈泡的頂部。這個點位可以覆蓋樓下死點和一部分箱後的區域。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈隐世修所钢锁教学 无畏契约钢索道具点位 钢索大招〉B 站 2026-02-03（50 萬播放）",
+    "stand": {
+      "x": 0.55,
+      "y": 0.19
+    },
+    "targets": [
+      {
+        "x": 0.38,
+        "y": 0.17
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1fXF3z1ELt",
+        "start": 156,
+        "end": 164
+      }
+    ]
+  },
+  {
+    "id": "haven-bili-12",
+    "agent": "deadlock",
+    "map": "haven",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "下包後",
+      "跳投"
+    ],
+    "title": "A 進點後：往 CT 跳丟天羅地網，聲波掛二樓窗戶旁",
+    "description": "影片 2:44：隨手往 CT 方向跳丟一個阻禦屏障，然後在二樓窗戶兩邊挑一個位置掛上監聽器；或者利用隔牆觸發的原理把它掛在影片中的位置。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈隐世修所钢锁教学 无畏契约钢索道具点位 钢索大招〉B 站 2026-02-03（50 萬播放）",
+    "stand": {
+      "x": 0.4,
+      "y": 0.18
+    },
+    "targets": [
+      {
+        "x": 0.31,
+        "y": 0.28
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1fXF3z1ELt",
+        "start": 164,
+        "end": 176
+      }
+    ]
+  },
+  {
+    "id": "haven-bili-13",
+    "agent": "deadlock",
+    "map": "haven",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "B 進攻：重力網瞄左邊房簷第二個凸起頂部 → B 區門口",
+    "description": "影片 2:56：靠住這個角落，準心對準左邊房簷第二個凸起的頂部，掏出捕網直接丟。這顆會把 B 區門口架槍的敵人都網住。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈隐世修所钢锁教学 无畏契约钢索道具点位 钢索大招〉B 站 2026-02-03（50 萬播放）",
+    "stand": {
+      "x": 0.6,
+      "y": 0.5
+    },
+    "targets": [
+      {
+        "x": 0.47,
+        "y": 0.5
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1fXF3z1ELt",
+        "start": 176,
+        "end": 190
+      }
+    ]
+  },
+  {
+    "id": "haven-bili-14",
+    "agent": "deadlock",
+    "map": "haven",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "B 進攻：重力網瞄上方橫樑右下角 → 箱後架槍點",
+    "description": "影片 3:11：來到這個角落，瞄點是上方橫樑的右下角。這顆雷可以完美覆蓋箱後的架槍點，非常好用。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈隐世修所钢锁教学 无畏契约钢索道具点位 钢索大招〉B 站 2026-02-03（50 萬播放）",
+    "stand": {
+      "x": 0.6,
+      "y": 0.52
+    },
+    "targets": [
+      {
+        "x": 0.38,
+        "y": 0.5
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1fXF3z1ELt",
+        "start": 191,
+        "end": 204
+      }
+    ]
+  },
+  {
+    "id": "haven-bili-15",
+    "agent": "deadlock",
+    "map": "haven",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "attack",
+    "site": "C",
+    "tags": [
+      "待驗證",
+      "下包後"
+    ],
+    "title": "C 下包後（C 大包）：聲波掛這裡，拆包就震",
+    "description": "影片 3:25：如果下了 C 大包，可以在影片中的位置掛上一個監聽器，對方過來時一點聲音都沒有，只要一拆包就會被震。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈隐世修所钢锁教学 无畏契约钢索道具点位 钢索大招〉B 站 2026-02-03（50 萬播放）",
+    "stand": {
+      "x": 0.48,
+      "y": 0.84
+    },
+    "targets": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1fXF3z1ELt",
+        "start": 205,
+        "end": 211
+      }
+    ]
+  },
+  {
+    "id": "haven-bili-16",
+    "agent": "deadlock",
+    "map": "haven",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "大招守包（A）：跳上 A 大路口箱子瞄對面屋簷右邊",
+    "description": "影片 3:31：把爆能器裝在影片中的位置，然後跳上 A 大路口的箱子，準心對準對面屋簷的右邊，聽到拆包的聲音就直接開大，輕鬆把對方掛起來。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈隐世修所钢锁教学 无畏契约钢索道具点位 钢索大招〉B 站 2026-02-03（50 萬播放）",
+    "stand": {
+      "x": 0.55,
+      "y": 0.18
+    },
+    "targets": [
+      {
+        "x": 0.4,
+        "y": 0.17
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1fXF3z1ELt",
+        "start": 211,
+        "end": 231
+      }
+    ]
+  },
+  {
+    "id": "haven-bili-17",
+    "agent": "deadlock",
+    "map": "haven",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "大招守包（A）：AB 連箱子附近瞄突出橫樑右下角（掛得更高）",
+    "description": "影片 3:52：或站在 AB 連箱子附近，瞄點是這根突出的橫樑右下角，稍微調整找一個斜向下的角度。覆蓋範圍更廣，只要在箱子附近都能抓走，而且掛得更高，就算有隊友救也會摔死。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈隐世修所钢锁教学 无畏契约钢索道具点位 钢索大招〉B 站 2026-02-03（50 萬播放）",
+    "stand": {
+      "x": 0.3,
+      "y": 0.3
+    },
+    "targets": [
+      {
+        "x": 0.4,
+        "y": 0.18
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1fXF3z1ELt",
+        "start": 232,
+        "end": 250
+      }
+    ]
+  },
+  {
+    "id": "haven-bili-18",
+    "agent": "deadlock",
+    "map": "haven",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "大招守包（A）：站 A 大看到牆上兩條線，朝中間開大",
+    "description": "影片 4:11：站在 A 大，只要能看到牆上這兩條線，朝它們中間開大就可以把人拉出來，而且包點全覆蓋。\n影片 4:20 還有一個：把爆能器下在箱子背面靠近 CT 的方向，然後到二樓，瞄點是最右邊的紅黑色柱子。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈隐世修所钢锁教学 无畏契约钢索道具点位 钢索大招〉B 站 2026-02-03（50 萬播放）",
+    "stand": {
+      "x": 0.56,
+      "y": 0.17
+    },
+    "targets": [
+      {
+        "x": 0.4,
+        "y": 0.17
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1fXF3z1ELt",
+        "start": 251,
+        "end": 277
+      }
+    ]
+  },
+  {
+    "id": "haven-bili-19",
+    "agent": "deadlock",
+    "map": "haven",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "大招守包（B）：BC 連台階瞄門框右上角（百分百抓走）",
+    "description": "影片 4:38：B 區的點位比較簡單。把包下在影片中的位置，然後來到 BC 連的台階處，準心對準門框的右上角開大，百分百抓走。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈隐世修所钢锁教学 无畏契约钢索道具点位 钢索大招〉B 站 2026-02-03（50 萬播放）",
+    "stand": {
+      "x": 0.36,
+      "y": 0.6
+    },
+    "targets": [
+      {
+        "x": 0.4,
+        "y": 0.5
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1fXF3z1ELt",
+        "start": 278,
+        "end": 294
+      }
+    ]
+  },
+  {
+    "id": "haven-bili-20",
+    "agent": "deadlock",
+    "map": "haven",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "C",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "大招守包（C 大包）：B 區外角落瞄兩個屋簷相交處（指示器朝下）",
+    "description": "影片 4:55：下一個 C 大包，然後靠住 B 區外面的角落，準心對準兩個屋簷相交的位置，調整角度讓大招指示器朝下、變成只看得到一點點的狀態。雖然需要一點熟練度，但效果絕對值得練。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈隐世修所钢锁教学 无畏契约钢索道具点位 钢索大招〉B 站 2026-02-03（50 萬播放）",
+    "stand": {
+      "x": 0.36,
+      "y": 0.62
+    },
+    "targets": [
+      {
+        "x": 0.45,
+        "y": 0.84
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1fXF3z1ELt",
+        "start": 295,
+        "end": 310
+      }
+    ]
+  },
+  {
+    "id": "sunset-bili-01",
+    "agent": "deadlock",
+    "map": "sunset",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置",
+      "隔牆震"
+    ],
+    "title": "A 防守：聲波放箱子稜角（隔牆觸發，吸球必震）",
+    "description": "影片 0:10：鋼鎖的監聽器可以隔牆觸發，所以可以把它放在箱子的稜角上，對方想吸球就必定挨震。另一邊的稜角也可以放：走管道過來就會挨震，而且沒辦法拆。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n⚠ 2025-05 的影片，剛好在 C/E 按鍵對調前後，看影片時以技能圖示為準（重力網是圓形、天羅地網是方格）。\n來源：无畏战术大师兄〈日落之城钢索点位教学 钢锁大招点位〉B 站 2025-05-14",
+    "stand": {
+      "x": 0.76,
+      "y": 0.44
+    },
+    "targets": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1rBEezFEoT",
+        "start": 10,
+        "end": 26
+      }
+    ]
+  },
+  {
+    "id": "sunset-bili-02",
+    "agent": "deadlock",
+    "map": "sunset",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置",
+      "隔牆震"
+    ],
+    "title": "A 防守：聲波掛高點、一半懸空（偵測面朝下）",
+    "description": "影片 0:26：把監聽器掛在高點，讓它一半懸空，這時偵測面朝下，只要有人從下面經過就會觸發。利用這些原理可以放很多隔牆震：高點震、地板震、包點震。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n⚠ 2025-05 的影片，剛好在 C/E 按鍵對調前後，看影片時以技能圖示為準（重力網是圓形、天羅地網是方格）。\n來源：无畏战术大师兄〈日落之城钢索点位教学 钢锁大招点位〉B 站 2025-05-14",
+    "stand": {
+      "x": 0.78,
+      "y": 0.46
+    },
+    "targets": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1rBEezFEoT",
+        "start": 26,
+        "end": 46
+      }
+    ]
+  },
+  {
+    "id": "sunset-bili-03",
+    "agent": "deadlock",
+    "map": "sunset",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置",
+      "連招",
+      "需畫反彈"
+    ],
+    "title": "A 防守：開局對牆反彈重力網（配 Tejo / Gekko 殺傷技能）",
+    "description": "影片 0:46：開局可以對著這面牆反彈一個捕網，同時讓隊友給一個殺傷技能（Tejo 或 Gekko 都可以），對方很容易中招。\n反彈的牆在哪裡我從字幕判斷不出來，請看影片後用編輯器補畫反彈路徑。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n⚠ 2025-05 的影片，剛好在 C/E 按鍵對調前後，看影片時以技能圖示為準（重力網是圓形、天羅地網是方格）。\n來源：无畏战术大师兄〈日落之城钢索点位教学 钢锁大招点位〉B 站 2025-05-14",
+    "stand": {
+      "x": 0.76,
+      "y": 0.45
+    },
+    "targets": [
+      {
+        "x": 0.68,
+        "y": 0.55
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1rBEezFEoT",
+        "start": 46,
+        "end": 55
+      }
+    ]
+  },
+  {
+    "id": "sunset-bili-04",
+    "agent": "deadlock",
+    "map": "sunset",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：天羅地網放箱子後面（只看得到一顆小球）",
+    "description": "影片 0:55：對手打 A 時，把阻禦屏障放在這個箱子的後面。正常拉出來只會看到一個小球，打掉它還是進不去，而大球藏在箱子後面，對方不敢去打。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n⚠ 2025-05 的影片，剛好在 C/E 按鍵對調前後，看影片時以技能圖示為準（重力網是圓形、天羅地網是方格）。\n來源：无畏战术大师兄〈日落之城钢索点位教学 钢锁大招点位〉B 站 2025-05-14",
+    "stand": {
+      "x": 0.76,
+      "y": 0.43
+    },
+    "targets": [
+      {
+        "x": 0.71,
+        "y": 0.52
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1rBEezFEoT",
+        "start": 55,
+        "end": 67
+      }
+    ]
+  },
+  {
+    "id": "sunset-bili-05",
+    "agent": "deadlock",
+    "map": "sunset",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "Mid",
+    "tags": [
+      "待驗證",
+      "佈置",
+      "陰點"
+    ],
+    "title": "中路防守：聲波藏在木板後面",
+    "description": "影片 1:07：首先是木板後的監聽器，對手根本看不見，也沒法躲。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n⚠ 2025-05 的影片，剛好在 C/E 按鍵對調前後，看影片時以技能圖示為準（重力網是圓形、天羅地網是方格）。\n來源：无畏战术大师兄〈日落之城钢索点位教学 钢锁大招点位〉B 站 2025-05-14",
+    "stand": {
+      "x": 0.4,
+      "y": 0.56
+    },
+    "targets": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1rBEezFEoT",
+        "start": 67,
+        "end": 74
+      }
+    ]
+  },
+  {
+    "id": "sunset-bili-06",
+    "agent": "deadlock",
+    "map": "sunset",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "Mid",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "中路防守：開局貼光幕左邊瞄雨傘，天羅地網堵死中路",
+    "description": "影片 1:14：如果需要封鎖中路，可以在開局時貼住光幕左邊，準心瞄準雨傘的位置，把阻禦屏障直接丟出去。這道牆可以把中路完全堵死。一般不這麼做，特殊情況用效果不錯。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n⚠ 2025-05 的影片，剛好在 C/E 按鍵對調前後，看影片時以技能圖示為準（重力網是圓形、天羅地網是方格）。\n來源：无畏战术大师兄〈日落之城钢索点位教学 钢锁大招点位〉B 站 2025-05-14",
+    "stand": {
+      "x": 0.36,
+      "y": 0.5
+    },
+    "targets": [
+      {
+        "x": 0.41,
+        "y": 0.6
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1rBEezFEoT",
+        "start": 74,
+        "end": 92
+      }
+    ]
+  },
+  {
+    "id": "sunset-bili-07",
+    "agent": "deadlock",
+    "map": "sunset",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：天羅地網放中間（只能打大球）",
+    "description": "影片 1:32：把阻禦屏障放在中間這個位置，對方想進點就只能打掉中間的大球，會浪費很多時間。聲感陷阱可以掛的點位很多，影片 1:40 示範了幾個：不一定每次都要震到人，只要讓對手分心、不能專注對槍就達到目的了。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n⚠ 2025-05 的影片，剛好在 C/E 按鍵對調前後，看影片時以技能圖示為準（重力網是圓形、天羅地網是方格）。\n來源：无畏战术大师兄〈日落之城钢索点位教学 钢锁大招点位〉B 站 2025-05-14",
+    "stand": {
+      "x": 0.06,
+      "y": 0.56
+    },
+    "targets": [
+      {
+        "x": 0.07,
+        "y": 0.65
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1rBEezFEoT",
+        "start": 92,
+        "end": 114
+      }
+    ]
+  },
+  {
+    "id": "sunset-bili-08",
+    "agent": "deadlock",
+    "map": "sunset",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "進攻：重力網瞄窗戶裡的小圓形 / 踩井蓋瞄植物頂部（跳投）",
+    "description": "影片 1:55：站在影片中的位置，準心對準窗戶裡的這個小圓形，丟一顆捕網。也可以踩在光幕旁的井蓋上，瞄點是這棵植物的頂部（這裡需要跳投）。第一時間把這個路口堵住，從小道進來就堵這邊。\n包點從畫面判斷不出來，先標在 A。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n⚠ 2025-05 的影片，剛好在 C/E 按鍵對調前後，看影片時以技能圖示為準（重力網是圓形、天羅地網是方格）。\n來源：无畏战术大师兄〈日落之城钢索点位教学 钢锁大招点位〉B 站 2025-05-14",
+    "stand": {
+      "x": 0.66,
+      "y": 0.62
+    },
+    "targets": [
+      {
+        "x": 0.72,
+        "y": 0.5
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1rBEezFEoT",
+        "start": 115,
+        "end": 145
+      }
+    ]
+  },
+  {
+    "id": "sunset-bili-09",
+    "agent": "deadlock",
+    "map": "sunset",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "Mid",
+    "tags": [
+      "待驗證",
+      "進點",
+      "跳投"
+    ],
+    "title": "中路進攻：重力網順著柱子找屋頂上的點（跳投）→ 中路架槍位",
+    "description": "影片 2:52：來到中路，站在這個角落，順著柱子找到屋頂上的這個點，準心對準它，掏出蹲蹲雷跳投。這顆捕網可以趕走中路架槍的敵人。\n或者把準心移到影片 3:11 的位置，還是跳投，通過聲音就能判斷左邊有沒有人蹲著，如果有他就死定了。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n⚠ 2025-05 的影片，剛好在 C/E 按鍵對調前後，看影片時以技能圖示為準（重力網是圓形、天羅地網是方格）。\n來源：无畏战术大师兄〈日落之城钢索点位教学 钢锁大招点位〉B 站 2025-05-14",
+    "stand": {
+      "x": 0.5,
+      "y": 0.68
+    },
+    "targets": [
+      {
+        "x": 0.38,
+        "y": 0.55
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1rBEezFEoT",
+        "start": 172,
+        "end": 205
+      }
+    ]
+  },
+  {
+    "id": "sunset-bili-10",
+    "agent": "deadlock",
+    "map": "sunset",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "Mid",
+    "tags": [
+      "待驗證",
+      "進點",
+      "跳投"
+    ],
+    "title": "中路進攻：重力網用 UI 線條轉角對準（飛行久，搶中路加碎門）",
+    "description": "影片 3:25：站在這個角落，用技能介面線條的轉角對準影片中的位置，掏出蹲蹲雷跳投。這顆雷的飛行時間有點長，正好給了足夠的時間去控制中路加碎門。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n⚠ 2025-05 的影片，剛好在 C/E 按鍵對調前後，看影片時以技能圖示為準（重力網是圓形、天羅地網是方格）。\n來源：无畏战术大师兄〈日落之城钢索点位教学 钢锁大招点位〉B 站 2025-05-14",
+    "stand": {
+      "x": 0.52,
+      "y": 0.68
+    },
+    "targets": [
+      {
+        "x": 0.36,
+        "y": 0.52
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1rBEezFEoT",
+        "start": 205,
+        "end": 226
+      }
+    ]
+  },
+  {
+    "id": "sunset-bili-11",
+    "agent": "deadlock",
+    "map": "sunset",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "B 進點後：天羅地網封 Market（貼牆邊丟，別把自己關進去）",
+    "description": "影片 3:47：進入包點後，可以把阻禦屏障放在影片中的位置，完美封鎖市場。但要小心別把自己裝進去（主播就示範了一次），正確的做法是貼著牆邊丟。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n⚠ 2025-05 的影片，剛好在 C/E 按鍵對調前後，看影片時以技能圖示為準（重力網是圓形、天羅地網是方格）。\n來源：无畏战术大师兄〈日落之城钢索点位教学 钢锁大招点位〉B 站 2025-05-14",
+    "stand": {
+      "x": 0.1,
+      "y": 0.55
+    },
+    "targets": [
+      {
+        "x": 0.2,
+        "y": 0.53
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1rBEezFEoT",
+        "start": 227,
+        "end": 240
+      }
+    ]
+  },
+  {
+    "id": "sunset-bili-12",
+    "agent": "deadlock",
+    "map": "sunset",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "大招守包（A 箱後包）：瞄屋頂上的轉角",
+    "description": "影片 4:05：A 點的箱後包，站在影片中的位置，瞄點是屋頂上的這個轉角。抓得準、掛得高。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n⚠ 2025-05 的影片，剛好在 C/E 按鍵對調前後，看影片時以技能圖示為準（重力網是圓形、天羅地網是方格）。\n來源：无畏战术大师兄〈日落之城钢索点位教学 钢锁大招点位〉B 站 2025-05-14",
+    "stand": {
+      "x": 0.72,
+      "y": 0.5
+    },
+    "targets": [
+      {
+        "x": 0.77,
+        "y": 0.43
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1rBEezFEoT",
+        "start": 245,
+        "end": 263
+      }
+    ]
+  },
+  {
+    "id": "sunset-bili-13",
+    "agent": "deadlock",
+    "map": "sunset",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "大招守包（A）：從中路踩小方塊瞄頭頂屋簷（下包必贏）",
+    "description": "影片 4:23：把包下在影片中的位置，然後來到中路，踩在這個小方塊上，準心對準頭頂上的屋簷（不需要特別準確）。對方再怎麼清也清不到中路，屬於下包必贏的點位。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n⚠ 2025-05 的影片，剛好在 C/E 按鍵對調前後，看影片時以技能圖示為準（重力網是圓形、天羅地網是方格）。\n來源：无畏战术大师兄〈日落之城钢索点位教学 钢锁大招点位〉B 站 2025-05-14",
+    "stand": {
+      "x": 0.48,
+      "y": 0.6
+    },
+    "targets": [
+      {
+        "x": 0.74,
+        "y": 0.45
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1rBEezFEoT",
+        "start": 263,
+        "end": 283
+      }
+    ]
+  },
+  {
+    "id": "sunset-bili-14",
+    "agent": "deadlock",
+    "map": "sunset",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "大招守包（A 死點包）：管道區域瞄牆上的豎線",
+    "description": "影片 4:44：最常用的死點包。來到管道的這塊區域，瞄點是牆上的這條豎線，高一點低一點都可以。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n⚠ 2025-05 的影片，剛好在 C/E 按鍵對調前後，看影片時以技能圖示為準（重力網是圓形、天羅地網是方格）。\n來源：无畏战术大师兄〈日落之城钢索点位教学 钢锁大招点位〉B 站 2025-05-14",
+    "stand": {
+      "x": 0.82,
+      "y": 0.52
+    },
+    "targets": [
+      {
+        "x": 0.76,
+        "y": 0.44
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1rBEezFEoT",
+        "start": 284,
+        "end": 298
+      }
+    ]
+  },
+  {
+    "id": "sunset-bili-15",
+    "agent": "deadlock",
+    "map": "sunset",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "大招守包（B 凹槽包）：瞄窗戶邊緣 / 搶不到市場就貼牆瞄灰柱",
+    "description": "影片 4:59：B 區一般會把包下在凹槽裡，抓的時候站在影片中的位置，準心對準這個窗戶的邊緣，對手連逃跑的機會都沒有。\n搶不到市場也沒關係：貼住這面牆，瞄點是這根灰色的柱子（5:15）。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n⚠ 2025-05 的影片，剛好在 C/E 按鍵對調前後，看影片時以技能圖示為準（重力網是圓形、天羅地網是方格）。\n來源：无畏战术大师兄〈日落之城钢索点位教学 钢锁大招点位〉B 站 2025-05-14",
+    "stand": {
+      "x": 0.12,
+      "y": 0.62
+    },
+    "targets": [
+      {
+        "x": 0.05,
+        "y": 0.56
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1rBEezFEoT",
+        "start": 299,
+        "end": 331
+      }
+    ]
+  },
+  {
+    "id": "sunset-bili-16",
+    "agent": "deadlock",
+    "map": "sunset",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "（難）站井蓋上瞄中間窗戶變圓處、稍微偏左跳投（三分球）",
+    "description": "影片 5:31：作者說「很難說有沒有用，但你一定會學」。站在井蓋上，瞄點是中間這個窗戶變圓的地方，稍微往左邊一丟，跳投出去就是一個非常漂亮的三分球，殘局贏了以後來這麼一手。\n這一段在大招區塊裡，但字幕說「跳投」，我不確定用的是大招還是重力網，請看影片確認。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n⚠ 2025-05 的影片，剛好在 C/E 按鍵對調前後，看影片時以技能圖示為準（重力網是圓形、天羅地網是方格）。\n來源：无畏战术大师兄〈日落之城钢索点位教学 钢锁大招点位〉B 站 2025-05-14",
+    "stand": {
+      "x": 0.25,
+      "y": 0.6
+    },
+    "targets": [
+      {
+        "x": 0.06,
+        "y": 0.56
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1rBEezFEoT",
+        "start": 331,
+        "end": 347
+      }
+    ]
   }
 ]
