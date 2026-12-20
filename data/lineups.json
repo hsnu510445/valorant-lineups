@@ -8773,5 +8773,859 @@
         "end": 347
       }
     ]
+  },
+  {
+    "id": "breeze-lv-3774",
+    "agent": "deadlock",
+    "ability": "C",
+    "map": "breeze",
+    "side": "defense",
+    "site": "B",
+    "title": "天羅地網：B Site → B Site（Breeze B Site - Elok Wall）",
+    "description": "原標題：Breeze B Site - Elok Wall\n從 B Site（B 據點） 到 B Site（B 據點）\n\n步驟（原文）：\n1. Stand anywhere on the middle of the marked box behind B Site (marked with a red line in the first image).\n2. Aim on the edge of the wall from the position you decided in the first step and throw the Barrier Mesh\n3. Crouch and aim down sights for better precision, you can shoot through the edge of the Barrier Mesh without enemies seeing you and if they try to headshot you they'll get the great blue orb.\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（slow_onyt，2024-5-8 上傳）https://lineupsvalorant.com/?id=3774",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.0696,
+      "y": 0.3816
+    },
+    "targets": [
+      {
+        "x": 0.0696,
+        "y": 0.3816
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "fracture-lv-7968",
+    "agent": "deadlock",
+    "ability": "X",
+    "map": "fracture",
+    "side": "defense",
+    "site": "B",
+    "title": "大招：B Generator → B Site（Ult From B Generator to B Site）",
+    "description": "原標題：Deadlock Ult From B Generator to B Site\n從 B Generator（B 發電機） 到 B Site（B 據點）\n\n步驟（原文）：\nEverything is clear in the pictures <3\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（sentiw，2026-7-1 上傳）https://lineupsvalorant.com/?id=7968",
+    "tags": [
+      "待驗證",
+      "大招"
+    ],
+    "stand": {
+      "x": 0.2933,
+      "y": 0.5036
+    },
+    "targets": [
+      {
+        "x": 0.0935,
+        "y": 0.518
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "fracture-lv-5424",
+    "agent": "deadlock",
+    "ability": "X",
+    "map": "fracture",
+    "side": "defense",
+    "site": "A",
+    "title": "大招：Defender Side Spawn → A Site（Ult for Retake A Site）",
+    "description": "原標題：Deadlock Ult for Retake A Site\n從 Defender Side Spawn（守備方 重生點） 到 A Site（A 據點）\n\n步驟（原文）：\n1 - 2. You can see it in the picture\n3. This method can be used to catch those who go to the site\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（sentiw，2025-6-25 上傳）https://lineupsvalorant.com/?id=5424",
+    "tags": [
+      "待驗證",
+      "回防",
+      "大招"
+    ],
+    "stand": {
+      "x": 0.5041,
+      "y": 0.4417
+    },
+    "targets": [
+      {
+        "x": 0.8201,
+        "y": 0.5221
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "fracture-lv-2483",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "fracture",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Main → B Tower（Gravnet Lineup for Towers on B Site）",
+    "description": "原標題：Deadlock Gravnet Lineup for Towers on B Site\n從 B Main（B 要道） 到 B Tower（B 塔樓）\n\n步驟（原文）：\n1. Get into this ping as shown in the picture\n2. Aim at the start of the line on the wall as shown\n3. Jump throw\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（W6YS，2023-7-4 上傳）https://lineupsvalorant.com/?id=2483",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.1402,
+      "y": 0.6905
+    },
+    "targets": [
+      {
+        "x": 0.1201,
+        "y": 0.4418
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "fracture-lv-2757",
+    "agent": "deadlock",
+    "ability": "X",
+    "map": "fracture",
+    "side": "attack",
+    "site": "A",
+    "title": "大招：A Dish → A Drop（Attacker A Dish to A Drop, Anti Camper）",
+    "description": "原標題：Attacker A Dish to A Drop, Anti Camper\n從 A Dish（A 雷達盤） 到 A Drop（A 高低差）\n\n步驟（原文）：\n1. Stand in a dish, by the rubble as shown.\n2. Shoot your ult in the middle off the stone slab.\nIt will bounce and hit the wall or floor depending on how high you put it.\nBoth are optimal.\n3. Ult will clear the right side of drop.\nYou now dont have to clear it yourself, but you still have to clear the left, which is much easier. Campers camptured!\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（NINJASOAP，2023-8-5 上傳）https://lineupsvalorant.com/?id=2757",
+    "tags": [
+      "待驗證",
+      "大招",
+      "需畫反彈"
+    ],
+    "stand": {
+      "x": 0.6655,
+      "y": 0.2747
+    },
+    "targets": [
+      {
+        "x": 0.7774,
+        "y": 0.43
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "fracture-lv-2481",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "fracture",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Bench → B Canteen（Gravnet Lineup for Canteen）",
+    "description": "原標題：Deadlock Gravnet Lineup for Canteen\n從 B Bench（B 長椅） 到 B Canteen（B 餐廳）\n\n步驟（原文）：\n1. Stand next to this door in arcade\n2. Aim at the corner of this roof\n3. Regular throw\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（W6YS，2023-7-4 上傳）https://lineupsvalorant.com/?id=2481",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.331,
+      "y": 0.261
+    },
+    "targets": [
+      {
+        "x": 0.3122,
+        "y": 0.6012
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "fracture-lv-2482",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "fracture",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Main → B Generator（Garvnet Lineup for gen on B Site）",
+    "description": "原標題：Deadlock Garvnet Lineup for gen on B Site\n從 B Main（B 要道） 到 B Generator（B 發電機）\n\n步驟（原文）：\n1. Stand in this corner as shown in the picture\n2. Aim at this roof\n3. Regular throw\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（W6YS，2023-7-4 上傳）https://lineupsvalorant.com/?id=2482",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.1402,
+      "y": 0.6905
+    },
+    "targets": [
+      {
+        "x": 0.2933,
+        "y": 0.5036
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "icebox-lv-4934",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "icebox",
+    "side": "attack",
+    "site": "Mid",
+    "title": "重力網：Mid Blue → Mid Boiler（Attacker: Gravnet From Attacker-side-mid）",
+    "description": "原標題：Attacker: Gravnet From Attacker-side-mid to Mid Boiler\n從 Mid Blue（中路 藍區） 到 Mid Boiler（中路 鍋爐室）\n\n步驟（原文）：\n1. Stand at attacker side next to the small boxes in mid before the barrier drops.\n2. Make sure that the Horizontal line between barrier and sensor is inside the snow spot in between the crates.\n3. Make a jump throw. Right before you start dropping back down, throw the gravnet.\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（67FH，2025-3-8 上傳）https://lineupsvalorant.com/?id=4934",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.5304,
+      "y": 0.5081
+    },
+    "targets": [
+      {
+        "x": 0.6708,
+        "y": 0.5477
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "icebox-lv-3557",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "icebox",
+    "side": "attack",
+    "site": "A",
+    "title": "重力網：A Main → A Site（Icebox Default Post Plant Gravnet）",
+    "description": "原標題：Icebox Default Post Plant Gravnet\n從 A Main 到 A Site（A 據點）\n\n步驟（原文）：\n1. Stand against this wall then walk until the rope touches the corner of the wall\n2. Aim like shown (Image 4)\n3. Left click\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 部分區域名稱對不到地圖，位置先標在據點中心，請看截圖修正。\n截圖：lineupsvalorant（Lemon，2024-3-9 上傳）https://lineupsvalorant.com/?id=3557",
+    "tags": [
+      "待驗證",
+      "下包後"
+    ],
+    "stand": {
+      "x": 0.6906,
+      "y": 0.7655
+    },
+    "targets": [
+      {
+        "x": 0.6906,
+        "y": 0.7655
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "icebox-lv-4935",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "icebox",
+    "side": "attack",
+    "site": "A",
+    "title": "重力網：A Main → A Site（Attacker: Gravnet From A-belt Into A-sit）",
+    "description": "原標題：Attacker: Gravnet From A-belt Into A-site-tube\n從 A Main 到 A Site（A 據點）\n\n步驟（原文）：\n1. Stand on top of the two gray/orange-striped boxes inside of A-Belt.\n2. Align your crosshair with the placement shown in the picture.\n3. Make an early jump-throw to make sure it lands inside of tube.\n\n\nErrors:\n- If your gravnet lands in front of the tube, you've thrown it to late into your jump.\n- If your gravnet bounces of off tube, you've thrown it to early into your jump.\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 部分區域名稱對不到地圖，位置先標在據點中心，請看截圖修正。\n截圖：lineupsvalorant（67FH，2025-3-9 上傳）https://lineupsvalorant.com/?id=4935",
+    "tags": [
+      "待驗證",
+      "跳投",
+      "需畫反彈"
+    ],
+    "stand": {
+      "x": 0.6906,
+      "y": 0.7655
+    },
+    "targets": [
+      {
+        "x": 0.6906,
+        "y": 0.7655
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "icebox-lv-5412",
+    "agent": "deadlock",
+    "ability": "X",
+    "map": "icebox",
+    "side": "defense",
+    "site": "A",
+    "title": "大招：A Screens → A Site（Ult From A Screen to A Plant）",
+    "description": "原標題：Deadlock Ult From A Screen to A Plant\n從 A Screens 到 A Site（A 據點）\n\n步驟（原文）：\nEverything is clear in the pictures :3\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（sentiw，2025-6-24 上傳）https://lineupsvalorant.com/?id=5412",
+    "tags": [
+      "待驗證",
+      "大招"
+    ],
+    "stand": {
+      "x": 0.6996,
+      "y": 0.6719
+    },
+    "targets": [
+      {
+        "x": 0.6906,
+        "y": 0.7655
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pearl-lv-7375",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "pearl",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Shop → B Link（Attacker Spawn to B Link）",
+    "description": "原標題：Attacker Spawn to B Link\n從 B Shop 到 B Link（B 小徑）\n\n步驟（原文）：\n1. Stand in this corner\n2. Align the edge of your HUD with the edge of the box\n3. Stand still and fire\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（log24j，2026-3-9 上傳）https://lineupsvalorant.com/?id=7375",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.3674,
+      "y": 0.8536
+    },
+    "targets": [
+      {
+        "x": 0.4343,
+        "y": 0.5648
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pearl-lv-2476",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "pearl",
+    "side": "attack",
+    "site": "A",
+    "title": "重力網：A Main → A Link（Gravnet Lineup for Art Stairs）",
+    "description": "原標題：Deadlock Gravnet Lineup for Art Stairs\n從 A Main（A 要道） 到 A Link（A 小徑）\n\n步驟（原文）：\n1. Go into this corner as shown\n2. Aim at the lightning\n3. Jump throw\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（W6YS，2023-7-4 上傳）https://lineupsvalorant.com/?id=2476",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.7788,
+      "y": 0.4193
+    },
+    "targets": [
+      {
+        "x": 0.7755,
+        "y": 0.4437
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pearl-lv-2477",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "pearl",
+    "side": "attack",
+    "site": "A",
+    "title": "重力網：A Main → A Site（Gravnet Lineup for Backsite on A Site）",
+    "description": "原標題：Deadlock Gravnet Lineup for Backsite on A Site\n從 A Main（A 要道） 到 A Site（A 據點）\n\n步驟（原文）：\n1. Go into this corner as shown\n2. Aim at this rafter\n3. Regular throw\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（W6YS，2023-7-4 上傳）https://lineupsvalorant.com/?id=2477",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.7788,
+      "y": 0.4193
+    },
+    "targets": [
+      {
+        "x": 0.9149,
+        "y": 0.4001
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pearl-lv-149",
+    "agent": "deadlock",
+    "ability": "Q",
+    "map": "pearl",
+    "side": "defense",
+    "site": "Mid",
+    "title": "聲波：Great setup for mid defence, Deadlock",
+    "description": "原標題：Great setup for mid defence, Deadlock\n整套佈置：Mid Defense\n\n步驟（原文）：\nAs of right now, the BEST setup for deadlock on lineupsvalorant.\n\nPlay from:\nMid connector.\n\nMay not work against jett, etc. as is expected for deadlock.\n\nPre aim: whichever side you don't have a mesh on.\nListen closely, act if they trigger your sensors.\nYour priority is surviving, as long as the sensors are up. They dont work if you are dead.\n\nGood luck.\nSonic Sensor\nSensor 1:\nPlace on the corner in A link as shown.\nThis will catch any walking enemies in a link. Play back and bait them to shoot or make sound. They get stunned, and\nyou swing out to finish them off.\n\nSensor 2:\nPlace anywhere on the box so that it covers as shown. You can adjust height.\nCovers the entire enemy entrance from mid, No way to get past. Placed such that it is out of sight until they are all\nthe way in. When it hears someone: Swing out for easy kills, everything is stunned.\n\n佈置的每一步：\n1. As of right now, the BEST setup for deadlock on lineupsvalorant. / \n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 部分區域名稱對不到地圖，位置先標在據點中心，請看截圖修正。\n截圖：lineupsvalorant（NINJASOAP，2023-8-5 上傳）https://lineupsvalorant.com/?setup=149",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "targets": [],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "pearl-ed-01",
+    "agent": "deadlock",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：天羅地網丟深一點封 A Main",
+    "description": "原文：\"Place your wall on A main, try to throw it a little deeper ... Place one of your sound sensors on A main (a little down the stairs) and the other on either side protecting you on back site.\"\nPearl 上鋼鎖最適合守 A。牆丟 A Main 稍微深一點，讓對方打破後不能直接衝進點；聲波一顆放 A Main（樓梯往下一點），另一顆放在你守後點時的側邊保護自己。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Pearl〉(2025) https://esportsdriven.com/valorant/guides/2343/x",
+    "stand": {
+      "x": 0.9,
+      "y": 0.38
+    },
+    "targets": [
+      {
+        "x": 0.8,
+        "y": 0.45
+      }
+    ]
+  },
+  {
+    "id": "pearl-ed-02",
+    "agent": "deadlock",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：聲波放 A Main 樓梯往下一點",
+    "description": "搭配「天羅地網丟深一點封 A Main」。另一顆聲波放在守後點時的側邊。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Pearl〉(2025) https://esportsdriven.com/valorant/guides/2343/x",
+    "stand": {
+      "x": 0.82,
+      "y": 0.44
+    },
+    "targets": []
+  },
+  {
+    "id": "pearl-ed-03",
+    "agent": "deadlock",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：天羅地網丟 B Long 深處、柱子正前方",
+    "description": "原文：\"place your wall deep down B long right in front of Pillar, this makes it harder to destroy ... Place one of your sound sensors on screens and the other on default.\"\n小技巧：牆丟到 B Long 深處、柱子正前方，對方要走到中間才打得到核心。聲波一顆放 Screens、一顆放預設下包點。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Pearl〉(2025) https://esportsdriven.com/valorant/guides/2343/x",
+    "stand": {
+      "x": 0.24,
+      "y": 0.47
+    },
+    "targets": [
+      {
+        "x": 0.15,
+        "y": 0.62
+      }
+    ]
+  },
+  {
+    "id": "pearl-ed-04",
+    "agent": "deadlock",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：聲波放 Screens 和預設下包點",
+    "description": "搭配「天羅地網丟 B Long 深處」。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Pearl〉(2025) https://esportsdriven.com/valorant/guides/2343/x",
+    "stand": {
+      "x": 0.12,
+      "y": 0.44
+    },
+    "targets": []
+  },
+  {
+    "id": "pearl-ed-05",
+    "agent": "deadlock",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "A 進攻：重力網丟後點，再封 Art",
+    "description": "原文：\"throw your gravnet on back site ... follow it with a wall on Art ... place your sound sensors on default and main.\"\n重力網丟後點幫忙進點；牆封 Art（防回防最重要的位置）；聲波放預設位置和 Main，有人推過來或拆包就探頭打。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Setups On Pearl〉(2025) https://esportsdriven.com/valorant/guides/2343/x",
+    "stand": {
+      "x": 0.78,
+      "y": 0.45
+    },
+    "targets": [
+      {
+        "x": 0.94,
+        "y": 0.33
+      }
+    ]
+  },
+  {
+    "id": "pearl-ed-06",
+    "agent": "deadlock",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "下包後"
+    ],
+    "title": "A 進點後：天羅地網封 Art",
+    "description": "搭配 A 進攻：Art 是唯一需要顧住、防止回防的地方。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Pearl〉(2025) https://esportsdriven.com/valorant/guides/2343/x",
+    "stand": {
+      "x": 0.85,
+      "y": 0.45
+    },
+    "targets": [
+      {
+        "x": 0.75,
+        "y": 0.55
+      }
+    ]
+  },
+  {
+    "id": "pearl-ed-07",
+    "agent": "deadlock",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "B 進攻：重力網丟後點，牆把包點切半",
+    "description": "原文：\"Throw your gravnet on back site ... place your wall in the middle of site, cutting it in half ... put your sound sensors on default and screens.\"\n重力網丟後點，探頭不用怕 Halls 的人；牆放包點中間切成兩半，拖慢回防；聲波放預設位置和 Screens，可以從 Halls 或 Long 打。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Setups On Pearl〉(2025) https://esportsdriven.com/valorant/guides/2343/x",
+    "stand": {
+      "x": 0.16,
+      "y": 0.62
+    },
+    "targets": [
+      {
+        "x": 0.2,
+        "y": 0.4
+      }
+    ]
+  },
+  {
+    "id": "pearl-ed-08",
+    "agent": "deadlock",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "title": "重力網：A Lobby 木箱旁 / 平台上 → A Main（懲罰前壓，跳投）",
+    "description": "站位：A Lobby 的木箱旁，或站上平台。\n瞄點：照文章截圖瞄準，跳投。\n用途：懲罰推出 A Main 的守方。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Lineups On Pearl〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2351/x",
+    "stand": {
+      "x": 0.72,
+      "y": 0.62
+    },
+    "targets": [
+      {
+        "x": 0.78,
+        "y": 0.44
+      }
+    ]
+  },
+  {
+    "id": "pearl-ed-09",
+    "agent": "deadlock",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點",
+      "跳投"
+    ],
+    "title": "重力網：A Main 木箱角落往後退到牆 → A 後點（跳投）",
+    "description": "站位：對齊 A Main 木箱的角落，往後退到碰到牆。\n瞄點：照文章截圖瞄準，跳投。\n用途：打 A 後點（哨衛最常躲的位置），也能打從 Secret 或 CT 出來的守方。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Lineups On Pearl〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2351/x",
+    "stand": {
+      "x": 0.78,
+      "y": 0.46
+    },
+    "targets": [
+      {
+        "x": 0.94,
+        "y": 0.33
+      }
+    ]
+  },
+  {
+    "id": "pearl-ed-10",
+    "agent": "deadlock",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點",
+      "跳投"
+    ],
+    "title": "重力網：B Lobby 角落 → B 包點中間（燈下方，跳投）",
+    "description": "站位：對齊 B Lobby 的角落。\n瞄點：準心放在燈的正下方，跳投。\n用途：落在包點中間，進點時很好用，幾乎每次都能出其不意。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Lineups On Pearl〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2351/x",
+    "stand": {
+      "x": 0.18,
+      "y": 0.76
+    },
+    "targets": [
+      {
+        "x": 0.26,
+        "y": 0.46
+      }
+    ]
+  },
+  {
+    "id": "pearl-ed-11",
+    "agent": "deadlock",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "Mid",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "重力網：Art 建築窗戶旁 → Art（瞄屋頂紋線）",
+    "description": "站位：Art 建築的窗戶附近任何地方。\n瞄點：準心對準屋頂的紋線，一般投擲。\n用途：落地很快，讓 Art（包括木箱周圍）的人蹲下，配合決鬥者進場。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Lineups On Pearl〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2351/x",
+    "stand": {
+      "x": 0.7,
+      "y": 0.6
+    },
+    "targets": [
+      {
+        "x": 0.75,
+        "y": 0.55
+      }
+    ]
+  },
+  {
+    "id": "pearl-ed-12",
+    "agent": "deadlock",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "大招",
+      "進點"
+    ],
+    "title": "大招：A Main 角落（Cubby）→ Dugout 方向打後點",
+    "description": "站位：A Main 的角落（Cubby）。\n瞄點：大招對準 Dugout 開出去。\n用途：抓 A 後點的人，進點卡住時用它拿空間。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Lineups On Pearl〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2351/x",
+    "stand": {
+      "x": 0.8,
+      "y": 0.44
+    },
+    "targets": [
+      {
+        "x": 0.94,
+        "y": 0.32
+      }
+    ]
+  },
+  {
+    "id": "pearl-ed-13",
+    "agent": "deadlock",
+    "map": "pearl",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "大招：B Long → B Link（抓回防）",
+    "description": "站位：B Long 任何地方，注意避開 Halls 和 Screens 的視線。\n瞄點：照文章截圖瞄準。\n用途：B 點角度很多，最該優先處理的是 Link，因為守方一定從那裡回防。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Lineups On Pearl〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2351/x",
+    "stand": {
+      "x": 0.15,
+      "y": 0.6
+    },
+    "targets": [
+      {
+        "x": 0.4,
+        "y": 0.55
+      }
+    ]
+  },
+  {
+    "id": "fracture-ed-01",
+    "agent": "deadlock",
+    "map": "fracture",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "重力網：靠屏障附近 → A Dish",
+    "description": "站位：靠著開局屏障，不用剛好在落下的位置，附近都可以。\n瞄點：照文章截圖瞄準，一般投擲。\n用途：打 Dish 這個守方很常架的位置，決鬥者要快速拿空間時很好用。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Lineups On Fracture〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2349/x",
+    "stand": {
+      "x": 0.83,
+      "y": 0.68
+    },
+    "targets": [
+      {
+        "x": 0.67,
+        "y": 0.27
+      }
+    ]
+  },
+  {
+    "id": "fracture-ed-02",
+    "agent": "deadlock",
+    "map": "fracture",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點",
+      "下包後",
+      "跳投"
+    ],
+    "title": "重力網：B 前小鐵箱上 → B 包點（跳投）",
+    "description": "站位：站上 B 前面的鐵箱，不要爬到最上面，站在較小的那個箱子上。\n瞄點：準心對準文章截圖中的位置，跳投。\n用途：進點很好用；如果包也下在那個位置，可以當下包後的點位。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Lineups On Fracture〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2349/x",
+    "stand": {
+      "x": 0.15,
+      "y": 0.66
+    },
+    "targets": [
+      {
+        "x": 0.1,
+        "y": 0.52
+      }
+    ]
+  },
+  {
+    "id": "fracture-ed-03",
+    "agent": "deadlock",
+    "map": "fracture",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後",
+      "跳投"
+    ],
+    "title": "大招：A Main 木箱 → 預設 / 上包點 / 下包點（跳起來開）",
+    "description": "站位：靠著 A Main 的木箱。\n瞄點：跳起來開大，打上面就抓上包點，打下面就抓下包點。可以在掩體後面做，進點或下包後都能用。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Lineups On Fracture〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2349/x",
+    "stand": {
+      "x": 0.84,
+      "y": 0.68
+    },
+    "targets": [
+      {
+        "x": 0.82,
+        "y": 0.52
+      }
+    ]
+  },
+  {
+    "id": "fracture-ed-04",
+    "agent": "deadlock",
+    "map": "fracture",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "大招"
+    ],
+    "title": "大招：B Main → 對準 Tower 的牆 → B 預設位置",
+    "description": "站位：B Main 任何地方。\n瞄點：大招對準 Tower 的牆，會立刻打到預設位置的人。簡單、有效、成功率高。\n\n⚠ 位置依文章的區域描述推估，請看文章截圖或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Lineups On Fracture〉(2025-03，有截圖) https://esportsdriven.com/valorant/guides/2349/x",
+    "stand": {
+      "x": 0.14,
+      "y": 0.68
+    },
+    "targets": [
+      {
+        "x": 0.1,
+        "y": 0.52
+      }
+    ]
   }
 ]
