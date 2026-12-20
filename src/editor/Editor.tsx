@@ -1,5 +1,15 @@
 import { useEffect, useMemo, useRef, useState, type Dispatch, type SetStateAction } from 'react';
-import { canFinishTargets, chooseAbility, removeTarget, type EditState } from '../editState';
+import {
+  bouncesOf,
+  canFinishTargets,
+  chooseAbility,
+  clearBounces,
+  removeLastBounce,
+  removeTarget,
+  resetPositions,
+  startBounce,
+  type EditState,
+} from '../editState';
 import { ABILITY_COLOR, SIDE_LABEL, asset, getAbility, getAgent, siteLabel, sitesOf } from '../game';
 import type { GameMap, Lineup, Side, Video } from '../types';
 import { formatTime, parseTime, startFromUrl, toEmbed } from '../video';
@@ -49,6 +59,31 @@ export default function Editor({ state, setState, map, lineups, onSaved, onCance
         <div className="row">
           <button className="btn" onClick={cancel}>
             取消
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  if (state.step === 'bounce' && state.bounceTarget != null) {
+    const i = state.bounceTarget;
+    const n = bouncesOf(d)[i].length;
+    return (
+      <div className="editor placing-panel">
+        <div className="step-title">
+          <img className="ability-badge sm" src={ab && asset(ab.icon)} alt="" style={{ borderColor: ABILITY_COLOR[d.ability] }} />
+          <strong>
+            {d.targets.length > 1 ? `落點 ${i + 1}：` : ''}從站位往落點的方向，依序點選反彈點（已點 {n} 個）
+          </strong>
+        </div>
+        <div className="row">
+          {n > 0 && (
+            <button className="btn" onClick={() => setState((s) => s && removeLastBounce(s, i))}>
+              復原上一個
+            </button>
+          )}
+          <button className="btn primary" onClick={() => setState((s) => s && { ...s, step: 'form', bounceTarget: undefined })}>
+            完成
           </button>
         </div>
       </div>
@@ -181,11 +216,14 @@ function LineupForm({
       ...d,
       stand: rp(d.stand),
       targets: d.targets.map(rp),
+      bounces: isPlace ? undefined : bouncesOf(d).map((list) => list.map(rp)),
       title: d.title.trim(),
       description: d.description.trim(),
       videos: d.videos.filter((v) => v.url.trim()).map((v) => ({ ...v, url: v.url.trim() })),
       patch: d.patch?.trim() || undefined,
     };
+    // 沒有任何反彈就不存這個欄位，JSON 保持乾淨
+    if (!clean.bounces?.some((b) => b.length)) delete clean.bounces;
     const next = state.isNew ? [...lineups, clean] : lineups.map((l) => (l.id === d.id ? clean : l));
     setSaving(true);
     try {
@@ -228,7 +266,7 @@ function LineupForm({
       <div className="hint">
         {isPlace ? '放置位置' : '站位'} + {d.targets.length} 個{isPlace ? '看守點' : '落點'}，可以直接在地圖上拖曳調整
         <div className="row">
-          <button className="btn sm" onClick={() => setState((s) => s && { ...s, step: 'stand', draft: { ...s.draft, targets: [] } })}>
+          <button className="btn sm" onClick={() => setState((s) => s && resetPositions(s))}>
             重新點選位置
           </button>
           {(!isPlace || d.targets.length === 0) && (
@@ -242,6 +280,30 @@ function LineupForm({
             </button>
           )}
         </div>
+        {!isPlace && d.targets.length > 0 && (
+          <div className="bounce-edit">
+            <div>反彈路徑（大招、投擲物撞牆反彈時用）</div>
+            {d.targets.map((_, i) => {
+              const n = bouncesOf(d)[i].length;
+              return (
+                <div key={i} className="row">
+                  <span>
+                    {d.targets.length > 1 ? `落點 ${i + 1}：` : ''}
+                    {n ? `反彈 ${n} 次` : '直線'}
+                  </span>
+                  <button className="btn sm" onClick={() => setState((s) => s && startBounce(s, i))}>
+                    ＋ 反彈點
+                  </button>
+                  {n > 0 && (
+                    <button className="btn sm" onClick={() => setState((s) => s && clearBounces(s, i))}>
+                      清除
+                    </button>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        )}
       </div>
 
       <label className="field">

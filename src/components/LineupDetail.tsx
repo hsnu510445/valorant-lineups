@@ -41,6 +41,9 @@ export function LineupDetail({ lineup: l, onClose, onEdit }: Props) {
       <div className="chips">
         <span className={`chip side-${l.side}`}>{SIDE_LABEL[l.side]}</span>
         <span className="chip">{siteLabel(l.site)}</span>
+        {l.bounces?.some((b) => b.length) && (
+          <span className="chip bounce">反彈 {Math.max(...l.bounces.map((b) => b.length))} 次</span>
+        )}
         {l.tags.map((t) => (
           <span key={t} className="chip tag">
             #{t}

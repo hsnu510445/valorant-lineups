@@ -419,6 +419,24 @@ a {
   color: #0f1923;
   border: 2px solid #fff;
 }
+.bounce-pin {
+  z-index: 3;
+  width: 20px;
+  height: 20px;
+  display: grid;
+  place-items: center;
+  background: #0f1923;
+  border: 2px solid var(--c);
+  transform-origin: center;
+  rotate: 45deg;
+  box-shadow: 0 1px 4px #000a;
+}
+.bounce-pin span {
+  rotate: -45deg;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--c);
+}
 .watch-pin {
   background: #0f1923e6;
   color: var(--c);
@@ -526,6 +544,10 @@ a {
 }
 .chip.tag {
   color: #9ecbff;
+}
+.chip.bounce {
+  color: #ffd54f;
+  border-color: #ffd54f80;
 }
 .chip.removable:hover {
   border-color: #ff8a8a;
@@ -665,6 +687,11 @@ a {
 }
 .hint .row {
   margin-top: 8px;
+}
+.bounce-edit {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--line);
 }
 .field {
   display: flex;

@@ -5,6 +5,7 @@ import { MapCanvas, Pin } from './components/MapCanvas';
 import {
   applyMapClick,
   moveStand,
+  moveBounce,
   moveTarget,
   newEditState,
   type EditState,
@@ -147,6 +148,7 @@ export default function App() {
             onDrag={(p) => setEdit((s) => s && moveTarget(s, i, p))}
           />
         ))}
+        {bouncePins(d, (i, j, p) => setEdit((s) => s && moveBounce(s, i, j, p)))}
       </>
     );
   } else {
@@ -178,6 +180,7 @@ export default function App() {
                       <AbilityPin key={i} lineup={l} point={t} selected onClick={open} />
                     ),
                   )}
+                  {bouncePins(l)}
                 </>
               )}
             </Fragment>
@@ -187,7 +190,7 @@ export default function App() {
     );
   }
 
-  const placing = edit && (edit.step === 'stand' || edit.step === 'targets');
+  const placing = edit && (edit.step === 'stand' || edit.step === 'targets' || edit.step === 'bounce');
 
   return (
     <div className={`app ${selected || edit ? 'panel-open' : ''}`}>
@@ -392,26 +395,45 @@ const isMobile = () => matchMedia('(max-width: 820px)').matches;
 
 // ---- 標記元件 ----
 
+/** 站位 → 反彈點… → 落點 的折線 */
 function Lines({ lineup }: { lineup: Lineup }) {
   const color = ABILITY_COLOR[lineup.ability];
   return (
     <g>
-      {lineup.targets.map((t, i) => (
-        <line
-          key={i}
-          x1={lineup.stand.x}
-          y1={lineup.stand.y}
-          x2={t.x}
-          y2={t.y}
-          stroke={color}
-          strokeWidth={2.5}
-          strokeDasharray="6 4"
-          vectorEffect="non-scaling-stroke"
-        />
-      ))}
+      {lineup.targets.map((t, i) => {
+        const pts = [lineup.stand, ...(lineup.bounces?.[i] ?? []), t];
+        return (
+          <polyline
+            key={i}
+            points={pts.map((p) => `${p.x},${p.y}`).join(' ')}
+            fill="none"
+            stroke={color}
+            strokeWidth={2.5}
+            strokeDasharray="6 4"
+            strokeLinejoin="round"
+            vectorEffect="non-scaling-stroke"
+          />
+        );
+      })}
     </g>
   );
 }
+
+/** 反彈點：小菱形 */
+function BouncePin({ lineup, point, n, onDrag }: { lineup: Lineup; point: Point; n: number; onDrag?: (p: Point) => void }) {
+  return (
+    <Pin point={point} className="bounce-pin" style={{ ['--c' as string]: ABILITY_COLOR[lineup.ability] }} title={`第 ${n} 次反彈`} onDrag={onDrag}>
+      <span>彈</span>
+    </Pin>
+  );
+}
+
+const bouncePins = (l: Lineup, onDrag?: (i: number, j: number, p: Point) => void) =>
+  (l.bounces ?? []).flatMap((list, i) =>
+    list.map((b, j) => (
+      <BouncePin key={`b${i}-${j}`} lineup={l} point={b} n={j + 1} onDrag={onDrag && ((p) => onDrag(i, j, p))} />
+    )),
+  );
 
 function AbilityPin({
   lineup,

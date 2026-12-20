@@ -80,6 +80,8 @@ export interface Lineup {
   stand: Point;
   /** throw：落點（≥1）；place：看守點（0..n） */
   targets: Point[];
+  /** 反彈路徑：bounces[i] 是從站位到 targets[i] 途中依序經過的反彈點（沒有反彈就省略或空陣列） */
+  bounces?: Point[][];
   videos: Video[];
   screenshots: Screenshot[];
   /** YYYY-MM-DD */
