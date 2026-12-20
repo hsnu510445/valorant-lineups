@@ -66,6 +66,20 @@ async function download(url, relPath) {
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const round = (n) => Math.round(n * 10000) / 10000;
 
+// 有些地圖改版後，valorant-api 的區域名稱座標跟小地圖圖片對不上（整組偏移/縮放）。
+// 這裡的修正是把區域名稱對齊黃色包點、並讓它們都落在可走區域擬合出來的：
+// x' = sx*(x-0.5)+0.5+tx，y' = sy*(y-0.5)+0.5+ty（2026-12 驗證）
+const CALLOUT_FIX = {
+  pearl: { sx: 0.94, sy: 0.84, tx: -0.04, ty: -0.03 },
+  sunset: { sx: 0.92, sy: 1.07, tx: 0.1, ty: -0.08 },
+  breeze: { sx: 0.96, sy: 1.02, tx: -0.02, ty: -0.06 },
+  corrode: { sx: 0.97, sy: 0.98, tx: -0.02, ty: 0.04 },
+};
+const fixPoint = (id, x, y) => {
+  const f = CALLOUT_FIX[id];
+  return f ? { x: f.sx * (x - 0.5) + 0.5 + f.tx, y: f.sy * (y - 0.5) + 0.5 + f.ty } : { x, y };
+};
+
 async function syncMaps() {
   const [en, tw] = await Promise.all([getJson('/maps', 'en-US'), getJson('/maps', 'zh-TW')]);
   const twById = new Map(tw.map((m) => [m.uuid, m]));
@@ -82,11 +96,12 @@ async function syncMaps() {
     // 世界座標 → 小地圖 0..1。注意 x/y 是交換的（valorant-api 文件的公式）
     const callouts = (m.callouts ?? []).map((c, i) => {
       const zc = z?.callouts?.[i];
+      const p = fixPoint(id, c.location.y * m.xMultiplier + m.xScalarToAdd, c.location.x * m.yMultiplier + m.yScalarToAdd);
       return {
         en: `${c.superRegionName} ${c.regionName}`.trim(),
         zh: zc ? `${zc.superRegionName} ${zc.regionName}`.trim() : undefined,
-        x: round(c.location.y * m.xMultiplier + m.xScalarToAdd),
-        y: round(c.location.x * m.yMultiplier + m.yScalarToAdd),
+        x: round(p.x),
+        y: round(p.y),
       };
     });
     const outside = callouts.filter((c) => c.x < 0 || c.x > 1 || c.y < 0 || c.y > 1);
