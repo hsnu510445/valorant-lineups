@@ -5497,5 +5497,1018 @@
         "end": 366
       }
     ]
+  },
+  {
+    "id": "corrode-lv-5481",
+    "agent": "deadlock",
+    "ability": "C",
+    "map": "corrode",
+    "side": "attack",
+    "site": "B",
+    "title": "天羅地網：B Main → B Link（Wall Lineup to Block B-link From Mid.）",
+    "description": "原標題：Wall Lineup to Block B-link From Mid.\n從 B Main（B 要道） 到 B Link（B 小徑）\n\n步驟（原文）：\nStep 1: Align your character in this wood.\nStep 2: Aim at this detail in the tower.\nStep 3: Jump + throw\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（Etraudz，2025-6-29 上傳）https://lineupsvalorant.com/?id=5481",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.5787,
+      "y": 0.6902
+    },
+    "targets": [
+      {
+        "x": 0.3984,
+        "y": 0.5904
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "corrode-lv-5528",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "corrode",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Main → B Site（B Main to Backsite (B Site)）",
+    "description": "原標題：B Main to Backsite (B Site)\n從 B Main（B 要道） 到 B Site（B 據點）\n\n步驟（原文）：\nUse for enemies standing backsite\n\n1. stand at the wooden pillar\n2. aim the branch of the plant\n3. do a jump-throw\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（pink_demon，2025-7-2 上傳）https://lineupsvalorant.com/?id=5528",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.5787,
+      "y": 0.6902
+    },
+    "targets": [
+      {
+        "x": 0.4439,
+        "y": 0.6902
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "corrode-lv-5530",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "corrode",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：Mid Bottom → B Site（Mid Bottom to Backsite (B Site) / Attack）",
+    "description": "原標題：Mid Bottom to Backsite (B Site) / Attacking / Lurking   2#\n從 Mid Bottom（中路 低處） 到 B Site（B 據點）\n\n步驟（原文）：\nUse for netting enemies while lurking\n\n1. stand at the metal pipe\n2. aim at the brighter brick in the brickwall\n3. do a jump-throw\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（pink_demon，2025-7-2 上傳）https://lineupsvalorant.com/?id=5530",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.5384,
+      "y": 0.4907
+    },
+    "targets": [
+      {
+        "x": 0.4439,
+        "y": 0.6902
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "corrode-lv-5482",
+    "agent": "deadlock",
+    "ability": "C",
+    "map": "corrode",
+    "side": "defense",
+    "site": "A",
+    "title": "天羅地網：A Link → Mid Stairs（Wall to Full Block mid）",
+    "description": "原標題：Wall to Full Block mid\n從 A Link（A 小徑） 到 Mid Stairs（中路 階梯）\n\n步驟（原文）：\nStep 1: Align deadlock in this detail in the wall.\nStep 2: Align your crosshair exactly like the image 2.\nStep 3: Jump + throw\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（Etraudz，2025-6-29 上傳）https://lineupsvalorant.com/?id=5482",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.4527,
+      "y": 0.3752
+    },
+    "targets": [
+      {
+        "x": 0.4229,
+        "y": 0.4907
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "corrode-lv-5527",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "corrode",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Main → B Elbow（B Main to B Elbow / Attacking）",
+    "description": "原標題：B Main to B Elbow / Attacking\n從 B Main（B 要道） 到 B Elbow（B 彎道）\n\n步驟（原文）：\nUse for netting enemies in B Elbow\n\n1. stand at the mailbox\n2.align your ui with the formation of the stones\n3.do a jump-throw\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（pink_demon，2025-7-2 上傳）https://lineupsvalorant.com/?id=5527",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.5787,
+      "y": 0.6902
+    },
+    "targets": [
+      {
+        "x": 0.3214,
+        "y": 0.8914
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "corrode-lv-5526",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "corrode",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Main → B Tower（B Main to B Tower / Attacking）",
+    "description": "原標題：B Main to B Tower / Attacking\n從 B Main（B 要道） 到 B Tower（B 塔樓）\n\n步驟（原文）：\nUse for netting enemies Tower\n\n1. stand at the mailbox\n2. aim at the start of the roof\n3. normal throw\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（pink_demon，2025-7-2 上傳）https://lineupsvalorant.com/?id=5526",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.5787,
+      "y": 0.6902
+    },
+    "targets": [
+      {
+        "x": 0.3214,
+        "y": 0.7462
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "corrode-lv-5721",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "corrode",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Main → B Site（B Mian to B Site Lineup Attack）",
+    "description": "原標題：B Mian to B Site Lineup Attack\n從 B Main（B 要道） 到 B Site（B 據點）\n\n步驟（原文）：\n1. Go to the place marked in photo 1\n2. Aim at the spot shown in photo 2\n3. Left click\n4. Done :)\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（Inesi，2025-7-9 上傳）https://lineupsvalorant.com/?id=5721",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.5787,
+      "y": 0.6902
+    },
+    "targets": [
+      {
+        "x": 0.4439,
+        "y": 0.6902
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "corrode-lv-5479",
+    "agent": "deadlock",
+    "ability": "C",
+    "map": "corrode",
+    "side": "defense",
+    "site": "B",
+    "title": "天羅地網：B Site → B Main（Perfect Wall Lineup From B Site to B Mai）",
+    "description": "原標題：Perfect Wall Lineup From B Site to B Main.\n從 B Site（B 據點） 到 B Main（B 要道）\n\n步驟（原文）：\nStep 1: Jump on the little house inside the bomb site B.\nStep 2: Align your crosshair all down in this corner.\nStep 3: This is the spot to align the top of the hurricane (ult icon) (image 3 and 4)\nStep 4: Just throw the wall.\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（Etraudz，2025-6-29 上傳）https://lineupsvalorant.com/?id=5479",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.4439,
+      "y": 0.6902
+    },
+    "targets": [
+      {
+        "x": 0.5787,
+        "y": 0.6902
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "corrode-lv-5529",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "corrode",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：Mid Bottom → B Site（Mid Bottom to Backsite (B Site) / Attack）",
+    "description": "原標題：Mid Bottom to Backsite (B Site) / Attacking / Lurking\n從 Mid Bottom（中路 低處） 到 B Site（B 據點）\n\n步驟（原文）：\nUse for lurking mid while netting backsite\n\n1. stand at the right side of the door\n2. aim at the left tip of the rooftop\n3. do a jump-throw\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（pink_demon，2025-7-2 上傳）https://lineupsvalorant.com/?id=5529",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.5384,
+      "y": 0.4907
+    },
+    "targets": [
+      {
+        "x": 0.4439,
+        "y": 0.6902
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "corrode-lv-5480",
+    "agent": "deadlock",
+    "ability": "C",
+    "map": "corrode",
+    "side": "defense",
+    "site": "B",
+    "title": "天羅地網：B Site → B Main（Wall to Block B Main Entrance.）",
+    "description": "原標題：Wall to Block B Main Entrance.\n從 B Site（B 據點） 到 B Main（B 要道）\n\n步驟（原文）：\nStep 1: Jump on the little house inside the B site.\nStep 2: Align your crosshair full down in this corner.\nStep 3: You will align a little detail of the Deadlock's shirts in this corner (3 and 4 image)\nStep 4: Just throw it.\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（Etraudz，2025-6-29 上傳）https://lineupsvalorant.com/?id=5480",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.4439,
+      "y": 0.6902
+    },
+    "targets": [
+      {
+        "x": 0.5787,
+        "y": 0.6902
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "corrode-lv-5720",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "corrode",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Main → B Tower（From B Main to B Tower Lineup Attack）",
+    "description": "原標題：From B Main to B Tower Lineup Attack\n從 B Main（B 要道） 到 B Tower（B 塔樓）\n\n步驟（原文）：\n1. Stand at the gate (photo 1)\n2. Aim at the spot shown in photo 2\n3. Left click\n4. Done :)\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（Inesi，2025-7-9 上傳）https://lineupsvalorant.com/?id=5720",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.5787,
+      "y": 0.6902
+    },
+    "targets": [
+      {
+        "x": 0.3214,
+        "y": 0.7462
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "corrode-lv-387",
+    "agent": "deadlock",
+    "ability": "Q",
+    "map": "corrode",
+    "side": "defense",
+    "site": "B",
+    "title": "聲波：Defender Easy Deadlock Setup on the B Plant",
+    "description": "原標題：Defender Easy Deadlock Setup on the B Plant\n整套佈置：B Site Defense\n\n步驟（原文）：\nEasy Deadlock Setup on the B Plant. Perfect for Anti-Push.\nSonic Sensor - 1\nPlace the sensor on the edge of the beam before exiting the main.\n\n佈置的每一步：\n1. Easy Deadlock Setup on the B Plant. Perfect for Anti-Push. / Sonic Sensor - 1\n2. Easy Deadlock Setup on the B Plant. Perfect for Anti-Push. / Sonic Sensor - 2\n\n⚠ 部分區域名稱對不到地圖，位置先標在據點中心，請看截圖修正。\n截圖：lineupsvalorant（Liza，2026-1-30 上傳）https://lineupsvalorant.com/?setup=387",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.4439,
+      "y": 0.6902
+    },
+    "targets": [],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "corrode-bili-01",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置",
+      "連招"
+    ],
+    "title": "B 防守：重力網對準箱子和牆的交點（開局拿人頭）",
+    "description": "影片 0:13：準心對準箱子和牆壁的交點，掏出捕網（E）直接丟。搭配聲波，這套組合經常開局就能拿到人頭。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈盐海矿镇钢锁教学 钢索大招教学〉B 站 2025-08-18",
+    "stand": {
+      "x": 0.42,
+      "y": 0.7
+    },
+    "targets": [
+      {
+        "x": 0.55,
+        "y": 0.69
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1vbYWz4ESt",
+        "start": 13,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "id": "corrode-bili-02",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置",
+      "隔牆震"
+    ],
+    "title": "B 防守：聲波各種位置（小方塊、門縫、凹槽、箱子、小黑屋）",
+    "description": "影片 0:25 起：\n- 放在小方塊上面，對方一過掩體就會被震\n- 門縫裡也可以貼一個\n- 或貼在凹槽的頭頂上\n- 包點的箱子也可以隔牆觸發\n- 箱後可以貼一個給自己保命\n- 中路來一個，防止被包夾\n- 小屋子裡隨便放，滴包就炸\n- 守小黑屋就在鞋子上貼一個\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈盐海矿镇钢锁教学 钢索大招教学〉B 站 2025-08-18",
+    "stand": {
+      "x": 0.46,
+      "y": 0.69
+    },
+    "targets": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1vbYWz4ESt",
+        "start": 25,
+        "end": 52
+      }
+    ]
+  },
+  {
+    "id": "corrode-bili-03",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：天羅地網放路口（兩顆小球完全擋住）",
+    "description": "影片 0:52：對方人多時，把阻禦屏障（C）放在影片中的位置。兩顆小球就能把路口完全擋住，打掉一顆也進不去，而且打的人會把位置暴露給後點的隊友。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈盐海矿镇钢锁教学 钢索大招教学〉B 站 2025-08-18",
+    "stand": {
+      "x": 0.45,
+      "y": 0.69
+    },
+    "targets": [
+      {
+        "x": 0.55,
+        "y": 0.69
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1vbYWz4ESt",
+        "start": 52,
+        "end": 62
+      }
+    ]
+  },
+  {
+    "id": "corrode-bili-04",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "支援",
+      "跳投"
+    ],
+    "title": "A 防守：重力網跳投到 A 大入口（支援隊友）",
+    "description": "影片 1:02：來到影片中的角落，用 C 技能圖示的左下角對準影片中的位置，掏出捕網，往前走一步跳投。這顆會正好落在 A 大的入口處，給隊友提供支援。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈盐海矿镇钢锁教学 钢索大招教学〉B 站 2025-08-18",
+    "stand": {
+      "x": 0.42,
+      "y": 0.3
+    },
+    "targets": [
+      {
+        "x": 0.56,
+        "y": 0.11
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1vbYWz4ESt",
+        "start": 62,
+        "end": 79
+      }
+    ]
+  },
+  {
+    "id": "corrode-bili-05",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：重力網頂住光幕、瞄屋頂和牆的交點",
+    "description": "影片 1:19：頂住光幕，準心對準屋頂和牆壁的交點，掏出捕網直接丟。這顆會把路口的敵人全部網住。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈盐海矿镇钢锁教学 钢索大招教学〉B 站 2025-08-18",
+    "stand": {
+      "x": 0.44,
+      "y": 0.2
+    },
+    "targets": [
+      {
+        "x": 0.55,
+        "y": 0.11
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1vbYWz4ESt",
+        "start": 79,
+        "end": 92
+      }
+    ]
+  },
+  {
+    "id": "corrode-bili-06",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置",
+      "陰點",
+      "多來源"
+    ],
+    "title": "A 防守：聲波貼在 A Main 鐵軌中間（像埋地雷）",
+    "description": "✅ 兩支影片互相印證。\n无畏战术大师兄（1:32）：頭頂上可以貼一個；旗幟的底部也不錯；還有就是軌道中間隨便放，就像埋了一串地雷，對方進點時總不能一直盯著腳下看；路口的箱子上也可以隨便放。\n小奥Sio（2026-10，0:00）：開局前把震貼在 A 大鐵軌上，對方進點時聽不見，發現時震已經在腳下；就算 Raze 先用手雷清道具，聲波也卡在牆裡清不到。站在拐角，聲波觸發後立刻丟重力網，道具和雷都全覆蓋前點，「這套下去對面再也不打 A 了」。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈盐海矿镇钢锁教学 钢索大招教学〉B 站 2025-08-18\n來源：小奥Sio〈盐海矿镇钢锁真的很强，学会死了也能拉枪线〉B 站 2026-10-16（36 萬播放）",
+    "stand": {
+      "x": 0.56,
+      "y": 0.1
+    },
+    "targets": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV18KJX6mEQZ",
+        "start": 0,
+        "end": 38
+      },
+      {
+        "url": "https://www.bilibili.com/video/BV1vbYWz4ESt",
+        "start": 92,
+        "end": 115
+      }
+    ]
+  },
+  {
+    "id": "corrode-bili-07",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置",
+      "多來源"
+    ],
+    "title": "A 防守：聲波貼在門洞的旗子底下",
+    "description": "✅ 兩支影片互相印證。\n小奥Sio（0:38）：或者貼在門洞的旗子下，同樣滿覆蓋前點，Raze 的大招也清不掉。\n无畏战术大师兄（1:35）：旗幟的底部也是一個不錯的位置。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：小奥Sio〈盐海矿镇钢锁真的很强，学会死了也能拉枪线〉B 站 2026-10-16（36 萬播放）\n來源：无畏战术大师兄〈盐海矿镇钢锁教学 钢索大招教学〉B 站 2025-08-18",
+    "stand": {
+      "x": 0.5,
+      "y": 0.14
+    },
+    "targets": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV18KJX6mEQZ",
+        "start": 38,
+        "end": 46
+      },
+      {
+        "url": "https://www.bilibili.com/video/BV1vbYWz4ESt",
+        "start": 95,
+        "end": 99
+      }
+    ]
+  },
+  {
+    "id": "corrode-bili-08",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：天羅地網（四個方向都擋住，近點小球藏牆後）",
+    "description": "影片 2:01：阻禦屏障推薦放在影片中的位置。四個方向都完全擋住，而且近點的小球藏在牆後，對方沒有角度可以打。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈盐海矿镇钢锁教学 钢索大招教学〉B 站 2025-08-18",
+    "stand": {
+      "x": 0.42,
+      "y": 0.22
+    },
+    "targets": [
+      {
+        "x": 0.5,
+        "y": 0.13
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1vbYWz4ESt",
+        "start": 120,
+        "end": 133
+      }
+    ]
+  },
+  {
+    "id": "corrode-bili-09",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置",
+      "隔牆震"
+    ],
+    "title": "A 防守：管道的聲波（窗台下 / 箱子旁朝管道）",
+    "description": "小奥Sio（0:46）：\n- 管道的聲波掛在窗台下：對方走上台階就會吃震，就算飛到箱子上也會吃震\n- 或把聲波掛在包點箱子邊、朝向管道：只要進管道就會隔牆吃震，用什麼道具都沒辦法處理，「只要進管道就是送我 200 塊」\n管道在 A 點附近（大師兄也提到 A 點的「管道門口」），位置是推估的。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：小奥Sio〈盐海矿镇钢锁真的很强，学会死了也能拉枪线〉B 站 2026-10-16（36 萬播放）",
+    "stand": {
+      "x": 0.36,
+      "y": 0.22
+    },
+    "targets": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV18KJX6mEQZ",
+        "start": 46,
+        "end": 62
+      }
+    ]
+  },
+  {
+    "id": "corrode-bili-10",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點",
+      "跳投"
+    ],
+    "title": "B 進攻：重力網，把 Q 圖示塞進小格子（跳投）",
+    "description": "影片 2:13：靠住這個牆角，把 Q 技能圖示塞進影片中的小格子裡，也是向前走一步跳投。落點非常精準。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈盐海矿镇钢锁教学 钢索大招教学〉B 站 2025-08-18",
+    "stand": {
+      "x": 0.6,
+      "y": 0.68
+    },
+    "targets": [
+      {
+        "x": 0.45,
+        "y": 0.7
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1vbYWz4ESt",
+        "start": 133,
+        "end": 152
+      }
+    ]
+  },
+  {
+    "id": "corrode-bili-11",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "大招",
+      "進點"
+    ],
+    "title": "B 進攻：大招抓二樓（瞄牆上水桶右邊的把手）",
+    "description": "影片 2:32：抓二樓的大招點位。靠住影片中的位置，瞄點是牆上水桶右邊的把手，找一個斜向下的角度開大。可以覆蓋整個二樓，完全沒地方跑。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈盐海矿镇钢锁教学 钢索大招教学〉B 站 2025-08-18",
+    "stand": {
+      "x": 0.58,
+      "y": 0.69
+    },
+    "targets": [
+      {
+        "x": 0.33,
+        "y": 0.74
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1vbYWz4ESt",
+        "start": 152,
+        "end": 167
+      }
+    ]
+  },
+  {
+    "id": "corrode-bili-12",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點",
+      "多來源"
+    ],
+    "title": "B 進攻：重力網從門口信箱 → 整個二樓（瞄左邊屋簷）",
+    "description": "影片 2:47：靠住門口的信箱，準心對準左邊的屋簷，直接丟。這顆會覆蓋整個二樓。\nlineupsvalorant 也有從信箱丟 B Tower 的點位（\"stand at the mailbox, aim at the start of the roof\"），應該是同一個。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈盐海矿镇钢锁教学 钢索大招教学〉B 站 2025-08-18",
+    "stand": {
+      "x": 0.58,
+      "y": 0.69
+    },
+    "targets": [
+      {
+        "x": 0.32,
+        "y": 0.75
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1vbYWz4ESt",
+        "start": 167,
+        "end": 180
+      }
+    ]
+  },
+  {
+    "id": "corrode-bili-13",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "B 進攻：重力網瞄鹽晶頂部（左頭→包點和進門右手邊 / 右頭→門口和凹槽）",
+    "description": "影片 3:01：用技能介面線條的左邊頭子對準這根鹽晶的頂部，會覆蓋包點和進門的右手邊；換右邊的頭子對準它，門口和凹槽位可以全部覆蓋。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈盐海矿镇钢锁教学 钢索大招教学〉B 站 2025-08-18",
+    "stand": {
+      "x": 0.58,
+      "y": 0.7
+    },
+    "targets": [
+      {
+        "x": 0.44,
+        "y": 0.69
+      },
+      {
+        "x": 0.5,
+        "y": 0.72
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1vbYWz4ESt",
+        "start": 181,
+        "end": 208
+      }
+    ]
+  },
+  {
+    "id": "corrode-bili-14",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "下包後",
+      "隔牆震"
+    ],
+    "title": "B 下包後：聲波圍繞下包的小棚子放一圈",
+    "description": "影片 3:31：佔領包點以後，可以圍繞下包的小棚子放一圈隔牆震，怎麼放都行，反正拆包就震。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈盐海矿镇钢锁教学 钢索大招教学〉B 站 2025-08-18",
+    "stand": {
+      "x": 0.44,
+      "y": 0.69
+    },
+    "targets": [],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1vbYWz4ESt",
+        "start": 211,
+        "end": 218
+      }
+    ]
+  },
+  {
+    "id": "corrode-bili-15",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "A 進攻：重力網瞄中間的尖角（抓前壓的人）",
+    "description": "影片 3:38：靠住影片中的位置，準心對準中間的這個尖角，掏出捕網直接丟。對方想要前壓就會被網住。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈盐海矿镇钢锁教学 钢索大招教学〉B 站 2025-08-18",
+    "stand": {
+      "x": 0.66,
+      "y": 0.15
+    },
+    "targets": [
+      {
+        "x": 0.52,
+        "y": 0.12
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1vbYWz4ESt",
+        "start": 218,
+        "end": 232
+      }
+    ]
+  },
+  {
+    "id": "corrode-bili-16",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點",
+      "跳投"
+    ],
+    "title": "A 進攻：重力網瞄塔吊凸起處 → 管道門口死角（跳投）",
+    "description": "影片 3:52：瞄點是塔吊上這個凸起的位置，跳投。這顆會覆蓋管道門口的死點。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈盐海矿镇钢锁教学 钢索大招教学〉B 站 2025-08-18",
+    "stand": {
+      "x": 0.62,
+      "y": 0.1
+    },
+    "targets": [
+      {
+        "x": 0.38,
+        "y": 0.2
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1vbYWz4ESt",
+        "start": 232,
+        "end": 245
+      }
+    ]
+  },
+  {
+    "id": "corrode-bili-17",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "A 進攻：重力網 → A 小門口和左邊箱子後面",
+    "description": "影片 4:05：用大招圖示的左邊對準影片中的角，丟出。落點會覆蓋 A 小門口和左邊的箱子後面。包點內好用的監聽器位置太多了，影片 4:19 示範了幾個。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈盐海矿镇钢锁教学 钢索大招教学〉B 站 2025-08-18",
+    "stand": {
+      "x": 0.62,
+      "y": 0.1
+    },
+    "targets": [
+      {
+        "x": 0.43,
+        "y": 0.3
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1vbYWz4ESt",
+        "start": 245,
+        "end": 270
+      }
+    ]
+  },
+  {
+    "id": "corrode-bili-18",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "下包後",
+      "隔牆震"
+    ],
+    "title": "A 殘局：包下在角落，聲波貼管道門檻朝包點",
+    "description": "小奥Sio（1:02）：打殘局時把包下在這個角落，接著繞到管道的門檻貼一個朝包點的震。只要對面想拆包就會隔牆吃到震。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：小奥Sio〈盐海矿镇钢锁真的很强，学会死了也能拉枪线〉B 站 2026-10-16（36 萬播放）",
+    "stand": {
+      "x": 0.38,
+      "y": 0.2
+    },
+    "targets": [
+      {
+        "x": 0.4,
+        "y": 0.25
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV18KJX6mEQZ",
+        "start": 62,
+        "end": 70
+      }
+    ]
+  },
+  {
+    "id": "corrode-bili-19",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "大招守包（A）：站斜坡上直接開大",
+    "description": "小奥Sio（1:10）：有大招時，可以站在斜坡上，大招對準影片中的位置直接放。只要拆包就一定會被抓，大招覆蓋整個包點。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：小奥Sio〈盐海矿镇钢锁真的很强，学会死了也能拉枪线〉B 站 2026-10-16（36 萬播放）",
+    "stand": {
+      "x": 0.47,
+      "y": 0.18
+    },
+    "targets": [
+      {
+        "x": 0.4,
+        "y": 0.26
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV18KJX6mEQZ",
+        "start": 70,
+        "end": 78
+      }
+    ]
+  },
+  {
+    "id": "corrode-bili-20",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "大招守包：從中路瞄最左邊發白的瓦片下方交叉點（牆裡穿出的繩索）",
+    "description": "影片 4:31：先把包下在影片中的位置，然後來到中路，靠裡面站好，找到最左邊有點發白的這片瓦，瞄準它下面的交叉點開大。這根從牆上穿出來的繩索肯定會讓對方記憶深刻。\n包點是哪一個我從畫面判斷不出來，先標在 B。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈盐海矿镇钢锁教学 钢索大招教学〉B 站 2025-08-18",
+    "stand": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "targets": [
+      {
+        "x": 0.45,
+        "y": 0.66
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1vbYWz4ESt",
+        "start": 271,
+        "end": 293
+      }
+    ]
+  },
+  {
+    "id": "corrode-bili-21",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "大招",
+      "下包後"
+    ],
+    "title": "大招守包（B）：包下中間 → 門口信箱瞄牆上油桶右邊 / 小圓孔",
+    "description": "影片 4:53：把包下在中間的位置，然後靠住門口的信箱，瞄準牆上油桶的右邊，找一個向下的角度開大。\n也可以對準影片中的小圓孔：往右偏抓左邊、往左偏抓右邊，包在中間就直接抓。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈盐海矿镇钢锁教学 钢索大招教学〉B 站 2025-08-18",
+    "stand": {
+      "x": 0.58,
+      "y": 0.69
+    },
+    "targets": [
+      {
+        "x": 0.44,
+        "y": 0.69
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.bilibili.com/video/BV1vbYWz4ESt",
+        "start": 293,
+        "end": 323
+      }
+    ]
   }
 ]
