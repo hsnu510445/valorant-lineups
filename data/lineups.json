@@ -1506,5 +1506,1633 @@
     ],
     "screenshots": [],
     "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-2469",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "attack",
+    "site": "A",
+    "title": "重力網：A Main → A Rafters（Gravnet Lineup for a Site Stopping Defen）",
+    "description": "原標題：Deadlock Gravnet Lineup for a Site Stopping Defenders\n從 A Main（A 要道） 到 A Rafters（A 高臺）\n\n步驟（原文）：\n1. Go to the middle of this door as shown in the picture\n2. Line up ur crosshair with this star as shown in the picture\n3. Regular throw\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（W6YS，2023-7-4 上傳）https://lineupsvalorant.com/?id=2469",
+    "tags": [
+      "待驗證",
+      "阻止下包"
+    ],
+    "stand": {
+      "x": 0.4842,
+      "y": 0.2007
+    },
+    "targets": [
+      {
+        "x": 0.2392,
+        "y": 0.1441
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-7966",
+    "agent": "deadlock",
+    "ability": "C",
+    "map": "ascent",
+    "side": "attack",
+    "site": "A",
+    "title": "天羅地網：A Lobby → A Link（Barrier Mesh A Link）",
+    "description": "原標題：Barrier Mesh A Link\n從 A Lobby（A 大廳） 到 A Link\n\n步驟（原文）：\n1. Stand here (pic 1)\n2. Aim same (pic 2)\n3. Throw\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（sentiw，2026-7-1 上傳）https://lineupsvalorant.com/?id=7966",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.6029,
+      "y": 0.259
+    },
+    "targets": [
+      {
+        "x": 0.37,
+        "y": 0.3
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-5427",
+    "agent": "deadlock",
+    "ability": "X",
+    "map": "ascent",
+    "side": "attack",
+    "site": "A",
+    "title": "大招：A Wine → A Generator（Postplant Deadlock ult From Wine to A Ge）",
+    "description": "原標題：Postplant Deadlock ult From Wine to A Generator\n從 A Wine（A 酒窖） 到 A Generator\n\n步驟（原文）：\n1 - 2. Plant spike and go to the point as shown in the picture\n3. Wait >:)\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（sentiw，2025-6-25 上傳）https://lineupsvalorant.com/?id=5427",
+    "tags": [
+      "待驗證",
+      "下包後",
+      "大招"
+    ],
+    "stand": {
+      "x": 0.4856,
+      "y": 0.0581
+    },
+    "targets": [
+      {
+        "x": 0.37,
+        "y": 0.15
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-8009",
+    "agent": "deadlock",
+    "ability": "X",
+    "map": "ascent",
+    "side": "defense",
+    "site": "B",
+    "title": "大招：Defenders → B Site（Anti-plant Ult From Defenders to B Site）",
+    "description": "原標題：Anti-plant Ult From Defenders to B Site\n從 Defenders（守備方 重生點） 到 B Site（B 據點）\n\n步驟（原文）：\n1 - 2. You can see it in the picture\n3. Perfect for stopping the enemy planter\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（sentiw，2026-7-4 上傳）https://lineupsvalorant.com/?id=8009",
+    "tags": [
+      "待驗證",
+      "阻止下包",
+      "大招"
+    ],
+    "stand": {
+      "x": 0.1318,
+      "y": 0.4336
+    },
+    "targets": [
+      {
+        "x": 0.2855,
+        "y": 0.7373
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-5439",
+    "agent": "deadlock",
+    "ability": "X",
+    "map": "ascent",
+    "side": "defense",
+    "site": "A",
+    "title": "大招：A Rafters → A Generator（Ult From Rafters to Generator）",
+    "description": "原標題：Deadlock Ult From Rafters to Generator\n從 A Rafters（A 高臺） 到 A Generator\n\n步驟（原文）：\nEverything is clear in the pictures <3\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（sentiw，2025-6-25 上傳）https://lineupsvalorant.com/?id=5439",
+    "tags": [
+      "待驗證",
+      "大招",
+      "攻守待確認"
+    ],
+    "stand": {
+      "x": 0.2392,
+      "y": 0.1441
+    },
+    "targets": [
+      {
+        "x": 0.37,
+        "y": 0.15
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-4716",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Main → Defenders（Ct Lineup From B Main）",
+    "description": "原標題：Ct Lineup From B Main\n從 B Main（B 要道） 到 Defenders（守備方 重生點）\n\n步驟（原文）：\n1. Stand here inside B main\n2. Aim at this spot in the window\n3. Throw and it lands here\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（AreJaye，2024-12-14 上傳）https://lineupsvalorant.com/?id=4716",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.405,
+      "y": 0.7121
+    },
+    "targets": [
+      {
+        "x": 0.1318,
+        "y": 0.4336
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-7045",
+    "agent": "deadlock",
+    "ability": "X",
+    "map": "ascent",
+    "side": "attack",
+    "site": "B",
+    "title": "大招：B Front → B Site（Postplant Deadlock Ult B Front to Triple）",
+    "description": "原標題：Postplant Deadlock Ult B Front to Triple Box B\n從 B Front 到 B Site（B 據點）\n\n步驟（原文）：\nStep 1: Stand in this corner\nStep 2: Aim your crosshair anywhere in between the yellow line (as shown)\nStep 3: Activate Ult (no need to move crosshair)\nStep 4: Profit :)\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（lefishe，2025-10-26 上傳）https://lineupsvalorant.com/?id=7045",
+    "tags": [
+      "待驗證",
+      "下包後",
+      "大招"
+    ],
+    "stand": {
+      "x": 0.33,
+      "y": 0.73
+    },
+    "targets": [
+      {
+        "x": 0.2855,
+        "y": 0.7373
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-4724",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "defense",
+    "site": "A",
+    "title": "重力網：A Front → A Main（A Main Orb Gravnet From A Site）",
+    "description": "原標題：A Main Orb Gravnet From A Site\n從 A Front 到 A Main（A 要道）\n\n步驟（原文）：\n1. Stand here on A Site\n2. Align ur hud with this spot on the door\n3. Throw and it lands here\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（AreJaye，2024-12-15 上傳）https://lineupsvalorant.com/?id=4724",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.38,
+      "y": 0.19
+    },
+    "targets": [
+      {
+        "x": 0.4842,
+        "y": 0.2007
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-4488",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：Mid Market → B Site（Mid Market to B Corner）",
+    "description": "原標題：Mid Market to B Corner\n從 Mid Market（中路 市場） 到 B Site（B 據點）\n\n步驟（原文）：\n1. Stand here\n2. Aim here\n3. Fire\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（aviad，2024-10-29 上傳）https://lineupsvalorant.com/?id=4488",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.2985,
+      "y": 0.497
+    },
+    "targets": [
+      {
+        "x": 0.2855,
+        "y": 0.7373
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-4715",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Main → B Logs（Market Gravnet From B Main）",
+    "description": "原標題：Market Gravnet From B Main\n從 B Main（B 要道） 到 B Logs\n\n步驟（原文）：\n1. Stand at this spot inside B main\n2. Aim at this spot and throw\n3. Lands here\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（AreJaye，2024-12-14 上傳）https://lineupsvalorant.com/?id=4715",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.405,
+      "y": 0.7121
+    },
+    "targets": [
+      {
+        "x": 0.24,
+        "y": 0.76
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-4719",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Lobby → Mid Market（B Tiles to Market）",
+    "description": "原標題：B Tiles to Market\n從 B Lobby（B 大廳） 到 Mid Market（中路 市場）\n\n步驟（原文）：\n1. Line up with this wall at Tiles\n2. Aim the hud at this spot\n3. Jump and Throw and it lands here\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（AreJaye，2024-12-14 上傳）https://lineupsvalorant.com/?id=4719",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.7166,
+      "y": 0.6776
+    },
+    "targets": [
+      {
+        "x": 0.2985,
+        "y": 0.497
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-4726",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "defense",
+    "site": "A",
+    "title": "重力網：A Link → A Wine（A Wine Gravnet From A Tree）",
+    "description": "原標題：A Wine Gravnet From A Tree\n從 A Link 到 A Wine（A 酒窖）\n\n步驟（原文）：\n1. This is where u stand, this molly is normally used with a Kj Ultimate\n2. Aim here between the leaves\n3. Throw and it lands here\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（AreJaye，2024-12-15 上傳）https://lineupsvalorant.com/?id=4726",
+    "tags": [
+      "待驗證",
+      "攻守待確認"
+    ],
+    "stand": {
+      "x": 0.37,
+      "y": 0.3
+    },
+    "targets": [
+      {
+        "x": 0.4856,
+        "y": 0.0581
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-5334",
+    "agent": "deadlock",
+    "ability": "C",
+    "map": "ascent",
+    "side": "defense",
+    "site": "B",
+    "title": "天羅地網：B Stairs → B Front（B Defense Wall Setup）",
+    "description": "原標題：Deadlock B Defense Wall Setup\n從 B Stairs 到 B Front\n\n步驟（原文）：\n1. Go to the top of the stairs on site B and align yourself with the corner of the last step.\n2. Aim at the center of the clock and throw the wall.\n\nYou’ve got a perfect defensive wall that can't be broken without exposing the enemy.\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（Vlekzander，2025-6-1 上傳）https://lineupsvalorant.com/?id=5334",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.29,
+      "y": 0.64
+    },
+    "targets": [
+      {
+        "x": 0.33,
+        "y": 0.73
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-4725",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "defense",
+    "site": "A",
+    "title": "重力網：A Rafters → A Site（A Retake Lineup for A Site From A Heaven）",
+    "description": "原標題：A Retake Lineup for A Site From A Heaven\n從 A Rafters（A 高臺） 到 A Site（A 據點）\n\n步驟（原文）：\n1. Stand here at A Heaven\n2. Line up the left hud line with this spot\n3. Throw to execute the lineup\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（AreJaye，2024-12-15 上傳）https://lineupsvalorant.com/?id=4725",
+    "tags": [
+      "待驗證",
+      "回防"
+    ],
+    "stand": {
+      "x": 0.2392,
+      "y": 0.1441
+    },
+    "targets": [
+      {
+        "x": 0.3501,
+        "y": 0.1425
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-2472",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "attack",
+    "site": "A",
+    "title": "重力網：A Main → A Site（Gravnet Lineup for Dice on A Site）",
+    "description": "原標題：Deadlock Gravnet Lineup for Dice on A Site\n從 A Main（A 要道） 到 A Site（A 據點）\n\n步驟（原文）：\n1. Go into this corner as shown in the picture\n2. Aim at the first star\n3. Regular throw\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（W6YS，2023-7-4 上傳）https://lineupsvalorant.com/?id=2472",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.4842,
+      "y": 0.2007
+    },
+    "targets": [
+      {
+        "x": 0.3501,
+        "y": 0.1425
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-4107",
+    "agent": "deadlock",
+    "ability": "C",
+    "map": "ascent",
+    "side": "defense",
+    "site": "A",
+    "title": "天羅地網：A Generator → A Main（Barrier Mesh A-main + Ult Orb）",
+    "description": "原標題：Barrier Mesh A-main + Ult Orb\n從 A Generator 到 A Main（A 要道）\n\n步驟（原文）：\n1. Align crosshair with the right corner of the generator closest to A-Main\n2. Align crosshair with the specific point in the cloud shown in the image, jump when throwing.\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（teavee，2024-7-31 上傳）https://lineupsvalorant.com/?id=4107",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.37,
+      "y": 0.15
+    },
+    "targets": [
+      {
+        "x": 0.4842,
+        "y": 0.2007
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-4108",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "attack",
+    "site": "Mid",
+    "title": "重力網：Attackers → Mid Cubby（Gravnet Cubby From Attackers Spawn）",
+    "description": "原標題：Gravnet Cubby From Attackers Spawn\n從 Attackers（攻擊方 重生點） 到 Mid Cubby（中路 掩蔽處）\n\n步驟（原文）：\n1. Align crosshair with the edge of the concrete slab on the right side of Attackers Spawn.\n2. Align crosshair with the upper edge of the second wooden plank, moving the crosshair horizontally until it's in the middle of the two trees. Jump when throwing.\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（teavee，2024-7-31 上傳）https://lineupsvalorant.com/?id=4108",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.8174,
+      "y": 0.569
+    },
+    "targets": [
+      {
+        "x": 0.4548,
+        "y": 0.3361
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-4708",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "attack",
+    "site": "A",
+    "title": "重力網：A Lobby → A Site（A Gravnet for Gen and Dice）",
+    "description": "原標題：A Gravnet for Gen and Dice\n從 A Lobby（A 大廳） 到 A Site（A 據點）\n\n步驟（原文）：\n1. Start here in A Main\n2. Aim at the middle star\n3. It lands and gets all of this\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（AreJaye，2024-12-14 上傳）https://lineupsvalorant.com/?id=4708",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.6029,
+      "y": 0.259
+    },
+    "targets": [
+      {
+        "x": 0.3501,
+        "y": 0.1425
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-4718",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Lobby → B Lane（B Lane Lineup From B Lobby）",
+    "description": "原標題：B Lane Lineup From B Lobby\n從 B Lobby（B 大廳） 到 B Lane\n\n步驟（原文）：\n1. Stand here at B Lobby\n2. Lineup the hud with this part of the \"M\"\n3. Lands here\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（AreJaye，2024-12-14 上傳）https://lineupsvalorant.com/?id=4718",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.7166,
+      "y": 0.6776
+    },
+    "targets": [
+      {
+        "x": 0.45,
+        "y": 0.72
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-4709",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "attack",
+    "site": "A",
+    "title": "重力網：A Main → A Rafters（A Heaven Gravnet From A Main）",
+    "description": "原標題：A Heaven Gravnet From A Main\n從 A Main（A 要道） 到 A Rafters（A 高臺）\n\n步驟（原文）：\n1. Stand here\n2. Look at this spot in the sky\n3. Jump + Throw\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（AreJaye，2024-12-14 上傳）https://lineupsvalorant.com/?id=4709",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.4842,
+      "y": 0.2007
+    },
+    "targets": [
+      {
+        "x": 0.2392,
+        "y": 0.1441
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-3819",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "attack",
+    "site": "A",
+    "title": "重力網：A Lobby → A Main（For A Main Pickers）",
+    "description": "原標題：For A Main Pickers\n從 A Lobby（A 大廳） 到 A Main（A 要道）\n\n步驟（原文）：\n1. Move along the wall until the box is about to cover the first line of the antenna.\n\n2. Align the left part of the Q skill hud detail on the corner of the house roof.\n\n3. Do a normal throw.\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（VesperI10，2024-6-8 上傳）https://lineupsvalorant.com/?id=3819",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.6029,
+      "y": 0.259
+    },
+    "targets": [
+      {
+        "x": 0.4842,
+        "y": 0.2007
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-4710",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "attack",
+    "site": "A",
+    "title": "重力網：A Lobby → A Link（A Tree Lineup From A Main）",
+    "description": "原標題：A Tree Lineup From A Main\n從 A Lobby（A 大廳） 到 A Link\n\n步驟（原文）：\n1. Stand here looking at this wall\n2. Aim at this spot and Jump + Throw ur Gravnet\n3. It lands here\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（AreJaye，2024-12-14 上傳）https://lineupsvalorant.com/?id=4710",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.6029,
+      "y": 0.259
+    },
+    "targets": [
+      {
+        "x": 0.37,
+        "y": 0.3
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-4712",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "attack",
+    "site": "A",
+    "title": "重力網：A Lobby → A Garden（Anti Killjoy Ult/ A Garden Gravnet From ）",
+    "description": "原標題：Anti Killjoy Ult/ A Garden Gravnet From A Main\n從 A Lobby（A 大廳） 到 A Garden（A 庭院）\n\n步驟（原文）：\n1. Stand in this spot inside A main\n2. Lineup the Middle Hud line with this spot\n3. It lands here\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（AreJaye，2024-12-14 上傳）https://lineupsvalorant.com/?id=4712",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.6029,
+      "y": 0.259
+    },
+    "targets": [
+      {
+        "x": 0.2853,
+        "y": 0.3091
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-2471",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "attack",
+    "site": "A",
+    "title": "重力網：A Main → A Generator（Gravnet Lineup for Back gen on A Site）",
+    "description": "原標題：Deadlock Gravnet Lineup for Back gen on A Site\n從 A Main（A 要道） 到 A Generator\n\n步驟（原文）：\n1. Line yourself up with this corner as shown\n2. Look for this cloud formation\n3. Regular throw\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（W6YS，2023-7-4 上傳）https://lineupsvalorant.com/?id=2471",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.4842,
+      "y": 0.2007
+    },
+    "targets": [
+      {
+        "x": 0.37,
+        "y": 0.15
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-4711",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "attack",
+    "site": "A",
+    "title": "重力網：A Main → A Site（A Hell Lineup From A Main）",
+    "description": "原標題：A Hell Lineup From A Main\n從 A Main（A 要道） 到 A Site（A 據點）\n\n步驟（原文）：\n1. Stand here inside A Main\n2. Aim at this spot in the sky\n3. It lands here and grabs Hell and Dice\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（AreJaye，2024-12-14 上傳）https://lineupsvalorant.com/?id=4711",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.4842,
+      "y": 0.2007
+    },
+    "targets": [
+      {
+        "x": 0.3501,
+        "y": 0.1425
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-4713",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "attack",
+    "site": "A",
+    "title": "重力網：A Site → A Garden（Anti Killjoy Ult/ A Garden Gravnet From ）",
+    "description": "原標題：Anti Killjoy Ult/ A Garden Gravnet From A Site\n從 A Site（A 據點） 到 A Garden（A 庭院）\n\n步驟（原文）：\n1. Stand here at A Site\n2. Aim here at the clouds\n3. It lands here\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（AreJaye，2024-12-14 上傳）https://lineupsvalorant.com/?id=4713",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.3501,
+      "y": 0.1425
+    },
+    "targets": [
+      {
+        "x": 0.2853,
+        "y": 0.3091
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-4714",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Lobby → B Stairs（B Stairs Lineup From B Main）",
+    "description": "原標題：B Stairs Lineup From B Main\n從 B Lobby（B 大廳） 到 B Stairs\n\n步驟（原文）：\n1. Stand here outside B Main\n2. LineUp ur crosshair with this antenna\n3. Jump and Throw to execute the lineup\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（AreJaye，2024-12-14 上傳）https://lineupsvalorant.com/?id=4714",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.7166,
+      "y": 0.6776
+    },
+    "targets": [
+      {
+        "x": 0.29,
+        "y": 0.64
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-4717",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Lobby → B Site（B Site Gravnet From B Lobby）",
+    "description": "原標題：B Site Gravnet From B Lobby\n從 B Lobby（B 大廳） 到 B Site（B 據點）\n\n步驟（原文）：\n1. Go to here at B Lobby\n2. Lineup ur hud at this spot\n3. Lands here\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（AreJaye，2024-12-14 上傳）https://lineupsvalorant.com/?id=4717",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.7166,
+      "y": 0.6776
+    },
+    "targets": [
+      {
+        "x": 0.2855,
+        "y": 0.7373
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-2470",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Main → B Stairs（Gravnet Lineup for Stairs on B Site）",
+    "description": "原標題：Deadlock Gravnet Lineup for Stairs on B Site\n從 B Main（B 要道） 到 B Stairs\n\n步驟（原文）：\n1. Go into this corner as shown in the picture\n2. Aim around this spot here as shown in the picture\n3. When you run throw immediately\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（W6YS，2023-7-4 上傳）https://lineupsvalorant.com/?id=2470",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.405,
+      "y": 0.7121
+    },
+    "targets": [
+      {
+        "x": 0.29,
+        "y": 0.64
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-5336",
+    "agent": "deadlock",
+    "ability": "C",
+    "map": "ascent",
+    "side": "attack",
+    "site": "B",
+    "title": "天羅地網：B Site → B Main（Wall B Plant to B Main）",
+    "description": "原標題：Wall B Plant to B Main\n從 B Site（B 據點） 到 B Main（B 要道）\n\n步驟（原文）：\n1. Stand here (pic 1)\n2. Aim same (pic 2)\n3. Throw\n\nWall block enemies if they retake from mid to B\nAlso u can use it on 1sec of round, but some enemies can rush you before wall\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（resethwid，2025-6-4 上傳）https://lineupsvalorant.com/?id=5336",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.2855,
+      "y": 0.7373
+    },
+    "targets": [
+      {
+        "x": 0.405,
+        "y": 0.7121
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-4727",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "defense",
+    "site": "A",
+    "title": "重力網：A Garden → Mid Cubby（Mid Cubby Gravnet From A Garden）",
+    "description": "原標題：Mid Cubby Gravnet From A Garden\n從 A Garden（A 庭院） 到 Mid Cubby（中路 掩蔽處）\n\n步驟（原文）：\n1. Stand here inside Garden\n2. Line up the middle hud line with here at the window\n3. Throw and it lands here\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（AreJaye，2024-12-15 上傳）https://lineupsvalorant.com/?id=4727",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.2853,
+      "y": 0.3091
+    },
+    "targets": [
+      {
+        "x": 0.4548,
+        "y": 0.3361
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-4722",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "attack",
+    "site": "Mid",
+    "title": "重力網：Mid Link → Mid Pizza（Mid Pizza Gravnet From Mid Tiles）",
+    "description": "原標題：Mid Pizza Gravnet From Mid Tiles\n從 Mid Link（中路 小徑） 到 Mid Pizza（中路 披薩店）\n\n步驟（原文）：\n1. Stand here inside tiles\n2. Aim to the right of this lamp shade\n3. Throw and it lands here\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（AreJaye，2024-12-15 上傳）https://lineupsvalorant.com/?id=4722",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.5143,
+      "y": 0.6175
+    },
+    "targets": [
+      {
+        "x": 0.3055,
+        "y": 0.4471
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-lv-4723",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "ascent",
+    "side": "defense",
+    "site": "A",
+    "title": "重力網：A Generator → A Lobby（A Lobby Gravnet From A Site）",
+    "description": "原標題：A Lobby Gravnet From A Site\n從 A Generator 到 A Lobby（A 大廳）\n\n步驟（原文）：\n1. Stand at this spot on A Site\n2. Align the top left of your sensor with this corner\n3. Throw ur Gravnet and it lands here\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（AreJaye，2024-12-15 上傳）https://lineupsvalorant.com/?id=4723",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.37,
+      "y": 0.15
+    },
+    "targets": [
+      {
+        "x": 0.6029,
+        "y": 0.259
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "split-lv-2716",
+    "agent": "deadlock",
+    "ability": "C",
+    "map": "split",
+    "side": "attack",
+    "site": "B",
+    "title": "天羅地網：B Site → B Heaven（B Site to B Heaven Barrier Mesh Post-pla）",
+    "description": "原標題：B Site to B Heaven Barrier Mesh Post-plant\n從 B Site（B 據點） 到 B Heaven\n\n步驟（原文）：\n1. (Stand on the ground next to the bottles)\n2. (Aim towards the tip of the line sticking out)\n3. (Throw lol)\nStops enemies from peaking site or pushing from anywhere in heaven.\nPlay on rafters to surprise anyone trying to destroy the Barrier Mesh.\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（Tae，2023-7-28 上傳）https://lineupsvalorant.com/?id=2716",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.3535,
+      "y": 0.8666
+    },
+    "targets": [
+      {
+        "x": 0.369,
+        "y": 0.747
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "split-lv-8883",
+    "agent": "deadlock",
+    "ability": "Q",
+    "map": "split",
+    "side": "defense",
+    "site": "B",
+    "title": "聲波：B Site → B Hell（2 Sensor to Shut Down Entery）",
+    "description": "原標題：2 Sensor to Shut Down Entery\n從 B Site（B 據點） 到 B Hell\n\n步驟（原文）：\ngo near stack and put ur sensor where the image place\n2nd sensor where the 2nd sensor is at\n3rd line up with the light post to the building\njump throw wall at the last picture\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（QuigThePig，2026-11-26 上傳）https://lineupsvalorant.com/?id=8883",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.3535,
+      "y": 0.8666
+    },
+    "targets": [],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "split-lv-8884",
+    "agent": "deadlock",
+    "ability": "Q",
+    "map": "split",
+    "side": "defense",
+    "site": "A",
+    "title": "聲波：A Site → A Heaven（2 Sensor a Site and Wall）",
+    "description": "原標題：2 Sensor a Site and Wall\n從 A Site（A 據點） 到 A Heaven\n\n步驟（原文）：\n1st on the box near heaven diagonal\n2nd on ramp\n3rd line up with the 2nd t-rex tail from df spawn and a heaven look down\n4th walk back wards till u hit a wall look at the gray part above the led and jump throw wall\n\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（QuigThePig，2026-11-26 上傳）https://lineupsvalorant.com/?id=8884",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.3148,
+      "y": 0.1837
+    },
+    "targets": [],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "split-lv-2714",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "split",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Lobby → Backsite B（B Backsite Gravnet Execute From B Lobby）",
+    "description": "原標題：B Backsite Gravnet Execute From B Lobby\n從 B Lobby（B 大廳） 到 Backsite B\n\n步驟（原文）：\n1. (Back up into corner on top of trash)\n2. (Aim in the tiny gap as shown)\n3. (Jumpthrow and sneak through main for perfect timing)\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（Tae，2023-7-28 上傳）https://lineupsvalorant.com/?id=2714",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.6875,
+      "y": 0.7968
+    },
+    "targets": [
+      {
+        "x": 0.264,
+        "y": 0.93
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "split-lv-2478",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "split",
+    "side": "attack",
+    "site": "A",
+    "title": "重力網：A Lobby → Screens（Gravnet Lineup for Screens on A Site）",
+    "description": "原標題：Deadlock Gravnet Lineup for Screens on A Site\n從 A Lobby（A 大廳） 到 Screens\n\n步驟（原文）：\n1. Go to the middle of this box\n2. Aim at the top of this building\n3. Jump throw\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（W6YS，2023-7-4 上傳）https://lineupsvalorant.com/?id=2478",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.6505,
+      "y": 0.1661
+    },
+    "targets": [
+      {
+        "x": 0.15,
+        "y": 0.257
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "split-lv-2715",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "split",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Lobby → B Site（B Site Gravnet Push From B Lobby）",
+    "description": "原標題：B Site Gravnet Push From B Lobby\n從 B Lobby（B 大廳） 到 B Site（B 據點）\n\n步驟（原文）：\n1. (Back up into corner by the trash)\n2. (Aim at the beam as shown)\n3. (Jumpthrow)\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（Tae，2023-7-28 上傳）https://lineupsvalorant.com/?id=2715",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.6875,
+      "y": 0.7968
+    },
+    "targets": [
+      {
+        "x": 0.3535,
+        "y": 0.8666
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "split-lv-2479",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "split",
+    "side": "attack",
+    "site": "A",
+    "title": "重力網：A Lobby → A Rafters（Gravnet Lineup for Rafters on A Site）",
+    "description": "原標題：Deadlock Gravnet Lineup for Rafters on A Site\n從 A Lobby（A 大廳） 到 A Rafters（A 高臺）\n\n步驟（原文）：\n1. Go to the middle of this box\n2. Aim at the second line\n3. Jump throw\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（W6YS，2023-7-4 上傳）https://lineupsvalorant.com/?id=2479",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.6505,
+      "y": 0.1661
+    },
+    "targets": [
+      {
+        "x": 0.354,
+        "y": 0.2737
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "split-lv-2480",
+    "agent": "deadlock",
+    "ability": "E",
+    "map": "split",
+    "side": "attack",
+    "site": "B",
+    "title": "重力網：B Lobby → B Site（Gravnet Lineup to Block off CT for B Sit）",
+    "description": "原標題：Deadlock Gravnet Lineup to Block off CT for B Site\n從 B Lobby（B 大廳） 到 B Site（B 據點）\n\n步驟（原文）：\n1. Line yourself next to the garbage can\n2. Aim at this powerline and the white line behind it\n3. Jump throw\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（W6YS，2023-7-4 上傳）https://lineupsvalorant.com/?id=2480",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "stand": {
+      "x": 0.6875,
+      "y": 0.7968
+    },
+    "targets": [
+      {
+        "x": 0.3535,
+        "y": 0.8666
+      }
+    ],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "split-lv-148",
+    "agent": "deadlock",
+    "ability": "Q",
+    "map": "split",
+    "side": "defense",
+    "site": "B",
+    "title": "聲波：B Lobby Exit hidden Sonic Sensor for Defense or Post-Plant",
+    "description": "原標題：B Lobby Exit hidden Sonic Sensor for Defense or Post-Plant\n整套佈置：B Site Defense\n\n步驟（原文）：\nThe Sonic Sensor is hidden so that it can't be shot if it is activated by the entrance to B Lobby, or so that enemies caught by it have to turn 100 degrees to shoot it.\nPlay from anywhere on site that's hidden.\nSonic Sensor\nPlace the Sonic Sensor as shown on the small crate.\n\n佈置的每一步：\n1. The Sonic Sensor is hidden so that it can't be shot if it is activated by the entrance to B Lobby, or so that enemies caught by it have to turn 100 degrees to shoot it. / Play from anywhere on site that's hidden.\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 部分區域名稱對不到地圖，位置先標在據點中心，請看截圖修正。\n截圖：lineupsvalorant（Tae，2023-7-28 上傳）https://lineupsvalorant.com/?setup=148",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.3535,
+      "y": 0.8666
+    },
+    "targets": [],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "split-lv-147",
+    "agent": "deadlock",
+    "ability": "Q",
+    "map": "split",
+    "side": "defense",
+    "site": "A",
+    "title": "聲波：A Site Staircase Sonic Sensor for setup or post-plant",
+    "description": "原標題：A Site Staircase Sonic Sensor for setup or post-plant\n整套佈置：A Site Defense\n\n步驟（原文）：\nStops enemies from making noize near site and forces them to either look behind them or directly down to destroy Sonic Sensor. Wait either in elbow or behind terminal.\nSonic Sensor\nPlace sensor on the side of the top step of the staircase, so that the box is parallel to the ground.\n\n佈置的每一步：\n1. Stops enemies from making noize near site and forces them to either look behind them or directly down to destroy Sonic Sensor. Wait either in elbow or behind terminal. / Sonic Sensor\n2. Stops enemies from making noize near site and forces them to either look behind them or directly down to destroy Sonic Sensor. Wait either in elbow or behind terminal. / Final image\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 部分區域名稱對不到地圖，位置先標在據點中心，請看截圖修正。\n截圖：lineupsvalorant（Tae，2023-7-28 上傳）https://lineupsvalorant.com/?setup=147",
+    "tags": [
+      "待驗證"
+    ],
+    "stand": {
+      "x": 0.3148,
+      "y": 0.1837
+    },
+    "targets": [],
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "ascent-ed-01",
+    "agent": "deadlock",
+    "map": "ascent",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：天羅地網封 A Main",
+    "description": "原文：\"simply place your wall on A main, a sound sensor next to it the right side and one of the coffin wooden box.\"\n整套 A 防守：牆封 A Main，一顆聲波放在牆的右邊、一顆放在棺材形狀的木箱上，聲波觸發後再探頭打。對快攻特別有效，能拖住對方讓隊友轉點。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Setups On Ascent〉(2023-11) https://esportsdriven.com/valorant/guides/1414/x",
+    "stand": {
+      "x": 0.38,
+      "y": 0.16
+    },
+    "targets": [
+      {
+        "x": 0.45,
+        "y": 0.19
+      }
+    ]
+  },
+  {
+    "id": "ascent-ed-02",
+    "agent": "deadlock",
+    "map": "ascent",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：聲波放在 A Main 牆的右邊",
+    "description": "搭配「天羅地網封 A Main」，聲波放在牆的右邊。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Ascent〉(2023-11) https://esportsdriven.com/valorant/guides/1414/x",
+    "stand": {
+      "x": 0.44,
+      "y": 0.17
+    },
+    "targets": [
+      {
+        "x": 0.47,
+        "y": 0.2
+      }
+    ]
+  },
+  {
+    "id": "ascent-ed-03",
+    "agent": "deadlock",
+    "map": "ascent",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：聲波放在棺材木箱上",
+    "description": "搭配「天羅地網封 A Main」，第二顆聲波放在棺材形狀的木箱上。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Ascent〉(2023-11) https://esportsdriven.com/valorant/guides/1414/x",
+    "stand": {
+      "x": 0.4,
+      "y": 0.15
+    },
+    "targets": []
+  },
+  {
+    "id": "ascent-ed-04",
+    "agent": "deadlock",
+    "map": "ascent",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "Mid",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "中路防守：聲波守中路窄口，觸發後丟重力網",
+    "description": "原文：\"simply place your sound sensor in place and wait for it to activate so you can throw your net nade and peek off it.\"\n中路很窄，聲波觸發後立刻丟重力網再探頭。適合對方要打中路、或是經濟局快攻的時候。\n文章沒寫聲波的確切位置，先標在中路下方。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Ascent〉(2023-11) https://esportsdriven.com/valorant/guides/1414/x",
+    "stand": {
+      "x": 0.4,
+      "y": 0.49
+    },
+    "targets": [
+      {
+        "x": 0.46,
+        "y": 0.49
+      }
+    ]
+  },
+  {
+    "id": "ascent-ed-05",
+    "agent": "deadlock",
+    "map": "ascent",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：天羅地網封 B Main",
+    "description": "原文：\"place your wall on B main, a sound sensor on lane and another on the drop to site.\"\n整套 B 防守：牆封 B Main，一顆聲波放 Lane、一顆放在跳下包點的地方，自己在後點守。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Setups On Ascent〉(2023-11) https://esportsdriven.com/valorant/guides/1414/x",
+    "stand": {
+      "x": 0.29,
+      "y": 0.75
+    },
+    "targets": [
+      {
+        "x": 0.39,
+        "y": 0.71
+      }
+    ]
+  },
+  {
+    "id": "ascent-ed-06",
+    "agent": "deadlock",
+    "map": "ascent",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：聲波放 B Lane",
+    "description": "搭配「天羅地網封 B Main」，聲波放在 Lane。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Ascent〉(2023-11) https://esportsdriven.com/valorant/guides/1414/x",
+    "stand": {
+      "x": 0.43,
+      "y": 0.72
+    },
+    "targets": []
+  },
+  {
+    "id": "ascent-ed-07",
+    "agent": "deadlock",
+    "map": "ascent",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：聲波放在跳下包點的地方",
+    "description": "搭配「天羅地網封 B Main」，第二顆聲波放在進點的跳下處。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Ascent〉(2023-11) https://esportsdriven.com/valorant/guides/1414/x",
+    "stand": {
+      "x": 0.33,
+      "y": 0.72
+    },
+    "targets": []
+  },
+  {
+    "id": "split-ed-01",
+    "agent": "deadlock",
+    "map": "split",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：天羅地網封 A Main（不要太深也不要太淺）",
+    "description": "原文：\"Place your wall on A main just as shown in the picture, not too deep or too far. Place both of your sound sensors on cubby under heaven and in front of you as you play on screens.\"\n整套 A 防守：牆封 A Main，聲波一顆放 Heaven 下方的 Cubby、一顆放在你面前，自己站 Screens 打。讓對方很難拿到包點和 Ramps 的控制權。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Setups On Split〉(2025-02) https://esportsdriven.com/valorant/guides/2340/x",
+    "stand": {
+      "x": 0.33,
+      "y": 0.19
+    },
+    "targets": [
+      {
+        "x": 0.45,
+        "y": 0.21
+      }
+    ]
+  },
+  {
+    "id": "split-ed-02",
+    "agent": "deadlock",
+    "map": "split",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：聲波放 Heaven 下方的 Cubby",
+    "description": "搭配「天羅地網封 A Main」，第一顆聲波。自己站 Screens。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Split〉(2025-02) https://esportsdriven.com/valorant/guides/2340/x",
+    "stand": {
+      "x": 0.34,
+      "y": 0.25
+    },
+    "targets": []
+  },
+  {
+    "id": "split-ed-03",
+    "agent": "deadlock",
+    "map": "split",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：聲波放在 Screens 前面",
+    "description": "搭配「天羅地網封 A Main」，第二顆聲波放在你站的 Screens 前面。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Split〉(2025-02) https://esportsdriven.com/valorant/guides/2340/x",
+    "stand": {
+      "x": 0.2,
+      "y": 0.24
+    },
+    "targets": []
+  },
+  {
+    "id": "split-ed-04",
+    "agent": "deadlock",
+    "map": "split",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "C",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：天羅地網封 B Main",
+    "description": "原文：\"Place your wall on main, this will ensure no one can enter site with ease. Use one of your sound sensors on default and the other on pillar.\"\n整套 B 防守：牆封 B Main，聲波一顆放預設下包點、一顆放柱子。目標是對方一進點就拿人頭，不是打回防（也可以自己改成回防用）。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Setups On Split〉(2025-02) https://esportsdriven.com/valorant/guides/2340/x",
+    "stand": {
+      "x": 0.34,
+      "y": 0.85
+    },
+    "targets": [
+      {
+        "x": 0.46,
+        "y": 0.87
+      }
+    ]
+  },
+  {
+    "id": "split-ed-05",
+    "agent": "deadlock",
+    "map": "split",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：聲波放 B 預設下包點",
+    "description": "搭配「天羅地網封 B Main」，第一顆聲波。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Split〉(2025-02) https://esportsdriven.com/valorant/guides/2340/x",
+    "stand": {
+      "x": 0.36,
+      "y": 0.87
+    },
+    "targets": []
+  },
+  {
+    "id": "split-ed-06",
+    "agent": "deadlock",
+    "map": "split",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：聲波放 B 柱子",
+    "description": "搭配「天羅地網封 B Main」，第二顆聲波放在柱子上。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Split〉(2025-02) https://esportsdriven.com/valorant/guides/2340/x",
+    "stand": {
+      "x": 0.33,
+      "y": 0.84
+    },
+    "targets": []
+  },
+  {
+    "id": "split-ed-07",
+    "agent": "deadlock",
+    "map": "split",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "A 進攻：重力網丟 Ramps",
+    "description": "原文：\"Throw your net on ramps to stop anyone from peeking you or your teammates. Place your wall on Heaven or CT if you prefer. Finally post your utility for postplant, most typically you want to use your sound sensors on elbow and screens.\"\nA 進攻：重力網丟 Ramps，牆封 Heaven 或 CT，下包後聲波放 Elbow 和 Screens。\n提醒：進攻時不要拿道具守側翼，對方靜步就能走過去。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Setups On Split〉(2025-02) https://esportsdriven.com/valorant/guides/2340/x",
+    "stand": {
+      "x": 0.49,
+      "y": 0.22
+    },
+    "targets": [
+      {
+        "x": 0.47,
+        "y": 0.35
+      }
+    ]
+  },
+  {
+    "id": "split-ed-08",
+    "agent": "deadlock",
+    "map": "split",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "Q",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "下包後"
+    ],
+    "title": "A 下包後：聲波放 Elbow 和 Screens",
+    "description": "搭配 A 進攻，下包後兩顆聲波分別放 Elbow 和 Screens。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Split〉(2025-02) https://esportsdriven.com/valorant/guides/2340/x",
+    "stand": {
+      "x": 0.37,
+      "y": 0.29
+    },
+    "targets": []
+  },
+  {
+    "id": "split-ed-09",
+    "agent": "deadlock",
+    "map": "split",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "B 進攻：重力網丟預設下包點或後點",
+    "description": "原文：\"you can throw your gravnet onto default to stop anyone from peeking you. It is also valuable to use it on back site and combine it with a nade. Use your wall either on default with sound sensors, or as a replacement to sage wall.\"\n重力網丟預設下包點，或丟後點搭配手雷。牆可以搭配聲波放在預設位置，或當作 Sage 牆的替代。注意牆擋不住子彈，主要是下包後擋人通過。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Setups On Split〉(2025-02) https://esportsdriven.com/valorant/guides/2340/x",
+    "stand": {
+      "x": 0.48,
+      "y": 0.86
+    },
+    "targets": [
+      {
+        "x": 0.35,
+        "y": 0.87
+      },
+      {
+        "x": 0.27,
+        "y": 0.93
+      }
+    ]
+  },
+  {
+    "id": "split-ed-10",
+    "agent": "deadlock",
+    "map": "split",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點"
+    ],
+    "title": "重力網：A Main 花盆 → Ramps",
+    "description": "站位：A Main「Crown Coffee」招牌前的花盆旁。\n瞄點：準心對準高樓的第 5 條線，直接丟。\n用途：要拿 Ramps 控制權時，幫衝點的決鬥者打中守在那裡的人。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Lineups On Split〉(2025-03) https://esportsdriven.com/valorant/guides/2347/x",
+    "stand": {
+      "x": 0.5,
+      "y": 0.21
+    },
+    "targets": [
+      {
+        "x": 0.47,
+        "y": 0.35
+      }
+    ]
+  },
+  {
+    "id": "split-ed-11",
+    "agent": "deadlock",
+    "map": "split",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進點",
+      "跳投"
+    ],
+    "title": "重力網：A Main 花盆上 → Elbow（跳投）",
+    "description": "站位：跟上一個點位同一個地方，但要跳上花盆。\n瞄點：對準文章截圖的位置，跳投。\n用途：打 Elbow，搭配手雷讓守方很難守那裡，進點只要顧更少的角度。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Lineups On Split〉(2025-03) https://esportsdriven.com/valorant/guides/2347/x",
+    "stand": {
+      "x": 0.5,
+      "y": 0.21
+    },
+    "targets": [
+      {
+        "x": 0.37,
+        "y": 0.29
+      }
+    ]
+  },
+  {
+    "id": "split-ed-12",
+    "agent": "deadlock",
+    "map": "split",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "進點",
+      "跳投"
+    ],
+    "title": "重力網：B → 後點（跳投，不用很精準）",
+    "description": "站位：大概站在文章截圖的位置就好，不需要像素級精準。\n瞄點：照截圖瞄準，跳投。\n用途：搭配手雷或任何燃燒彈，守 B 後點的人很容易被拿下。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n⚠ 文章寫於 2025 年中按鍵對調以前，文中的「GravNet (C)」現在是 E 鍵。\n來源：esportsdriven〈Best Deadlock Lineups On Split〉(2025-03) https://esportsdriven.com/valorant/guides/2347/x",
+    "stand": {
+      "x": 0.5,
+      "y": 0.86
+    },
+    "targets": [
+      {
+        "x": 0.27,
+        "y": 0.93
+      }
+    ]
+  },
+  {
+    "id": "split-ed-13",
+    "agent": "deadlock",
+    "map": "split",
+    "videos": [],
+    "screenshots": [],
+    "createdAt": "2026-12-20",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "大招"
+    ],
+    "title": "大招：A Main 任何地方 → A Heaven 屋頂",
+    "description": "站位：A Main 任何安全的地方。\n瞄點：大招對準 A Heaven 的屋頂開出去，會抓到 Heaven 上的人。\n特點：不需要靠近目標，很難預測。\n\n⚠ 位置依文章的區域描述推估，請看影片或進自訂房確認後拖曳修正。\n來源：esportsdriven〈Best Deadlock Lineups On Split〉(2025-03) https://esportsdriven.com/valorant/guides/2347/x",
+    "stand": {
+      "x": 0.48,
+      "y": 0.22
+    },
+    "targets": [
+      {
+        "x": 0.354,
+        "y": 0.274
+      }
+    ]
   }
 ]
