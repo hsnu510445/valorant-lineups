@@ -15429,7 +15429,16 @@
     "agent": "waylay",
     "map": "ascent",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-ascent-01-1.webp",
+        "caption": "圖 1：站位（照這張圖站好）（截圖來源：esportsdriven）"
+      },
+      {
+        "src": "screenshots/waylay-ascent-01-2.webp",
+        "caption": "圖 2：瞄準：準心對到圖中位置再丟"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -15457,7 +15466,16 @@
     "agent": "waylay",
     "map": "ascent",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-ascent-02-1.webp",
+        "caption": "圖 1：站位（照這張圖站好）（截圖來源：esportsdriven）"
+      },
+      {
+        "src": "screenshots/waylay-ascent-02-2.webp",
+        "caption": "圖 2：瞄準：準心對到圖中位置再丟"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -15485,7 +15503,12 @@
     "agent": "waylay",
     "map": "ascent",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-ascent-03-1.webp",
+        "caption": "圖 1：小地圖路線：折射標記、浸染落點與衝刺方向（截圖來源：esportsdriven）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "Q",
@@ -15513,7 +15536,20 @@
     "agent": "waylay",
     "map": "ascent",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-ascent-04-1.webp",
+        "caption": "圖 1：小地圖路線：折射標記、浸染落點與衝刺方向（截圖來源：esportsdriven）"
+      },
+      {
+        "src": "screenshots/waylay-ascent-04-2.webp",
+        "caption": "圖 2：浸染 B Stairs 點位的站位（照這張圖站好）"
+      },
+      {
+        "src": "screenshots/waylay-ascent-04-3.webp",
+        "caption": "圖 3：浸染 B Stairs 點位的瞄準：準心對到圖中位置再丟"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "Q",
@@ -15599,7 +15635,16 @@
     "agent": "waylay",
     "map": "split",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-split-01-1.webp",
+        "caption": "圖 1：站位（照這張圖站好）（截圖來源：esportsdriven）"
+      },
+      {
+        "src": "screenshots/waylay-split-01-2.webp",
+        "caption": "圖 2：瞄準：準心對到圖中位置再丟"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -15627,7 +15672,16 @@
     "agent": "waylay",
     "map": "split",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-split-02-1.webp",
+        "caption": "圖 1：站位（照這張圖站好）（截圖來源：esportsdriven）"
+      },
+      {
+        "src": "screenshots/waylay-split-02-2.webp",
+        "caption": "圖 2：瞄準：準心對到圖中位置再丟"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -15711,7 +15765,16 @@
     "agent": "waylay",
     "map": "pearl",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-pearl-01-1.webp",
+        "caption": "圖 1：站位（照這張圖站好）（截圖來源：esportsdriven）"
+      },
+      {
+        "src": "screenshots/waylay-pearl-01-2.webp",
+        "caption": "圖 2：瞄準：準心對到圖中位置再丟"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -15739,7 +15802,16 @@
     "agent": "waylay",
     "map": "pearl",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-pearl-02-1.webp",
+        "caption": "圖 1：站位（照這張圖站好）（截圖來源：esportsdriven）"
+      },
+      {
+        "src": "screenshots/waylay-pearl-02-2.webp",
+        "caption": "圖 2：瞄準：準心對到圖中位置再丟"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -15766,7 +15838,16 @@
     "agent": "waylay",
     "map": "pearl",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-pearl-03-1.webp",
+        "caption": "圖 1：站位（照這張圖站好）（截圖來源：esportsdriven）"
+      },
+      {
+        "src": "screenshots/waylay-pearl-03-2.webp",
+        "caption": "圖 2：瞄準：準心對到圖中位置再丟"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -15851,7 +15932,12 @@
     "agent": "waylay",
     "map": "icebox",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-icebox-01-1.webp",
+        "caption": "圖 1：站位（照這張圖站好）（截圖來源：esportsdriven）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -15878,7 +15964,16 @@
     "agent": "waylay",
     "map": "icebox",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-icebox-02-1.webp",
+        "caption": "圖 1：站位（照這張圖站好）（截圖來源：esportsdriven）"
+      },
+      {
+        "src": "screenshots/waylay-icebox-02-2.webp",
+        "caption": "圖 2：瞄準：準心對到圖中位置再丟"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -15964,7 +16059,16 @@
     "agent": "waylay",
     "map": "haven",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-haven-01-1.webp",
+        "caption": "圖 1：站位（照這張圖站好）（截圖來源：esportsdriven）"
+      },
+      {
+        "src": "screenshots/waylay-haven-01-2.webp",
+        "caption": "圖 2：瞄準：準心對到圖中位置再丟"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -15992,7 +16096,12 @@
     "agent": "waylay",
     "map": "haven",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-haven-02-1.webp",
+        "caption": "圖 1：小地圖路線：折射標記、浸染落點與衝刺方向（截圖來源：esportsdriven）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "Q",
@@ -16020,7 +16129,12 @@
     "agent": "waylay",
     "map": "haven",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-haven-03-1.webp",
+        "caption": "圖 1：小地圖路線：折射標記、浸染落點與衝刺方向（截圖來源：esportsdriven）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "Q",
@@ -16106,7 +16220,16 @@
     "agent": "waylay",
     "map": "lotus",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-lotus-01-1.webp",
+        "caption": "圖 1：站位（照這張圖站好）（截圖來源：esportsdriven）"
+      },
+      {
+        "src": "screenshots/waylay-lotus-01-2.webp",
+        "caption": "圖 2：瞄準：準心對到圖中位置再丟"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -16133,7 +16256,16 @@
     "agent": "waylay",
     "map": "lotus",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-lotus-02-1.webp",
+        "caption": "圖 1：站位（照這張圖站好）（截圖來源：esportsdriven）"
+      },
+      {
+        "src": "screenshots/waylay-lotus-02-2.webp",
+        "caption": "圖 2：瞄準：準心對到圖中位置再丟"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -16247,7 +16379,16 @@
     "agent": "waylay",
     "map": "fracture",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-fracture-01-1.webp",
+        "caption": "圖 1：站位（照這張圖站好）（截圖來源：esportsdriven）"
+      },
+      {
+        "src": "screenshots/waylay-fracture-01-2.webp",
+        "caption": "圖 2：瞄準：準心對到圖中位置再丟"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -16275,7 +16416,16 @@
     "agent": "waylay",
     "map": "fracture",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-fracture-02-1.webp",
+        "caption": "圖 1：站位（照這張圖站好）（截圖來源：esportsdriven）"
+      },
+      {
+        "src": "screenshots/waylay-fracture-02-2.webp",
+        "caption": "圖 2：瞄準：準心對到圖中位置再丟"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -16302,7 +16452,12 @@
     "agent": "waylay",
     "map": "fracture",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-fracture-03-1.webp",
+        "caption": "圖 1：小地圖路線：折射標記、浸染落點與衝刺方向（截圖來源：esportsdriven）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "Q",
@@ -16330,7 +16485,12 @@
     "agent": "waylay",
     "map": "fracture",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-fracture-04-1.webp",
+        "caption": "圖 1：小地圖路線：折射標記、浸染落點與衝刺方向（截圖來源：esportsdriven）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "Q",
@@ -16358,7 +16518,12 @@
     "agent": "waylay",
     "map": "fracture",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-fracture-05-1.webp",
+        "caption": "圖 1：小地圖：大招方向與衝刺路線（截圖來源：esportsdriven）"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "X",
@@ -16415,7 +16580,16 @@
     "agent": "waylay",
     "map": "sunset",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-sunset-01-1.webp",
+        "caption": "圖 1：站位（照這張圖站好）（截圖來源：esportsdriven）"
+      },
+      {
+        "src": "screenshots/waylay-sunset-01-2.webp",
+        "caption": "圖 2：瞄準：準心對到圖中位置再丟"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -16442,7 +16616,16 @@
     "agent": "waylay",
     "map": "sunset",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-sunset-02-1.webp",
+        "caption": "圖 1：站位（照這張圖站好）（截圖來源：esportsdriven）"
+      },
+      {
+        "src": "screenshots/waylay-sunset-02-2.webp",
+        "caption": "圖 2：瞄準：準心對到圖中位置再丟"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -16872,7 +17055,24 @@
     "agent": "waylay",
     "map": "abyss",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-abyss-03-1.webp",
+        "caption": "圖 1：站位：站在 A 據點（A Site），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-abyss-03-2.webp",
+        "caption": "圖 2：瞄準：準心往上 60°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-abyss-03-3.webp",
+        "caption": "圖 3：落點：反彈 1 次後落在 A 點靠 A 塔樓（Tower）那側"
+      },
+      {
+        "src": "screenshots/waylay-abyss-03-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -16900,7 +17100,24 @@
     "agent": "waylay",
     "map": "abyss",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-abyss-04-1.webp",
+        "caption": "圖 1：站位：站在 A 據點（A Site），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-abyss-04-2.webp",
+        "caption": "圖 2：瞄準：準心往上 58°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-abyss-04-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 A 點靠 A 窄橋（Bridge）那側"
+      },
+      {
+        "src": "screenshots/waylay-abyss-04-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -16928,7 +17145,24 @@
     "agent": "waylay",
     "map": "abyss",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-abyss-05-1.webp",
+        "caption": "圖 1：站位：站在 B 據點（B Site），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-abyss-05-2.webp",
+        "caption": "圖 2：瞄準：準心往上 22°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-abyss-05-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 B 點靠 B 塔樓（Tower）那側"
+      },
+      {
+        "src": "screenshots/waylay-abyss-05-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -16956,7 +17190,24 @@
     "agent": "waylay",
     "map": "abyss",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-abyss-06-1.webp",
+        "caption": "圖 1：站位：站在 B 險徑（B Danger），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-abyss-06-2.webp",
+        "caption": "圖 2：瞄準：準心往上 30°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-abyss-06-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 B 點靠 B 塔樓（Tower）那側"
+      },
+      {
+        "src": "screenshots/waylay-abyss-06-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -16984,7 +17235,24 @@
     "agent": "waylay",
     "map": "breeze",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-breeze-04-1.webp",
+        "caption": "圖 1：站位：站在 A 據點（A Site），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-breeze-04-2.webp",
+        "caption": "圖 2：瞄準：準心往上 47°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-breeze-04-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 A 點預設包位（Default）"
+      },
+      {
+        "src": "screenshots/waylay-breeze-04-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17012,7 +17280,24 @@
     "agent": "waylay",
     "map": "breeze",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-breeze-05-1.webp",
+        "caption": "圖 1：站位：站在 A 據點（A Site），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-breeze-05-2.webp",
+        "caption": "圖 2：瞄準：準心往上 56°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-breeze-05-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 A 點靠 A 金字塔（Pyramids）那側"
+      },
+      {
+        "src": "screenshots/waylay-breeze-05-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17040,7 +17325,24 @@
     "agent": "waylay",
     "map": "breeze",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-breeze-06-1.webp",
+        "caption": "圖 1：站位：站在 B 據點（B Site），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-breeze-06-2.webp",
+        "caption": "圖 2：瞄準：準心往下 4°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-breeze-06-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 B 點靠 B 後方（Back）那側"
+      },
+      {
+        "src": "screenshots/waylay-breeze-06-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17068,7 +17370,24 @@
     "agent": "waylay",
     "map": "breeze",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-breeze-07-1.webp",
+        "caption": "圖 1：站位：站在 B 據點（B Site），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-breeze-07-2.webp",
+        "caption": "圖 2：瞄準：準心往下 5°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-breeze-07-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 B 點靠 B 後方（Back）那側"
+      },
+      {
+        "src": "screenshots/waylay-breeze-07-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17096,7 +17415,24 @@
     "agent": "waylay",
     "map": "summit",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-summit-01-1.webp",
+        "caption": "圖 1：站位：站在 B 要道（B Main），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-summit-01-2.webp",
+        "caption": "圖 2：瞄準：準心往下 3°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-summit-01-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 B 點靠 B 要道（Main）那側"
+      },
+      {
+        "src": "screenshots/waylay-summit-01-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17124,7 +17460,24 @@
     "agent": "waylay",
     "map": "ascent",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-ascent-07-1.webp",
+        "caption": "圖 1：站位：站在 A 據點（A Site），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-ascent-07-2.webp",
+        "caption": "圖 2：瞄準：準心往下 3°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-ascent-07-3.webp",
+        "caption": "圖 3：落點：反彈 1 次後落在 A 點預設包位（Default）"
+      },
+      {
+        "src": "screenshots/waylay-ascent-07-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17152,7 +17505,24 @@
     "agent": "waylay",
     "map": "ascent",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-ascent-08-1.webp",
+        "caption": "圖 1：站位：站在 A 高臺（A Rafters），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-ascent-08-2.webp",
+        "caption": "圖 2：瞄準：準心往下 8°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-ascent-08-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 A 點靠 A 高臺（Rafters）那側"
+      },
+      {
+        "src": "screenshots/waylay-ascent-08-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17180,7 +17550,24 @@
     "agent": "waylay",
     "map": "ascent",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-ascent-09-1.webp",
+        "caption": "圖 1：站位：站在 A 據點（A Site），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-ascent-09-2.webp",
+        "caption": "圖 2：瞄準：準心往上 3°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-ascent-09-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 A 點靠 A 樹（Tree）那側"
+      },
+      {
+        "src": "screenshots/waylay-ascent-09-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17208,7 +17595,24 @@
     "agent": "waylay",
     "map": "ascent",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-ascent-10-1.webp",
+        "caption": "圖 1：站位：站在 B 要道（B Main），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-ascent-10-2.webp",
+        "caption": "圖 2：瞄準：準心往下 11°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-ascent-10-3.webp",
+        "caption": "圖 3：落點：反彈 1 次後落在 B 點預設包位（Default）"
+      },
+      {
+        "src": "screenshots/waylay-ascent-10-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17236,7 +17640,24 @@
     "agent": "waylay",
     "map": "ascent",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-ascent-11-1.webp",
+        "caption": "圖 1：站位：站在 B 船屋（B Boat House），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-ascent-11-2.webp",
+        "caption": "圖 2：瞄準：準心往上 24°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-ascent-11-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 B 點靠 B 船屋（Boat House）那側"
+      },
+      {
+        "src": "screenshots/waylay-ascent-11-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17264,7 +17685,24 @@
     "agent": "waylay",
     "map": "haven",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-haven-06-1.webp",
+        "caption": "圖 1：站位：站在 A 據點（A Site），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-haven-06-2.webp",
+        "caption": "圖 2：瞄準：準心往上 30°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-haven-06-3.webp",
+        "caption": "圖 3：落點：反彈 1 次後落在 A 點預設包位（Default）"
+      },
+      {
+        "src": "screenshots/waylay-haven-06-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17292,7 +17730,24 @@
     "agent": "waylay",
     "map": "haven",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-haven-07-1.webp",
+        "caption": "圖 1：站位：站在 A 據點（A Site），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-haven-07-2.webp",
+        "caption": "圖 2：瞄準：準心往下 6°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-haven-07-3.webp",
+        "caption": "圖 3：落點：反彈 1 次後落在 A 點靠 A 塔樓（Tower）那側"
+      },
+      {
+        "src": "screenshots/waylay-haven-07-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17320,7 +17775,24 @@
     "agent": "waylay",
     "map": "haven",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-haven-08-1.webp",
+        "caption": "圖 1：站位：站在 C 據點（C Site），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-haven-08-2.webp",
+        "caption": "圖 2：瞄準：準心往下 6°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-haven-08-3.webp",
+        "caption": "圖 3：落點：反彈 1 次後落在 C 點預設包位（Default）"
+      },
+      {
+        "src": "screenshots/waylay-haven-08-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17348,7 +17820,24 @@
     "agent": "waylay",
     "map": "haven",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-haven-09-1.webp",
+        "caption": "圖 1：站位：站在 C 掩蔽處（C Cubby），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-haven-09-2.webp",
+        "caption": "圖 2：瞄準：準心往下 10°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-haven-09-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 C 點靠 C 窗口（Window）那側"
+      },
+      {
+        "src": "screenshots/waylay-haven-09-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17376,7 +17865,24 @@
     "agent": "waylay",
     "map": "split",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-split-05-1.webp",
+        "caption": "圖 1：站位：站在 A 後方（A Back），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-split-05-2.webp",
+        "caption": "圖 2：瞄準：準心往下 3°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-split-05-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 A 點預設包位（Default）"
+      },
+      {
+        "src": "screenshots/waylay-split-05-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17404,7 +17910,24 @@
     "agent": "waylay",
     "map": "split",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-split-06-1.webp",
+        "caption": "圖 1：站位：站在 A 據點（A Site），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-split-06-2.webp",
+        "caption": "圖 2：瞄準：準心往上 10°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-split-06-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 A 點靠 A 後方（Back）那側"
+      },
+      {
+        "src": "screenshots/waylay-split-06-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17432,7 +17955,24 @@
     "agent": "waylay",
     "map": "split",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-split-07-1.webp",
+        "caption": "圖 1：站位：站在 B 據點（B Site），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-split-07-2.webp",
+        "caption": "圖 2：瞄準：準心往下 10°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-split-07-3.webp",
+        "caption": "圖 3：落點：反彈 1 次後落在 B 點預設包位（Default）"
+      },
+      {
+        "src": "screenshots/waylay-split-07-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17460,7 +18000,24 @@
     "agent": "waylay",
     "map": "split",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-split-08-1.webp",
+        "caption": "圖 1：站位：站在 B 據點（B Site），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-split-08-2.webp",
+        "caption": "圖 2：瞄準：準心往下 4°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-split-08-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 B 點靠 B 高臺（Rafters）那側"
+      },
+      {
+        "src": "screenshots/waylay-split-08-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17488,7 +18045,24 @@
     "agent": "waylay",
     "map": "pearl",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-pearl-06-1.webp",
+        "caption": "圖 1：站位：站在 A 掩蔽處（A Dugout），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-pearl-06-2.webp",
+        "caption": "圖 2：瞄準：準心往下 10°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-pearl-06-3.webp",
+        "caption": "圖 3：落點：反彈 1 次後落在 A 點靠 A 要道（Main）那側"
+      },
+      {
+        "src": "screenshots/waylay-pearl-06-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17516,7 +18090,24 @@
     "agent": "waylay",
     "map": "pearl",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-pearl-07-1.webp",
+        "caption": "圖 1：站位：站在 中路 連通道（Mid Connector），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-pearl-07-2.webp",
+        "caption": "圖 2：瞄準：準心往下 11°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-pearl-07-3.webp",
+        "caption": "圖 3：落點：反彈 1 次後落在 A 點預設包位（Default）"
+      },
+      {
+        "src": "screenshots/waylay-pearl-07-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17544,7 +18135,24 @@
     "agent": "waylay",
     "map": "pearl",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-pearl-08-1.webp",
+        "caption": "圖 1：站位：站在 B 資訊室（B Screen），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-pearl-08-2.webp",
+        "caption": "圖 2：瞄準：準心往下 10°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-pearl-08-3.webp",
+        "caption": "圖 3：落點：反彈 1 次後落在 B 點靠 B 資訊室（Screen）那側"
+      },
+      {
+        "src": "screenshots/waylay-pearl-08-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17572,7 +18180,24 @@
     "agent": "waylay",
     "map": "pearl",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-pearl-09-1.webp",
+        "caption": "圖 1：站位：站在 B 資訊室（B Screen），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-pearl-09-2.webp",
+        "caption": "圖 2：瞄準：準心往上 40°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-pearl-09-3.webp",
+        "caption": "圖 3：落點：反彈 1 次後落在 B 點預設包位（Default）"
+      },
+      {
+        "src": "screenshots/waylay-pearl-09-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17600,7 +18225,24 @@
     "agent": "waylay",
     "map": "fracture",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-fracture-07-1.webp",
+        "caption": "圖 1：站位：站在 A 雷達盤（A Dish），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-fracture-07-2.webp",
+        "caption": "圖 2：瞄準：準心往上 46°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-fracture-07-3.webp",
+        "caption": "圖 3：落點：反彈 1 次後落在 A 點預設包位（Default）"
+      },
+      {
+        "src": "screenshots/waylay-fracture-07-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17628,7 +18270,24 @@
     "agent": "waylay",
     "map": "fracture",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-fracture-08-1.webp",
+        "caption": "圖 1：站位：站在 A 據點（A Site），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-fracture-08-2.webp",
+        "caption": "圖 2：瞄準：準心往上 24°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-fracture-08-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 A 點靠 A 高低差（Drop）那側"
+      },
+      {
+        "src": "screenshots/waylay-fracture-08-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17656,7 +18315,24 @@
     "agent": "waylay",
     "map": "fracture",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-fracture-09-1.webp",
+        "caption": "圖 1：站位：站在 B 據點（B Site），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-fracture-09-2.webp",
+        "caption": "圖 2：瞄準：準心往上 32°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-fracture-09-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 B 點靠 B 塔樓（Tower）那側"
+      },
+      {
+        "src": "screenshots/waylay-fracture-09-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17684,7 +18360,24 @@
     "agent": "waylay",
     "map": "fracture",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-fracture-10-1.webp",
+        "caption": "圖 1：站位：站在 B 據點（B Site），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-fracture-10-2.webp",
+        "caption": "圖 2：瞄準：準心往上 54°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-fracture-10-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 B 點靠 B 要道（Main）那側"
+      },
+      {
+        "src": "screenshots/waylay-fracture-10-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17712,7 +18405,24 @@
     "agent": "waylay",
     "map": "lotus",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-lotus-06-1.webp",
+        "caption": "圖 1：站位：站在 A 高低差（A Drop），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-lotus-06-2.webp",
+        "caption": "圖 2：瞄準：準心往上 33°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-lotus-06-3.webp",
+        "caption": "圖 3：落點：反彈 1 次後落在 A 點預設包位（Default）"
+      },
+      {
+        "src": "screenshots/waylay-lotus-06-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17740,7 +18450,24 @@
     "agent": "waylay",
     "map": "lotus",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-lotus-07-1.webp",
+        "caption": "圖 1：站位：站在 A 據點（A Site），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-lotus-07-2.webp",
+        "caption": "圖 2：瞄準：準心往上 8°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-lotus-07-3.webp",
+        "caption": "圖 3：落點：反彈 1 次後落在 A 點靠 A 小屋（Hut）那側"
+      },
+      {
+        "src": "screenshots/waylay-lotus-07-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17768,7 +18495,24 @@
     "agent": "waylay",
     "map": "lotus",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-lotus-08-1.webp",
+        "caption": "圖 1：站位：站在 B 據點（B Site），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-lotus-08-2.webp",
+        "caption": "圖 2：瞄準：準心往上 44°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-lotus-08-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 B 點靠 B 高處（Upper）那側"
+      },
+      {
+        "src": "screenshots/waylay-lotus-08-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17796,7 +18540,24 @@
     "agent": "waylay",
     "map": "sunset",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-sunset-05-1.webp",
+        "caption": "圖 1：站位：站在 A 小徑（A Link），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-sunset-05-2.webp",
+        "caption": "圖 2：瞄準：準心往下 6°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-sunset-05-3.webp",
+        "caption": "圖 3：落點：反彈 1 次後落在 A 點預設包位（Default）"
+      },
+      {
+        "src": "screenshots/waylay-sunset-05-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17824,7 +18585,24 @@
     "agent": "waylay",
     "map": "sunset",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-sunset-06-1.webp",
+        "caption": "圖 1：站位：站在 A 小徑（A Link），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-sunset-06-2.webp",
+        "caption": "圖 2：瞄準：準心往上 36°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-sunset-06-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 A 點靠 A 小徑（Link）那側"
+      },
+      {
+        "src": "screenshots/waylay-sunset-06-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17852,7 +18630,24 @@
     "agent": "waylay",
     "map": "sunset",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-sunset-07-1.webp",
+        "caption": "圖 1：站位：站在 B 據點（B Site），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-sunset-07-2.webp",
+        "caption": "圖 2：瞄準：準心往 0°（水平），對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-sunset-07-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 B 點靠 B 市場（Market）那側"
+      },
+      {
+        "src": "screenshots/waylay-sunset-07-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17880,7 +18675,24 @@
     "agent": "waylay",
     "map": "corrode",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-corrode-03-1.webp",
+        "caption": "圖 1：站位：站在 A 彎道（A Elbow），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-corrode-03-2.webp",
+        "caption": "圖 2：瞄準：準心往上 58°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-corrode-03-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 A 點靠 A 彎道（Elbow）那側"
+      },
+      {
+        "src": "screenshots/waylay-corrode-03-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17908,7 +18720,24 @@
     "agent": "waylay",
     "map": "corrode",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-corrode-04-1.webp",
+        "caption": "圖 1：站位：站在 A 庭院（A Yard），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-corrode-04-2.webp",
+        "caption": "圖 2：瞄準：準心往上 22°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-corrode-04-3.webp",
+        "caption": "圖 3：落點：反彈 1 次後落在 A 點預設包位（Default）"
+      },
+      {
+        "src": "screenshots/waylay-corrode-04-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17936,7 +18765,24 @@
     "agent": "waylay",
     "map": "corrode",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-corrode-05-1.webp",
+        "caption": "圖 1：站位：站在 B 彎道（B Elbow），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-corrode-05-2.webp",
+        "caption": "圖 2：瞄準：準心往下 9°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-corrode-05-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 B 點預設包位（Default）"
+      },
+      {
+        "src": "screenshots/waylay-corrode-05-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
@@ -17964,7 +18810,24 @@
     "agent": "waylay",
     "map": "corrode",
     "videos": [],
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "screenshots/waylay-corrode-06-1.webp",
+        "caption": "圖 1：站位：站在 B 塔樓（B Tower），對準圖中的腳下位置（截圖來源：metabot.gg）"
+      },
+      {
+        "src": "screenshots/waylay-corrode-06-2.webp",
+        "caption": "圖 2：瞄準：準心往下 6°，對到圖中位置，左鍵丟"
+      },
+      {
+        "src": "screenshots/waylay-corrode-06-3.webp",
+        "caption": "圖 3：落點：反彈 2 次後落在 B 點靠 B 塔樓（Tower）那側"
+      },
+      {
+        "src": "screenshots/waylay-corrode-06-4.webp",
+        "caption": "圖 4：俯視路線：綠點站位 → 反彈 → 紅點落點"
+      }
+    ],
     "createdAt": "2026-12-20",
     "side": "attack",
     "ability": "C",
