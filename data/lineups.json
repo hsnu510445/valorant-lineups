@@ -3,7 +3,23 @@
     "id": "lotus-draft-01",
     "agent": "deadlock",
     "map": "lotus",
-    "videos": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/_zjb7jK-6XE",
+        "start": 8,
+        "end": 27
+      },
+      {
+        "url": "https://www.youtube.com/shorts/N4IbNdUWMbg",
+        "start": 9,
+        "end": 27
+      },
+      {
+        "url": "https://www.youtube.com/shorts/T4wIql52XaY",
+        "start": 12,
+        "end": 20
+      }
+    ],
     "screenshots": [],
     "createdAt": "2026-12-20",
     "ability": "C",
@@ -11,10 +27,11 @@
     "site": "A",
     "tags": [
       "待驗證",
-      "佈置"
+      "佈置",
+      "多來源"
     ],
     "title": "A 防守：天羅地網封 A Main 深處",
-    "description": "原文：\"Place your wall deep in main, this is to ensure that no one can walk through without having to break it first.\"\n牆放在 A Main 深處，對方一定要先打破才能進來。整套 A 防守：牆 + A 點入口、Tree 各一顆聲波，自己守 Tree。\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看影片或進自訂房確認後請拖曳修正。\n⚠ 這份資料早於 12.05 版本（2026-07）Lotus 改動，A 點附近可能已經失效。\n來源：esportsdriven〈Best Deadlock Setups On Lotus〉(2025-02) https://esportsdriven.com/valorant/guides/2339/best-deadlock-setups-on-lotus",
+    "description": "🎬 YouTube Shorts 印證（Drugsler 2026-09 / 2026-07、TheMonth 2025-02）：天羅地網丟在 A Main 的泥土走道上（Drugsler 的隊友標記顯示離 A 樓梯約 9 公尺）。\n原文：\"Place your wall deep in main, this is to ensure that no one can walk through without having to break it first.\"\n牆放在 A Main 深處，對方一定要先打破才能進來。整套 A 防守：牆 + A 點入口、Tree 各一顆聲波，自己守 Tree。\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看影片或進自訂房確認後請拖曳修正。\n⚠ 這份資料早於 12.05 版本（2026-07）Lotus 改動，A 點附近可能已經失效。\n來源：esportsdriven〈Best Deadlock Setups On Lotus〉(2025-02) https://esportsdriven.com/valorant/guides/2339/best-deadlock-setups-on-lotus",
     "stand": {
       "x": 0.84,
       "y": 0.49
@@ -40,6 +57,16 @@
         "url": "https://www.bilibili.com/video/BV1F8GX6mEWv",
         "start": 79,
         "end": 92
+      },
+      {
+        "url": "https://www.youtube.com/shorts/N4IbNdUWMbg",
+        "start": 0,
+        "end": 9
+      },
+      {
+        "url": "https://www.youtube.com/shorts/T4wIql52XaY",
+        "start": 0,
+        "end": 12
       }
     ],
     "screenshots": [],
@@ -53,7 +80,7 @@
       "多來源"
     ],
     "title": "A 防守：聲波放 A 點入口",
-    "description": "🎯 无畏战术大师兄 1:19：監聽器斜著貼在箱子後面的柱子上，正好覆蓋整個入口；或貼在包點雕像的臉上，正好一前一後；屋頂的花瓣每一個都可以貼，全方位無死角。\n\n✅ 兩個來源互相印證（esportsdriven + 小奥Sio 2026-09 影片）。\n更陰的放法（影片 0:39）：把聲波放在「門口的磚頭」上，對面要完全踩進點才會被震；也可以掛在「左上角雕像的腳」上。效果比常規放法好很多。\n原文：\"Follow it up with a sound sensor on both the walk in of A site and tree.\"\n\n⚠ 影片的小地圖會旋轉、解析度低，位置是依畫面推估的，請看影片確認後拖曳修正。\n來源：小奥Sio〈莲华古城学完死了也能拉枪线的钢锁道具〉B 站 2026-09-30（12.05 改版後）\n來源：esportsdriven〈Best Deadlock Setups On Lotus〉(2025-02)\n來源：无畏战术大师兄〈莲华古城钢索道具点位 + 钢索大招〉B 站 2026-05-28（12.05 改版前）",
+    "description": "🎬 YouTube Shorts 印證（Drugsler 2026-07、TheMonth 2025-02）：聲波貼在 A Main 進點入口的蓮花箱子旁。\n🎯 无畏战术大师兄 1:19：監聽器斜著貼在箱子後面的柱子上，正好覆蓋整個入口；或貼在包點雕像的臉上，正好一前一後；屋頂的花瓣每一個都可以貼，全方位無死角。\n\n✅ 兩個來源互相印證（esportsdriven + 小奥Sio 2026-09 影片）。\n更陰的放法（影片 0:39）：把聲波放在「門口的磚頭」上，對面要完全踩進點才會被震；也可以掛在「左上角雕像的腳」上。效果比常規放法好很多。\n原文：\"Follow it up with a sound sensor on both the walk in of A site and tree.\"\n\n⚠ 影片的小地圖會旋轉、解析度低，位置是依畫面推估的，請看影片確認後拖曳修正。\n來源：小奥Sio〈莲华古城学完死了也能拉枪线的钢锁道具〉B 站 2026-09-30（12.05 改版後）\n來源：esportsdriven〈Best Deadlock Setups On Lotus〉(2025-02)\n來源：无畏战术大师兄〈莲华古城钢索道具点位 + 钢索大招〉B 站 2026-05-28（12.05 改版前）",
     "stand": {
       "x": 0.83,
       "y": 0.5
@@ -98,7 +125,13 @@
     "id": "lotus-draft-04",
     "agent": "deadlock",
     "map": "lotus",
-    "videos": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/1V3l2CTkWYo",
+        "start": 10,
+        "end": 26
+      }
+    ],
     "screenshots": [],
     "createdAt": "2026-12-20",
     "ability": "C",
@@ -106,10 +139,11 @@
     "site": "B",
     "tags": [
       "待驗證",
-      "佈置"
+      "佈置",
+      "多來源"
     ],
     "title": "B 防守：天羅地網封 B Main",
-    "description": "原文：\"Place your wall on B main and play on C link\"\n牆封 B Main，自己站 C Link 打。聲波一顆放包點預設位置、一顆放 Upper 下方，隊友從 A Link 和 Upper 也能利用聲波。\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看影片或進自訂房確認後請拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Lotus〉(2025-02) https://esportsdriven.com/valorant/guides/2339/best-deadlock-setups-on-lotus",
+    "description": "🎬 YouTube Shorts 印證（Drugsler 2026-11，改版後）：天羅地網封住有箱子的門洞。\n原文：\"Place your wall on B main and play on C link\"\n牆封 B Main，自己站 C Link 打。聲波一顆放包點預設位置、一顆放 Upper 下方，隊友從 A Link 和 Upper 也能利用聲波。\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看影片或進自訂房確認後請拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Lotus〉(2025-02) https://esportsdriven.com/valorant/guides/2339/best-deadlock-setups-on-lotus",
     "stand": {
       "x": 0.49,
       "y": 0.49
@@ -147,7 +181,13 @@
     "id": "lotus-draft-06",
     "agent": "deadlock",
     "map": "lotus",
-    "videos": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/1V3l2CTkWYo",
+        "start": 0,
+        "end": 10
+      }
+    ],
     "screenshots": [],
     "createdAt": "2026-12-20",
     "ability": "Q",
@@ -155,10 +195,11 @@
     "site": "B",
     "tags": [
       "待驗證",
-      "佈置"
+      "佈置",
+      "多來源"
     ],
     "title": "B 防守：聲波放 Upper 下方",
-    "description": "原文：\"the other on site (under upper) and play off it\"（原文寫 \"or site\"，應為筆誤）\n第二顆聲波放 B 包點、Upper 正下方。\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看影片或進自訂房確認後請拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Lotus〉(2025-02) https://esportsdriven.com/valorant/guides/2339/best-deadlock-setups-on-lotus",
+    "description": "🎬 YouTube Shorts 印證（Drugsler 2026-11）：聲波貼在 B 點柱子旁的牆上，看守通往 Upper 的樓梯。\n原文：\"the other on site (under upper) and play off it\"（原文寫 \"or site\"，應為筆誤）\n第二顆聲波放 B 包點、Upper 正下方。\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看影片或進自訂房確認後請拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Lotus〉(2025-02) https://esportsdriven.com/valorant/guides/2339/best-deadlock-setups-on-lotus",
     "stand": {
       "x": 0.55,
       "y": 0.41
@@ -169,7 +210,18 @@
     "id": "lotus-draft-07",
     "agent": "deadlock",
     "map": "lotus",
-    "videos": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/UO89o4zx_YQ",
+        "start": 12,
+        "end": 25
+      },
+      {
+        "url": "https://www.youtube.com/shorts/370I95Iinq8",
+        "start": 5,
+        "end": 22
+      }
+    ],
     "screenshots": [],
     "createdAt": "2026-12-20",
     "ability": "C",
@@ -177,10 +229,11 @@
     "site": "C",
     "tags": [
       "待驗證",
-      "佈置"
+      "佈置",
+      "多來源"
     ],
     "title": "C 防守：天羅地網封 C Main",
-    "description": "原文：\"Place your wall on main\"\n文章說 C 是蒂羅在 Lotus 最強的位置。整套：牆封 C Main + 右側木箱一顆聲波 + Bend 前方一顆聲波，自己守 Bend。\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看影片或進自訂房確認後請拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Lotus〉(2025-02) https://esportsdriven.com/valorant/guides/2339/best-deadlock-setups-on-lotus",
+    "description": "🎬 YouTube Shorts 印證（Drugsler 2026-11、Simply Divyansh 2026-07，都是 12.05 改版後）：天羅地網從 C 點箱子旁丟進 C Main 拱門，把門洞封住，自己躲在箱子後面。\n原文：\"Place your wall on main\"\n文章說 C 是蒂羅在 Lotus 最強的位置。整套：牆封 C Main + 右側木箱一顆聲波 + Bend 前方一顆聲波，自己守 Bend。\n\n⚠ 位置是依文章的區域描述推估，不是精確投擲點，看影片或進自訂房確認後請拖曳修正。\n來源：esportsdriven〈Best Deadlock Setups On Lotus〉(2025-02) https://esportsdriven.com/valorant/guides/2339/best-deadlock-setups-on-lotus",
     "stand": {
       "x": 0.16,
       "y": 0.47
@@ -493,6 +546,11 @@
         "url": "https://www.bilibili.com/video/BV1F8GX6mEWv",
         "start": 227,
         "end": 240
+      },
+      {
+        "url": "https://www.youtube.com/shorts/7ZXiD7-hFX4",
+        "start": 0,
+        "end": 28
       }
     ],
     "screenshots": [],
@@ -506,7 +564,7 @@
       "多來源"
     ],
     "title": "大招：A 點下包後 → A 包點（A Link 附近發射）",
-    "description": "🎯 无畏战术大师兄 3:47：A 點下一個常規包 → 來到 AB 連門口 → 瞄點是屋簷的左上角 → 有人拆包直接開大。（跟 lineupsvalorant 截圖顯示的 A Link 位置一致）\n\n✅ 已對照 lineupsvalorant 截圖（2025-06，12.05 改版前）。\n步驟：1. 在 A 點預設位置（箱子旁）下包 2. 走到截圖 2 的大概位置（截圖 3 的區域名稱顯示 A Link）3. 等對方拆包再放\n注意：原標題寫 From A Main，但截圖顯示發射位置在 A Link 附近，站位已改標在 A Link，請看原圖確認。\n\n⚠ 這份資料早於 12.05 版本（2026-07）Lotus 改動，A 點附近可能已經失效。\n截圖與步驟：lineupsvalorant.com/?id=5435（sentiw，2025-06-25 上傳）https://lineupsvalorant.com/?id=5435\n另見瓦境 valopins.cn：A大至A包断魂索道\n來源：无畏战术大师兄〈莲华古城钢索道具点位 + 钢索大招〉B 站 2026-05-28（12.05 改版前）",
+    "description": "🎬 YouTube Shorts 印證（HeyMrMiu 2023，4.4 萬播放「Deadlock Ult Lineup for A Default」）：A 預設位置下包後，從 A Link 那側的柱子旁，準心對準蓮花箱子開大。⚠ 2023 年版本，A 點改版前。\n🎯 无畏战术大师兄 3:47：A 點下一個常規包 → 來到 AB 連門口 → 瞄點是屋簷的左上角 → 有人拆包直接開大。（跟 lineupsvalorant 截圖顯示的 A Link 位置一致）\n\n✅ 已對照 lineupsvalorant 截圖（2025-06，12.05 改版前）。\n步驟：1. 在 A 點預設位置（箱子旁）下包 2. 走到截圖 2 的大概位置（截圖 3 的區域名稱顯示 A Link）3. 等對方拆包再放\n注意：原標題寫 From A Main，但截圖顯示發射位置在 A Link 附近，站位已改標在 A Link，請看原圖確認。\n\n⚠ 這份資料早於 12.05 版本（2026-07）Lotus 改動，A 點附近可能已經失效。\n截圖與步驟：lineupsvalorant.com/?id=5435（sentiw，2025-06-25 上傳）https://lineupsvalorant.com/?id=5435\n另見瓦境 valopins.cn：A大至A包断魂索道\n來源：无畏战术大师兄〈莲华古城钢索道具点位 + 钢索大招〉B 站 2026-05-28（12.05 改版前）",
     "stand": {
       "x": 0.62,
       "y": 0.46
@@ -617,7 +675,7 @@
       "多來源"
     ],
     "title": "C 防守：聲波藏在 C Main 地板 / 水下蓮花",
-    "description": "🎯 无畏战术大师兄 0:28：C 點監聽器點位很多 —— ① 門洞裡（方向朝上，要走很近才聽得到聲音，反應再快也躲不開）② 喜歡剛槍就貼在影片 0:37 的位置，只有那裡是安全區 ③ 柱子上的凹槽裡貼一個、面朝水下，進點的人聽得到看不到 ④ 捷風喜歡飛，就貼在 0:54 的位置，剛落地就暈 ⑤ C 點水下的每一朵蓮花上都可以貼。\n\n影片 0:01：常規放法是直接給在 C 大；更好的是貼在地板上，甚至是水下的蓮花上。對面很難發現、很難清，範圍又能震滿。\n\n⚠ 影片的小地圖會旋轉、解析度低，位置是依畫面推估的，請看影片確認後拖曳修正。\n來源：小奥Sio〈莲华古城学完死了也能拉枪线的钢锁道具〉B 站 2026-09-30（12.05 改版後）\n來源：无畏战术大师兄〈莲华古城钢索道具点位 + 钢索大招〉B 站 2026-05-28（12.05 改版前）",
+    "description": "🎬 YouTube Shorts 印證（Drugsler 2026-11、Simply Divyansh 2026-07）：聲波放在 C Main 拱門前的地上（水裡），搭配拱門裡的天羅地網。\n🎯 无畏战术大师兄 0:28：C 點監聽器點位很多 —— ① 門洞裡（方向朝上，要走很近才聽得到聲音，反應再快也躲不開）② 喜歡剛槍就貼在影片 0:37 的位置，只有那裡是安全區 ③ 柱子上的凹槽裡貼一個、面朝水下，進點的人聽得到看不到 ④ 捷風喜歡飛，就貼在 0:54 的位置，剛落地就暈 ⑤ C 點水下的每一朵蓮花上都可以貼。\n\n影片 0:01：常規放法是直接給在 C 大；更好的是貼在地板上，甚至是水下的蓮花上。對面很難發現、很難清，範圍又能震滿。\n\n⚠ 影片的小地圖會旋轉、解析度低，位置是依畫面推估的，請看影片確認後拖曳修正。\n來源：小奥Sio〈莲华古城学完死了也能拉枪线的钢锁道具〉B 站 2026-09-30（12.05 改版後）\n來源：无畏战术大师兄〈莲华古城钢索道具点位 + 钢索大招〉B 站 2026-05-28（12.05 改版前）",
     "stand": {
       "x": 0.24,
       "y": 0.54
@@ -633,6 +691,16 @@
         "url": "https://www.bilibili.com/video/BV1F8GX6mEWv",
         "start": 28,
         "end": 60
+      },
+      {
+        "url": "https://www.youtube.com/shorts/UO89o4zx_YQ",
+        "start": 6,
+        "end": 12
+      },
+      {
+        "url": "https://www.youtube.com/shorts/370I95Iinq8",
+        "start": 0,
+        "end": 5
       }
     ]
   },
@@ -653,7 +721,7 @@
       "多來源"
     ],
     "title": "A 防守：聲波斜掛在旋轉門開關（隔牆震）",
-    "description": "🎯 无畏战术大师兄 2:43：樹屋裡很多好位置 —— 首先是傳送門（旋轉門）的側面，對方只要開門就 100% 觸發；門口的雕像臉上也不錯；包點四周隨便放。\n\n影片 0:21：防守樹屋時，把聲波斜著掛在旋轉門的開關上。就算對面靜步開門，也會吃到隔牆震。\n\n⚠ 影片的小地圖會旋轉、解析度低，位置是依畫面推估的，請看影片確認後拖曳修正。\n來源：小奥Sio〈莲华古城学完死了也能拉枪线的钢锁道具〉B 站 2026-09-30（12.05 改版後）\n來源：无畏战术大师兄〈莲华古城钢索道具点位 + 钢索大招〉B 站 2026-05-28（12.05 改版前）",
+    "description": "🎬 YouTube Shorts 印證（Drugsler 2026-09，改版後）：聲波貼在發光的旋轉門框下緣。\n🎯 无畏战术大师兄 2:43：樹屋裡很多好位置 —— 首先是傳送門（旋轉門）的側面，對方只要開門就 100% 觸發；門口的雕像臉上也不錯；包點四周隨便放。\n\n影片 0:21：防守樹屋時，把聲波斜著掛在旋轉門的開關上。就算對面靜步開門，也會吃到隔牆震。\n\n⚠ 影片的小地圖會旋轉、解析度低，位置是依畫面推估的，請看影片確認後拖曳修正。\n來源：小奥Sio〈莲华古城学完死了也能拉枪线的钢锁道具〉B 站 2026-09-30（12.05 改版後）\n來源：无畏战术大师兄〈莲华古城钢索道具点位 + 钢索大招〉B 站 2026-05-28（12.05 改版前）",
     "stand": {
       "x": 0.825,
       "y": 0.505
@@ -674,6 +742,11 @@
         "url": "https://www.bilibili.com/video/BV1F8GX6mEWv",
         "start": 163,
         "end": 183
+      },
+      {
+        "url": "https://www.youtube.com/shorts/_zjb7jK-6XE",
+        "start": 0,
+        "end": 8
       }
     ]
   },
@@ -690,10 +763,11 @@
       "待驗證",
       "佈置",
       "陰點",
-      "隔牆震"
+      "隔牆震",
+      "多來源"
     ],
     "title": "A 防守：聲波掛在樹幹上，隔牆震整個 A Main",
-    "description": "影片 0:31：常規是直接給在 A 大；更好的是掛在樹幹上，會隔牆震滿整個 A 大，而且對面打不掉。\n\n⚠ 影片的小地圖會旋轉、解析度低，位置是依畫面推估的，請看影片確認後拖曳修正。\n來源：小奥Sio〈莲华古城学完死了也能拉枪线的钢锁道具〉B 站 2026-09-30（12.05 改版後）",
+    "description": "🎬 YouTube Shorts 印證（Valor Clips 2026-06「The Most OP Deadlock Trap for Lotus A Tree」）：聲波貼在樹幹底部。\n影片 0:31：常規是直接給在 A 大；更好的是掛在樹幹上，會隔牆震滿整個 A 大，而且對面打不掉。\n\n⚠ 影片的小地圖會旋轉、解析度低，位置是依畫面推估的，請看影片確認後拖曳修正。\n來源：小奥Sio〈莲华古城学完死了也能拉枪线的钢锁道具〉B 站 2026-09-30（12.05 改版後）",
     "stand": {
       "x": 0.745,
       "y": 0.575
@@ -709,6 +783,11 @@
         "url": "https://www.bilibili.com/video/BV1m5a965Enf",
         "start": 31,
         "end": 38
+      },
+      {
+        "url": "https://www.youtube.com/shorts/nTcYST287NI",
+        "start": 0,
+        "end": 8
       }
     ]
   },
@@ -1018,10 +1097,11 @@
     "tags": [
       "待驗證",
       "下包後",
-      "大招"
+      "大招",
+      "多來源"
     ],
     "title": "大招：B 點包下凹槽 → AB 連轉角打整個大坑",
-    "description": "影片 4:26：B 點把包下在凹槽裡面 → 來到 AB 連的轉角處 → 瞄點是洞口水流的頂部，找一個向下的角度開大。\n這樣可以把整個大坑都罩住，對方完全沒地方躲。\n\n⚠ 站位/落點是依字幕與畫面推估的，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈莲华古城钢索道具点位 + 钢索大招〉B 站 2026-05-28（12.05 改版前）",
+    "description": "🎬 YouTube Shorts 印證（Whiskey Gaming 2026-06）：B 預設位置下包後，躲在 A Link 的蓮花門後面，對方一拆包就從門裡開大，畫面顯示 DETECTED TARGET。\n影片 4:26：B 點把包下在凹槽裡面 → 來到 AB 連的轉角處 → 瞄點是洞口水流的頂部，找一個向下的角度開大。\n這樣可以把整個大坑都罩住，對方完全沒地方躲。\n\n⚠ 站位/落點是依字幕與畫面推估的，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈莲华古城钢索道具点位 + 钢索大招〉B 站 2026-05-28（12.05 改版前）",
     "stand": {
       "x": 0.59,
       "y": 0.475
@@ -1037,6 +1117,11 @@
         "url": "https://www.bilibili.com/video/BV1F8GX6mEWv",
         "start": 266,
         "end": 281
+      },
+      {
+        "url": "https://www.youtube.com/shorts/shFhQvLb0RY",
+        "start": 0,
+        "end": 15
       }
     ]
   },
@@ -1386,5 +1471,40 @@
         "y": 0.43
       }
     ]
+  },
+  {
+    "id": "lotus-draft-36",
+    "agent": "deadlock",
+    "ability": "X",
+    "map": "lotus",
+    "side": "attack",
+    "site": "C",
+    "title": "大招 + 聲波連招：C 點瀑布方向",
+    "description": "🎬 SoaR Valorant〈How to Deadlock on Lotus〉2026-06（影片 32 秒起）：在瀑布出來的位置先放聲波，對方被震住時，大招打屋頂彈過去抓人。\n影片前段也示範了 A 點類似的「聲波觸發後，大招彈屋頂」連招，但我從畫面判斷不出確切位置。\n字幕一次只跳一個字，位置是依畫面推估的。\n\n⚠ 站位/落點是推估的，請看影片確認後拖曳修正。",
+    "tags": [
+      "待驗證",
+      "下包後",
+      "大招",
+      "連招"
+    ],
+    "stand": {
+      "x": 0.2,
+      "y": 0.47
+    },
+    "targets": [
+      {
+        "x": 0.29,
+        "y": 0.435
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/qHzYnilyuXg",
+        "start": 30,
+        "end": 44
+      }
+    ],
+    "screenshots": [],
+    "createdAt": "2026-12-20"
   }
 ]
