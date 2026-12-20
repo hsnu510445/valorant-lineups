@@ -24,5 +24,5 @@ export const ABILITY_COLOR: Record<string, string> = {
   X: '#f06292',
 };
 
-/** 目前只開放 Deadlock，之後加角色時改成可選 */
-export const CURRENT_AGENT = 'deadlock';
+/** 網址沒指定角色時（包含舊網址 #ascent）顯示的角色 */
+export const DEFAULT_AGENT = 'deadlock';

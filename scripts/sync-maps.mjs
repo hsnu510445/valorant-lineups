@@ -23,6 +23,16 @@ const AGENTS = [
       Ultimate: { key: 'X', kind: 'throw' }, // Annihilation 在繭難逃
     },
   },
+  {
+    id: 'waylay',
+    uuid: 'df1cb487-4902-002e-5c17-d28e83e78588',
+    abilities: {
+      Grenade: { key: 'C', kind: 'throw' }, // Saturate 浸染
+      Ability1: { key: 'Q', kind: 'throw' }, // Lightspeed 光速：站位 = 起跳點、落點 = 衝刺終點
+      Ability2: { key: 'E', kind: 'place' }, // Refract 折射：放置位置 = 標記、看守點 = 推進後折返前的位置
+      Ultimate: { key: 'X', kind: 'throw' }, // Convergent Paths 聚合之道
+    },
+  },
 ];
 const KEY_ORDER = ['C', 'Q', 'E', 'X'];
 

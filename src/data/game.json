@@ -2045,6 +2045,52 @@
           "icon": "game/agents/deadlock/X.png"
         }
       ]
+    },
+    {
+      "id": "waylay",
+      "name": {
+        "en": "Waylay",
+        "zh": "維蕾"
+      },
+      "icon": "game/agents/waylay/icon.png",
+      "abilities": [
+        {
+          "key": "C",
+          "kind": "throw",
+          "name": {
+            "en": "Saturate",
+            "zh": "浸染"
+          },
+          "icon": "game/agents/waylay/C.png"
+        },
+        {
+          "key": "Q",
+          "kind": "throw",
+          "name": {
+            "en": "Lightspeed",
+            "zh": "光速"
+          },
+          "icon": "game/agents/waylay/Q.png"
+        },
+        {
+          "key": "E",
+          "kind": "place",
+          "name": {
+            "en": "Refract",
+            "zh": "折射"
+          },
+          "icon": "game/agents/waylay/E.png"
+        },
+        {
+          "key": "X",
+          "kind": "throw",
+          "name": {
+            "en": "Convergent Paths",
+            "zh": "聚合之道"
+          },
+          "icon": "game/agents/waylay/X.png"
+        }
+      ]
     }
   ]
 }

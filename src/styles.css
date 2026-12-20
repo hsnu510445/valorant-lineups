@@ -82,14 +82,38 @@ a {
   border-bottom: 1px solid var(--line);
   min-width: 0;
 }
-.brand {
+.agent-tabs {
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
+}
+.agent-tab {
   display: flex;
   align-items: center;
   gap: 10px;
-  flex-shrink: 0;
   line-height: 1.25;
+  text-align: left;
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 4px 8px 4px 4px;
+  opacity: 0.55;
 }
-.brand img {
+.agent-tab:hover {
+  opacity: 0.85;
+  background: var(--bg-3);
+}
+.agent-tab.active {
+  opacity: 1;
+  border-color: var(--line);
+  background: var(--bg-3);
+}
+/* 沒選中的角色只留頭像和名字 */
+.agent-tab:not(.active) .small,
+.agent-tab:not(.active) strong + .muted {
+  display: none;
+}
+.agent-tab img {
   width: 40px;
   height: 40px;
   border-radius: 8px;
@@ -780,7 +804,7 @@ a {
     gap: 6px;
     padding: 8px 12px;
   }
-  .brand img {
+  .agent-tab img {
     width: 32px;
     height: 32px;
   }
@@ -801,13 +825,13 @@ a {
   /* 打開說明時把地圖分頁和篩選列藏起來，空間留給地圖 */
   .app.panel-open .map-tabs,
   .app.panel-open .toolbar,
-  .app.panel-open .brand .small {
+  .app.panel-open .agent-tab .small {
     display: none;
   }
   .app.panel-open .topbar {
     padding: 6px 12px;
   }
-  .app.panel-open .brand img {
+  .app.panel-open .agent-tab img {
     width: 26px;
     height: 26px;
   }

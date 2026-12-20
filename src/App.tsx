@@ -10,7 +10,7 @@ import {
   newEditState,
   type EditState,
 } from './editState';
-import { ABILITY_COLOR, CURRENT_AGENT, SIDE_LABEL, asset, game, getAbility, getAgent, sitesOf, siteLabel } from './game';
+import { ABILITY_COLOR, DEFAULT_AGENT, SIDE_LABEL, asset, game, getAbility, getAgent, sitesOf, siteLabel } from './game';
 import type { Lineup, Point, Side } from './types';
 
 // 編輯器只在 `npm run dev` 時載入；build 時這個分支被移除，線上版不含編輯程式碼
@@ -28,9 +28,13 @@ const SIDES: Side[] = ['attack', 'defense'];
 
 const toggle = <T,>(arr: T[], v: T) => (arr.includes(v) ? arr.filter((x) => x !== v) : [...arr, v]);
 
-function mapFromHash() {
-  const id = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
-  return game.maps.find((m) => m.id === id)?.id ?? game.maps.find((m) => m.id === 'ascent')?.id ?? game.maps[0].id;
+/** 網址 #<角色>/<地圖>，例如 #waylay/ascent；舊網址 #ascent 視為 Deadlock */
+function routeFromHash() {
+  const parts = decodeURIComponent(location.hash.replace(/^#\/?/, '')).split('/');
+  const agentId = parts.length > 1 && getAgent(parts[0]) ? parts[0] : DEFAULT_AGENT;
+  const id = parts[parts.length - 1];
+  const mapId = game.maps.find((m) => m.id === id)?.id ?? game.maps.find((m) => m.id === 'ascent')?.id ?? game.maps[0].id;
+  return { agentId, mapId };
 }
 
 function loadPref<T>(key: string, fallback: T): T {
@@ -50,8 +54,9 @@ function savePref(key: string, v: unknown) {
 }
 
 export default function App() {
-  const agent = getAgent(CURRENT_AGENT)!;
-  const [mapId, setMapId] = useState(mapFromHash);
+  const [route, setRoute] = useState(routeFromHash);
+  const { mapId } = route;
+  const agent = getAgent(route.agentId)!;
   const [lineups, setLineups] = useState<Lineup[]>(initialLineups as Lineup[]);
   const [filters, setFilters] = useState<Filters>(EMPTY_FILTERS);
   // 攻守分開看，一次只顯示一邊
@@ -76,7 +81,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    const onHash = () => setMapId(mapFromHash());
+    const onHash = () => setRoute(routeFromHash());
     addEventListener('hashchange', onHash);
     return () => removeEventListener('hashchange', onHash);
   }, []);
@@ -91,14 +96,15 @@ export default function App() {
   };
   useEffect(() => savePref('showCallouts', showCallouts), [showCallouts]);
 
-  const selectMap = (id: string) => {
-    if (edit && !confirm('正在編輯中，切換地圖會放棄未儲存的內容，確定嗎？')) return;
+  const go = (agentId: string, id: string) => {
+    if (edit && !confirm('正在編輯中，切換會放棄未儲存的內容，確定嗎？')) return;
     setEdit(null);
-    setMapId(id);
+    setRoute({ agentId, mapId: id });
     setSelectedId(null);
-    setFilters((f) => ({ ...f, sites: [], tags: [] }));
-    history.replaceState(null, '', `#${id}`);
+    setFilters((f) => (agentId === agent.id ? { ...f, sites: [], tags: [] } : EMPTY_FILTERS));
+    history.replaceState(null, '', `#${agentId}/${id}`);
   };
+  const selectMap = (id: string) => go(agent.id, id);
 
   const onMap = useMemo(() => lineups.filter((l) => l.map === mapId && l.agent === agent.id), [lineups, mapId, agent.id]);
   const countByMap = useMemo(() => {
@@ -195,13 +201,22 @@ export default function App() {
   return (
     <div className={`app ${selected || edit ? 'panel-open' : ''}`}>
       <header className="topbar">
-        <div className="brand">
-          <img src={asset(agent.icon)} alt="" />
-          <div>
-            <strong>{agent.name.zh}</strong> <span className="muted">{agent.name.en}</span>
-            <div className="muted small">技能點位筆記</div>
-          </div>
-        </div>
+        <nav className="agent-tabs" aria-label="角色">
+          {game.agents.map((a) => (
+            <button
+              key={a.id}
+              className={`agent-tab ${a.id === agent.id ? 'active' : ''}`}
+              aria-current={a.id === agent.id ? 'page' : undefined}
+              onClick={() => a.id !== agent.id && go(a.id, mapId)}
+            >
+              <img src={asset(a.icon)} alt="" />
+              <div>
+                <strong>{a.name.zh}</strong> <span className="muted">{a.name.en}</span>
+                <div className="muted small">{AGENT_SUBTITLE[a.id] ?? '技能點位筆記'}</div>
+              </div>
+            </button>
+          ))}
+        </nav>
         <nav className="map-tabs">
           {game.maps.map((m) => (
             <button key={m.id} className={`map-tab ${m.id === mapId ? 'active' : ''}`} onClick={() => selectMap(m.id)}>
@@ -390,6 +405,12 @@ export default function App() {
     </div>
   );
 }
+
+/** 各角色頁面的副標題 */
+const AGENT_SUBTITLE: Record<string, string> = {
+  deadlock: '技能點位筆記',
+  waylay: '進攻突破點位',
+};
 
 const isMobile = () => matchMedia('(max-width: 820px)').matches;
 
