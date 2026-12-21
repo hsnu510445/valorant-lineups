@@ -1995,13 +1995,13 @@
     "side": "attack",
     "site": "C",
     "title": "大招 + 聲波連招：C 點瀑布方向",
-    "description": "🎬 SoaR Valorant〈How to Deadlock on Lotus〉2026-06（影片 32 秒起）：在瀑布出來的位置先放聲波，對方被震住時，大招打屋頂彈過去抓人。\n影片前段也示範了 A 點類似的「聲波觸發後，大招彈屋頂」連招，但我從畫面判斷不出確切位置。\n字幕一次只跳一個字，位置是依畫面推估的。\n\n⚠ 站位/落點是推估的，請看影片確認後拖曳修正。",
+    "description": "↪ 反彈路徑：反彈點是依影片畫面判斷的大概牆面位置（推估），實際以影片為準。\n在 C 點瀑布旁的柱子後面，大招打向上方屋簷，彈下來抓瀑布那邊的人。\n\n🎬 SoaR Valorant〈How to Deadlock on Lotus〉2026-06（影片 32 秒起）：在瀑布出來的位置先放聲波，對方被震住時，大招打屋頂彈過去抓人。\n影片前段也示範了 A 點類似的「聲波觸發後，大招彈屋頂」連招，但我從畫面判斷不出確切位置。\n字幕一次只跳一個字，位置是依畫面推估的。\n\n⚠ 站位/落點是推估的，請看影片確認後拖曳修正。",
     "tags": [
       "待驗證",
       "下包後",
       "大招",
       "連招",
-      "需畫反彈"
+      "反彈"
     ],
     "stand": {
       "x": 0.2,
@@ -2030,7 +2030,15 @@
         "caption": "落點／效果（YouTube Shorts 0:42）"
       }
     ],
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "bounces": [
+      [
+        {
+          "x": 0.25,
+          "y": 0.425
+        }
+      ]
+    ]
   },
   {
     "id": "ascent-lv-2469",
@@ -10795,18 +10803,18 @@
       "待驗證",
       "佈置",
       "連招",
-      "需畫反彈"
+      "反彈"
     ],
     "title": "A 防守：開局對牆反彈重力網（配 Tejo / Gekko 殺傷技能）",
-    "description": "影片 0:46：開局可以對著這面牆反彈一個捕網，同時讓隊友給一個殺傷技能（Tejo 或 Gekko 都可以），對方很容易中招。\n反彈的牆在哪裡我從字幕判斷不出來，請看影片後用編輯器補畫反彈路徑。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n⚠ 2025-05 的影片，剛好在 C/E 按鍵對調前後，看影片時以技能圖示為準（重力網是圓形、天羅地網是方格）。\n來源：无畏战术大师兄〈日落之城钢索点位教学 钢锁大招点位〉B 站 2025-05-14",
+    "description": "↪ 反彈路徑：反彈點是依影片畫面判斷的大概牆面位置（推估），實際以影片為準。\n站在 A 點綠色隔板旁，對準對面建築牆上陽台下方丟出，網撞牆後落進轉角另一側的 A Main 走道。\n\n影片 0:46：開局可以對著這面牆反彈一個捕網，同時讓隊友給一個殺傷技能（Tejo 或 Gekko 都可以），對方很容易中招。\n反彈的牆在哪裡我從字幕判斷不出來，請看影片後用編輯器補畫反彈路徑。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n⚠ 2025-05 的影片，剛好在 C/E 按鍵對調前後，看影片時以技能圖示為準（重力網是圓形、天羅地網是方格）。\n來源：无畏战术大师兄〈日落之城钢索点位教学 钢锁大招点位〉B 站 2025-05-14",
     "stand": {
-      "x": 0.8392,
-      "y": 0.3665
+      "x": 0.81,
+      "y": 0.4
     },
     "targets": [
       {
-        "x": 0.7656,
-        "y": 0.4735
+        "x": 0.765,
+        "y": 0.49
       }
     ],
     "videos": [
@@ -10815,6 +10823,14 @@
         "start": 46,
         "end": 55
       }
+    ],
+    "bounces": [
+      [
+        {
+          "x": 0.835,
+          "y": 0.475
+        }
+      ]
     ]
   },
   {
@@ -11534,11 +11550,11 @@
     "side": "attack",
     "site": "A",
     "title": "大招：A Dish → A Drop（Attacker A Dish to A Drop, Anti Camper）",
-    "description": "原標題：Attacker A Dish to A Drop, Anti Camper\n從 A Dish（A 雷達盤） 到 A Drop（A 高低差）\n\n步驟（原文）：\n1. Stand in a dish, by the rubble as shown.\n2. Shoot your ult in the middle off the stone slab.\nIt will bounce and hit the wall or floor depending on how high you put it.\nBoth are optimal.\n3. Ult will clear the right side of drop.\nYou now dont have to clear it yourself, but you still have to clear the left, which is much easier. Campers camptured!\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（NINJASOAP，2023-8-5 上傳）https://lineupsvalorant.com/?id=2757",
+    "description": "↪ 反彈路徑：反彈點是依影片畫面判斷的大概牆面位置（推估），實際以影片為準。\n站在 Dish 的碎石旁，大招打在前方石板中間，反彈後抓到 A Drop（原頁截圖 3 的小地圖可以看到軌跡轉折）。\n\n原標題：Attacker A Dish to A Drop, Anti Camper\n從 A Dish（A 雷達盤） 到 A Drop（A 高低差）\n\n步驟（原文）：\n1. Stand in a dish, by the rubble as shown.\n2. Shoot your ult in the middle off the stone slab.\nIt will bounce and hit the wall or floor depending on how high you put it.\nBoth are optimal.\n3. Ult will clear the right side of drop.\nYou now dont have to clear it yourself, but you still have to clear the left, which is much easier. Campers camptured!\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 站位/落點依區域名稱推估，精確位置請看原頁截圖。\n截圖：lineupsvalorant（NINJASOAP，2023-8-5 上傳）https://lineupsvalorant.com/?id=2757",
     "tags": [
       "待驗證",
       "大招",
-      "需畫反彈"
+      "反彈"
     ],
     "stand": {
       "x": 0.6655,
@@ -11565,7 +11581,15 @@
         "caption": "圖 3：It will bounce and hit the wall or floor depending on how high you put it."
       }
     ],
-    "createdAt": "2026-12-20"
+    "createdAt": "2026-12-20",
+    "bounces": [
+      [
+        {
+          "x": 0.7,
+          "y": 0.32
+        }
+      ]
+    ]
   },
   {
     "id": "fracture-lv-2481",
@@ -11745,20 +11769,19 @@
     "side": "attack",
     "site": "A",
     "title": "重力網：A Main → A Site（Attacker: Gravnet From A-belt Into A-sit）",
-    "description": "原標題：Attacker: Gravnet From A-belt Into A-site-tube\n從 A Main 到 A Site（A 據點）\n\n步驟（原文）：\n1. Stand on top of the two gray/orange-striped boxes inside of A-Belt.\n2. Align your crosshair with the placement shown in the picture.\n3. Make an early jump-throw to make sure it lands inside of tube.\n\n\nErrors:\n- If your gravnet lands in front of the tube, you've thrown it to late into your jump.\n- If your gravnet bounces of off tube, you've thrown it to early into your jump.\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 部分區域名稱對不到地圖，位置先標在據點中心，請看截圖修正。\n截圖：lineupsvalorant（67FH，2025-3-9 上傳）https://lineupsvalorant.com/?id=4935",
+    "description": "原標題：Attacker: Gravnet From A-belt Into A-site-tube\n從 A Belt（A 皮帶）到 A 包點的管道\n\n步驟（原文）：\n1. Stand on top of the two gray/orange-striped boxes inside of A-Belt.\n2. Align your crosshair with the placement shown in the picture.\n3. Make an early jump-throw to make sure it lands inside of tube.\n\n\nErrors:\n- If your gravnet lands in front of the tube, you've thrown it to late into your jump.\n- If your gravnet bounces of off tube, you've thrown it to early into your jump.\n\n⚠ 這是 2025 年中以前的點位，當時重力網是 C 鍵、天羅地網是 E 鍵（現在相反），瞄點用的技能列圖示位置也可能不同。\n⚠ 部分區域名稱對不到地圖，位置先標在據點中心，請看截圖修正。\n截圖：lineupsvalorant（67FH，2025-3-9 上傳）https://lineupsvalorant.com/?id=4935",
     "tags": [
       "待驗證",
-      "跳投",
-      "需畫反彈"
+      "跳投"
     ],
     "stand": {
-      "x": 0.6906,
-      "y": 0.7655
+      "x": 0.399,
+      "y": 0.823
     },
     "targets": [
       {
-        "x": 0.6906,
-        "y": 0.7655
+        "x": 0.69,
+        "y": 0.77
       }
     ],
     "videos": [],
@@ -14379,10 +14402,10 @@
       "待驗證",
       "大招",
       "下包後",
-      "需畫反彈"
+      "反彈"
     ],
     "title": "大招守包（B 大方向）：貼牆角瞄下面那層瓦片，利用反彈",
-    "description": "影片 4:05：如果在 B 大方向，千萬不要直接去抓，因為射程的原因會差一點導致失敗。辦法是貼住這個牆角，準心對準下面這層瓦片，因為有反彈的存在就能抓到（別管這設定合不合理，能用就行）。\n反彈點請看影片後用編輯器補畫。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈新深海明珠钢锁教学 钢索道具点位钢索大招〉B 站 2025-11-17（27 萬播放）",
+    "description": "↪ 反彈路徑：反彈點是依影片畫面判斷的大概牆面位置（推估），實際以影片為準。\n貼住 B 大的牆角，準心對準建築下層瓦片開大，大招撞屋頂往下彈進 B 包點箱子區（直接打射程不夠）。\n\n影片 4:05：如果在 B 大方向，千萬不要直接去抓，因為射程的原因會差一點導致失敗。辦法是貼住這個牆角，準心對準下面這層瓦片，因為有反彈的存在就能抓到（別管這設定合不合理，能用就行）。\n反彈點請看影片後用編輯器補畫。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈新深海明珠钢锁教学 钢索道具点位钢索大招〉B 站 2025-11-17（27 萬播放）",
     "stand": {
       "x": 0.1395,
       "y": 0.5792
@@ -14405,6 +14428,14 @@
         "start": 245,
         "end": 268
       }
+    ],
+    "bounces": [
+      [
+        {
+          "x": 0.165,
+          "y": 0.49
+        }
+      ]
     ]
   },
   {
@@ -14864,18 +14895,18 @@
       "待驗證",
       "進點",
       "跳投",
-      "需畫反彈"
+      "反彈"
     ],
     "title": "B 進攻：重力網瞄白色三角形頂部，在城牆上彈一下覆蓋右邊",
-    "description": "影片 3:22：另一邊的點位也有。把準心移到下面這個白色三角形的頂部，一樣原地跳投，這顆雷會在城牆上彈一下，然後覆蓋右邊的區域。\n反彈點請看影片後用編輯器補畫。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈新微风岛屿钢锁道具点位 钢索大招教学〉B 站 2026-01-20",
+    "description": "↪ 反彈路徑：反彈點是依影片畫面判斷的大概牆面位置（推估），實際以影片為準。\n從 B Main 朝左邊的城牆跳投，網撞到城牆後往右彈，落在 B 包點右側。\n\n影片 3:22：另一邊的點位也有。把準心移到下面這個白色三角形的頂部，一樣原地跳投，這顆雷會在城牆上彈一下，然後覆蓋右邊的區域。\n反彈點請看影片後用編輯器補畫。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n來源：无畏战术大师兄〈新微风岛屿钢锁道具点位 钢索大招教学〉B 站 2026-01-20",
     "stand": {
       "x": 0.1862,
       "y": 0.5267
     },
     "targets": [
       {
-        "x": 0.096,
-        "y": 0.289
+        "x": 0.15,
+        "y": 0.3
       }
     ],
     "v": [
@@ -14890,6 +14921,14 @@
         "start": 202,
         "end": 215
       }
+    ],
+    "bounces": [
+      [
+        {
+          "x": 0.085,
+          "y": 0.4
+        }
+      ]
     ]
   },
   {
@@ -15396,10 +15435,10 @@
       "待驗證",
       "大招",
       "下包後",
-      "需畫反彈"
+      "反彈"
     ],
     "title": "大招守包：雪人方向反彈一次 / 瞄天花板交叉點（像撞球翻袋）",
-    "description": "影片 3:37：雪人方向更簡單，反彈一次就可以：\n1. 靠住自家這邊的繩索，準心對準天花板上這個交叉點（3:44）\n2. 貼住這面牆，瞄準天花板上的這個交叉點（3:56）\n3. 樓梯方向：還是找到牆上的這個點（4:10）\n這些位置的容錯都很高，稍微偏一點沒關係。這種打法適合在有屋頂和牆壁的地方用，可以把它想像成撞球裡的「翻袋」，熟練以後不用記點位，憑感覺抓也差不多。\n反彈點請看影片後用編輯器補畫。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n⚠ 2025-03 的影片在按鍵對調以前：當時重力網是 C、天羅地網是 E，影片說的「E 技能圖示」是當時天羅地網的位置。\n來源：无畏战术大师兄〈森寒冬港钢锁教学 最强哨位钢索〉B 站 2025-03-24",
+    "description": "↪ 反彈路徑：反彈點是依影片畫面判斷的大概牆面位置（推估），實際以影片為準。\n在 B 點室內對準天花板的交叉點開大，大招撞天花板後往下彈進包點（俯視圖上幾乎是直線，轉折點在天花板）。\n\n影片 3:37：雪人方向更簡單，反彈一次就可以：\n1. 靠住自家這邊的繩索，準心對準天花板上這個交叉點（3:44）\n2. 貼住這面牆，瞄準天花板上的這個交叉點（3:56）\n3. 樓梯方向：還是找到牆上的這個點（4:10）\n這些位置的容錯都很高，稍微偏一點沒關係。這種打法適合在有屋頂和牆壁的地方用，可以把它想像成撞球裡的「翻袋」，熟練以後不用記點位，憑感覺抓也差不多。\n反彈點請看影片後用編輯器補畫。\n\n⚠ 站位/落點依字幕與畫面推估，請看影片確認後拖曳修正。\n⚠ 2025-03 的影片在按鍵對調以前：當時重力網是 C、天羅地網是 E，影片說的「E 技能圖示」是當時天羅地網的位置。\n來源：无畏战术大师兄〈森寒冬港钢锁教学 最强哨位钢索〉B 站 2025-03-24",
     "stand": {
       "x": 0.745,
       "y": 0.143
@@ -15422,6 +15461,14 @@
         "start": 217,
         "end": 266
       }
+    ],
+    "bounces": [
+      [
+        {
+          "x": 0.7,
+          "y": 0.16
+        }
+      ]
     ]
   },
   {
