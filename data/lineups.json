@@ -24061,5 +24061,1145 @@
       }
     ],
     "createdAt": "2026-12-21"
+  },
+  {
+    "id": "corrode-yt-01",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-yt-01-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:10）"
+      },
+      {
+        "src": "screenshots/corrode-yt-01-v2.webp",
+        "caption": "落點／效果（影片 0:16）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "C",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "牆"
+    ],
+    "title": "天羅地網：B Main → B Link（擋中路補防）",
+    "description": "影片 0:07：站在 B Main，準心對準前方高牆上緣的固定點丟出天羅地網，網子會落在 B Link 把中路過來的補防擋住。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Corrode Guide (Best Setups & Lineups) – 2025!〉YouTube 2025-09-04",
+    "stand": {
+      "x": 0.56,
+      "y": 0.73
+    },
+    "targets": [
+      {
+        "x": 0.38,
+        "y": 0.63
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=YZrJYIypNvA",
+        "start": 7,
+        "end": 18
+      }
+    ]
+  },
+  {
+    "id": "corrode-yt-02",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-yt-02-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:19）"
+      },
+      {
+        "src": "screenshots/corrode-yt-02-v2.webp",
+        "caption": "落點／效果（影片 0:23）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "C",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "牆"
+    ],
+    "title": "天羅地網：A 包點 → A Yard 走道",
+    "description": "影片 0:18：在 A 包點對準牆上的圓形通風口附近丟出，網子落在 A Yard 的拱門走道，封住從 A Yard 進點的路。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Corrode Guide (Best Setups & Lineups) – 2025!〉YouTube 2025-09-04",
+    "stand": {
+      "x": 0.38,
+      "y": 0.29
+    },
+    "targets": [
+      {
+        "x": 0.45,
+        "y": 0.23
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=YZrJYIypNvA",
+        "start": 18,
+        "end": 26
+      }
+    ]
+  },
+  {
+    "id": "corrode-yt-03",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-yt-03-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:29）"
+      },
+      {
+        "src": "screenshots/corrode-yt-03-v2.webp",
+        "caption": "落點／效果（影片 0:34）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "跳投",
+      "開局"
+    ],
+    "title": "重力網：B Lobby 跳投 → B 包點",
+    "description": "影片 0:26：買槍階段就能在 B Lobby 準備：對準建築屋簷上的定點，跳起來丟重力網（影片有顯示按鍵提示），網子越過 B Main 落進 B 包點。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Corrode Guide (Best Setups & Lineups) – 2025!〉YouTube 2025-09-04",
+    "stand": {
+      "x": 0.69,
+      "y": 0.65
+    },
+    "targets": [
+      {
+        "x": 0.43,
+        "y": 0.73
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=YZrJYIypNvA",
+        "start": 26,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "id": "corrode-yt-04",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-yt-04-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:39）"
+      },
+      {
+        "src": "screenshots/corrode-yt-04-v2.webp",
+        "caption": "落點／效果（影片 0:43）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進攻"
+    ],
+    "title": "重力網：A Lobby → A Main 出口",
+    "description": "影片 0:37：在 A Lobby 牆邊，準心對準遠處吊車結構的定點丟出，重力網落在 A Main 出口的箱子前，把躲在那裡的防守方吸出來。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Corrode Guide (Best Setups & Lineups) – 2025!〉YouTube 2025-09-04",
+    "stand": {
+      "x": 0.6709,
+      "y": 0.2549
+    },
+    "targets": [
+      {
+        "x": 0.55,
+        "y": 0.15
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=YZrJYIypNvA",
+        "start": 37,
+        "end": 46
+      }
+    ]
+  },
+  {
+    "id": "corrode-yt-05",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-yt-05-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:52）"
+      },
+      {
+        "src": "screenshots/corrode-yt-05-v2.webp",
+        "caption": "落點／效果（影片 0:54）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進攻"
+    ],
+    "title": "重力網：A Main → A 包點入口拱門",
+    "description": "影片 0:46：從 A Main 往包點方向，對著拱門上方丟出，重力網落在進 A 包點的拱門下，清門後近點。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Corrode Guide (Best Setups & Lineups) – 2025!〉YouTube 2025-09-04",
+    "stand": {
+      "x": 0.58,
+      "y": 0.14
+    },
+    "targets": [
+      {
+        "x": 0.47,
+        "y": 0.17
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=YZrJYIypNvA",
+        "start": 46,
+        "end": 55
+      }
+    ]
+  },
+  {
+    "id": "corrode-yt-06",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-yt-06-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:57）"
+      },
+      {
+        "src": "screenshots/corrode-yt-06-v2.webp",
+        "caption": "落點／效果（影片 1:10）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "Q",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：聲波貼 B 大入口牆",
+    "description": "影片 0:55：B 點佈置第一步：聲波貼在 B 包點靠 B Main 入口的牆上，對方一從拱門進來就會被震，影片示範震到後直接擊殺。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Corrode Guide (Best Setups & Lineups) – 2025!〉YouTube 2025-09-04",
+    "stand": {
+      "x": 0.47,
+      "y": 0.73
+    },
+    "targets": [
+      {
+        "x": 0.53,
+        "y": 0.73
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=YZrJYIypNvA",
+        "start": 55,
+        "end": 72
+      }
+    ]
+  },
+  {
+    "id": "corrode-yt-07",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-yt-07-v1.webp",
+        "caption": "瞄準／站位畫面（影片 1:13）"
+      },
+      {
+        "src": "screenshots/corrode-yt-07-v2.webp",
+        "caption": "落點／效果（影片 1:17）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "Q",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：聲波放箱子看 B Link",
+    "description": "影片 1:12：B 點佈置第二個聲波：放在 B 包點的箱子上，對著 B Link，中路繞過來的人會被震（影片 1:17 示範）。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Corrode Guide (Best Setups & Lineups) – 2025!〉YouTube 2025-09-04",
+    "stand": {
+      "x": 0.4,
+      "y": 0.68
+    },
+    "targets": [
+      {
+        "x": 0.38,
+        "y": 0.63
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=YZrJYIypNvA",
+        "start": 72,
+        "end": 79
+      }
+    ]
+  },
+  {
+    "id": "corrode-yt-08",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-yt-08-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:58）"
+      },
+      {
+        "src": "screenshots/corrode-yt-08-v2.webp",
+        "caption": "落點／效果（影片 1:03）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "C",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "牆",
+      "佈置"
+    ],
+    "title": "B 防守：天羅地網 B 包點 → B 大入口",
+    "description": "影片 0:58：在 B 包點牆邊把天羅地網丟到 B Main 入口的箱子旁，配合聲波拖住 B 大進攻。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Corrode Guide (Best Setups & Lineups) – 2025!〉YouTube 2025-09-04",
+    "stand": {
+      "x": 0.43,
+      "y": 0.73
+    },
+    "targets": [
+      {
+        "x": 0.53,
+        "y": 0.73
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=YZrJYIypNvA",
+        "start": 58,
+        "end": 64
+      }
+    ]
+  },
+  {
+    "id": "corrode-yt-09",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-yt-09-v1.webp",
+        "caption": "瞄準／站位畫面（影片 1:20）"
+      },
+      {
+        "src": "screenshots/corrode-yt-09-v2.webp",
+        "caption": "落點／效果（影片 1:21）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：聲波放 A Yard / A Pocket 箱子",
+    "description": "影片 1:19：A 點佈置：聲波放在 A Yard 與 A Pocket 的箱子上，看 A Main 出來的路。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Corrode Guide (Best Setups & Lineups) – 2025!〉YouTube 2025-09-04",
+    "stand": {
+      "x": 0.44,
+      "y": 0.2
+    },
+    "targets": [
+      {
+        "x": 0.5,
+        "y": 0.17
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=YZrJYIypNvA",
+        "start": 79,
+        "end": 90
+      }
+    ]
+  },
+  {
+    "id": "corrode-yt-10",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-yt-10-v1.webp",
+        "caption": "瞄準／站位畫面（影片 1:30）"
+      },
+      {
+        "src": "screenshots/corrode-yt-10-v2.webp",
+        "caption": "落點／效果（影片 1:39）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：聲波貼 A Link 牆",
+    "description": "影片 1:30：A 點佈置：另一個聲波貼在 A Link 的牆上，防中路從 A Link 摸過來。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Corrode Guide (Best Setups & Lineups) – 2025!〉YouTube 2025-09-04",
+    "stand": {
+      "x": 0.41,
+      "y": 0.41
+    },
+    "targets": [
+      {
+        "x": 0.4482,
+        "y": 0.4775
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=YZrJYIypNvA",
+        "start": 90,
+        "end": 101
+      }
+    ]
+  },
+  {
+    "id": "corrode-yt-11",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-yt-11-v1.webp",
+        "caption": "瞄準／站位畫面（影片 2:00）"
+      },
+      {
+        "src": "screenshots/corrode-yt-11-v2.webp",
+        "caption": "落點／效果（影片 2:05）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "下包後",
+      "隔牆"
+    ],
+    "title": "大招守包：B Main 瞄牆上藤蔓 → 抓 B 包點拆包",
+    "description": "影片 1:47：B 包點常規位下包後退到 B Main 牆後，準心對準高牆上那串藤蔓的頂端開大，大招越過牆抓到拆包的人。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Corrode Guide (Best Setups & Lineups) – 2025!〉YouTube 2025-09-04",
+    "stand": {
+      "x": 0.55,
+      "y": 0.73
+    },
+    "targets": [
+      {
+        "x": 0.41,
+        "y": 0.73
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=YZrJYIypNvA",
+        "start": 107,
+        "end": 127
+      }
+    ]
+  },
+  {
+    "id": "corrode-yt-12",
+    "agent": "deadlock",
+    "map": "corrode",
+    "screenshots": [
+      {
+        "src": "screenshots/corrode-yt-12-v1.webp",
+        "caption": "瞄準／站位畫面（影片 2:16）"
+      },
+      {
+        "src": "screenshots/corrode-yt-12-v2.webp",
+        "caption": "落點／效果（影片 2:09）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "下包後"
+    ],
+    "title": "大招守包：A Main 瞄拱門上圓孔 → 抓 A 包點拆包",
+    "description": "影片 2:07：A 包點下包後退到 A Main 的箱子旁，準心對準拱門上方的圓孔開大，大招穿過拱門抓到拆包的人（影片開頭 2:08 有效果）。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Corrode Guide (Best Setups & Lineups) – 2025!〉YouTube 2025-09-04",
+    "stand": {
+      "x": 0.57,
+      "y": 0.15
+    },
+    "targets": [
+      {
+        "x": 0.38,
+        "y": 0.2
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=YZrJYIypNvA",
+        "start": 127,
+        "end": 142
+      }
+    ]
+  },
+  {
+    "id": "split-yt-01",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [
+      {
+        "src": "screenshots/split-yt-01-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:14）"
+      },
+      {
+        "src": "screenshots/split-yt-01-v2.webp",
+        "caption": "落點／效果（影片 0:20）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "title": "重力網：A Lobby 角落 → A 包點中間箱子",
+    "description": "影片 0:09：站在 A Lobby 角落，準心先對 Crown Coffee 招牌上方的植栽、再抬到建築邊緣的定點，跳投重力網，落在 A 包點中間的藍色螢幕箱子旁。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Split Guide (Best Setups, Lineups & INSANE Ults)〉YouTube 2025-10-31",
+    "stand": {
+      "x": 0.62,
+      "y": 0.15
+    },
+    "targets": [
+      {
+        "x": 0.3,
+        "y": 0.19
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=q_XmbfmVbOU",
+        "start": 9,
+        "end": 21
+      }
+    ]
+  },
+  {
+    "id": "split-yt-02",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [
+      {
+        "src": "screenshots/split-yt-02-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:24）"
+      },
+      {
+        "src": "screenshots/split-yt-02-v2.webp",
+        "caption": "落點／效果（影片 0:30）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "title": "重力網：A Lobby 門邊 → A 包點箱子後",
+    "description": "影片 0:21：換到 A Lobby 門邊植栽旁，用同樣的跳投方式，重力網落在 A 包點箱子後方。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Split Guide (Best Setups, Lineups & INSANE Ults)〉YouTube 2025-10-31",
+    "stand": {
+      "x": 0.6,
+      "y": 0.17
+    },
+    "targets": [
+      {
+        "x": 0.292,
+        "y": 0.1709
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=q_XmbfmVbOU",
+        "start": 21,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "id": "split-yt-03",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [
+      {
+        "src": "screenshots/split-yt-03-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:35）"
+      },
+      {
+        "src": "screenshots/split-yt-03-v2.webp",
+        "caption": "落點／效果（影片 0:40）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "進攻"
+    ],
+    "title": "重力網：A Lobby 咖啡店門口 → A Ramps 門口",
+    "description": "影片 0:31：站在 Crown Coffee 門口，對準招牌上方丟出，重力網落在 A Ramps 進 A 包點的門口。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Split Guide (Best Setups, Lineups & INSANE Ults)〉YouTube 2025-10-31",
+    "stand": {
+      "x": 0.624,
+      "y": 0.1826
+    },
+    "targets": [
+      {
+        "x": 0.44,
+        "y": 0.35
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=q_XmbfmVbOU",
+        "start": 31,
+        "end": 41
+      }
+    ]
+  },
+  {
+    "id": "split-yt-04",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [
+      {
+        "src": "screenshots/split-yt-04-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:44）"
+      },
+      {
+        "src": "screenshots/split-yt-04-v2.webp",
+        "caption": "落點／效果（影片 0:50）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "跳投"
+    ],
+    "title": "重力網：B Lobby → B 包點",
+    "description": "影片 0:41：在 B Lobby 牆邊，準心對準粉紅大樓上的直式招牌，跳投重力網（影片按鍵提示），網子落進 B 包點。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Split Guide (Best Setups, Lineups & INSANE Ults)〉YouTube 2025-10-31",
+    "stand": {
+      "x": 0.68,
+      "y": 0.79
+    },
+    "targets": [
+      {
+        "x": 0.32,
+        "y": 0.84
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=q_XmbfmVbOU",
+        "start": 41,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "id": "split-yt-05",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [
+      {
+        "src": "screenshots/split-yt-05-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:57）"
+      },
+      {
+        "src": "screenshots/split-yt-05-v2.webp",
+        "caption": "落點／效果（影片 1:04）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "跳投",
+      "右鍵"
+    ],
+    "title": "重力網：B Lobby 角落右鍵跳投 → B 包點後方",
+    "description": "影片 0:51：B Lobby 雜物堆旁的角落，準心對準牆頂的定點，用右鍵（低拋）加跳的方式丟出，重力網落到 B 包點後方。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Split Guide (Best Setups, Lineups & INSANE Ults)〉YouTube 2025-10-31",
+    "stand": {
+      "x": 0.71,
+      "y": 0.82
+    },
+    "targets": [
+      {
+        "x": 0.2607,
+        "y": 0.9131
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=q_XmbfmVbOU",
+        "start": 51,
+        "end": 65
+      }
+    ]
+  },
+  {
+    "id": "split-yt-06",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [
+      {
+        "src": "screenshots/split-yt-06-v1.webp",
+        "caption": "瞄準／站位畫面（影片 1:10）"
+      },
+      {
+        "src": "screenshots/split-yt-06-v2.webp",
+        "caption": "落點／效果（影片 1:14）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "E",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "防守"
+    ],
+    "title": "重力網：A Rafters → A Main 出口",
+    "description": "影片 1:05：防守方站在 A Rafters，對準 Crown 招牌上方丟出，重力網落在 A Main 出口植栽旁，打斷 A 大進攻。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Split Guide (Best Setups, Lineups & INSANE Ults)〉YouTube 2025-10-31",
+    "stand": {
+      "x": 0.34,
+      "y": 0.26
+    },
+    "targets": [
+      {
+        "x": 0.45,
+        "y": 0.2
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=q_XmbfmVbOU",
+        "start": 65,
+        "end": 75
+      }
+    ]
+  },
+  {
+    "id": "split-yt-07",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [
+      {
+        "src": "screenshots/split-yt-07-v1.webp",
+        "caption": "瞄準／站位畫面（影片 1:16）"
+      },
+      {
+        "src": "screenshots/split-yt-07-v2.webp",
+        "caption": "落點／效果（影片 1:18）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：聲波貼 A 包點牆看 Ramps",
+    "description": "影片 1:15：A 點佈置：聲波貼在 A 包點靠 Ramps 的牆上（寫著「プラザ」的牆下方），看從 Ramps 上來的人。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Split Guide (Best Setups, Lineups & INSANE Ults)〉YouTube 2025-10-31",
+    "stand": {
+      "x": 0.38,
+      "y": 0.32
+    },
+    "targets": [
+      {
+        "x": 0.44,
+        "y": 0.34
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=q_XmbfmVbOU",
+        "start": 75,
+        "end": 82
+      }
+    ]
+  },
+  {
+    "id": "split-yt-08",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [
+      {
+        "src": "screenshots/split-yt-08-v1.webp",
+        "caption": "瞄準／站位畫面（影片 1:30）"
+      },
+      {
+        "src": "screenshots/split-yt-08-v2.webp",
+        "caption": "落點／效果（影片 1:31）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "Q",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "A 防守：聲波放 A Tower 門口看 Mid Vent",
+    "description": "影片 1:29：A 點佈置：聲波放在 A Tower 的門框，對著 Mid Vent 防中路摸上來。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Split Guide (Best Setups, Lineups & INSANE Ults)〉YouTube 2025-10-31",
+    "stand": {
+      "x": 0.34,
+      "y": 0.36
+    },
+    "targets": [
+      {
+        "x": 0.4,
+        "y": 0.43
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=q_XmbfmVbOU",
+        "start": 89,
+        "end": 92
+      }
+    ]
+  },
+  {
+    "id": "split-yt-09",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [
+      {
+        "src": "screenshots/split-yt-09-v1.webp",
+        "caption": "瞄準／站位畫面（影片 1:32）"
+      },
+      {
+        "src": "screenshots/split-yt-09-v2.webp",
+        "caption": "落點／效果（影片 1:34）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "C",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "牆",
+      "佈置"
+    ],
+    "title": "A 防守：天羅地網丟 Mid Vent",
+    "description": "影片 1:32：在 A Tower 往 Mid Vent 的出口把天羅地網丟下去，封住 Mid Vent 往 A 的路。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Split Guide (Best Setups, Lineups & INSANE Ults)〉YouTube 2025-10-31",
+    "stand": {
+      "x": 0.37,
+      "y": 0.4
+    },
+    "targets": [
+      {
+        "x": 0.41,
+        "y": 0.46
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=q_XmbfmVbOU",
+        "start": 92,
+        "end": 95
+      }
+    ]
+  },
+  {
+    "id": "split-yt-10",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [
+      {
+        "src": "screenshots/split-yt-10-v1.webp",
+        "caption": "瞄準／站位畫面（影片 1:38）"
+      },
+      {
+        "src": "screenshots/split-yt-10-v2.webp",
+        "caption": "落點／效果（影片 1:40）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "E",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "防守"
+    ],
+    "title": "重力網：A Tower → A Ramps",
+    "description": "影片 1:35：在 A Tower 箱子旁拿重力網，丟向 A Ramps 進點的位置。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Split Guide (Best Setups, Lineups & INSANE Ults)〉YouTube 2025-10-31",
+    "stand": {
+      "x": 0.3,
+      "y": 0.32
+    },
+    "targets": [
+      {
+        "x": 0.44,
+        "y": 0.34
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=q_XmbfmVbOU",
+        "start": 95,
+        "end": 101
+      }
+    ]
+  },
+  {
+    "id": "split-yt-11",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [
+      {
+        "src": "screenshots/split-yt-11-v1.webp",
+        "caption": "瞄準／站位畫面（影片 1:41）"
+      },
+      {
+        "src": "screenshots/split-yt-11-v2.webp",
+        "caption": "落點／效果（影片 1:43）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "Q",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：聲波貼 B 包點看 B Main",
+    "description": "影片 1:41：B 點佈置：聲波貼在 B 包點牆上，對著 B Main（B Garage 方向）進來的路。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Split Guide (Best Setups, Lineups & INSANE Ults)〉YouTube 2025-10-31",
+    "stand": {
+      "x": 0.3486,
+      "y": 0.8408
+    },
+    "targets": [
+      {
+        "x": 0.4385,
+        "y": 0.8604
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=q_XmbfmVbOU",
+        "start": 101,
+        "end": 105
+      }
+    ]
+  },
+  {
+    "id": "split-yt-12",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [
+      {
+        "src": "screenshots/split-yt-12-v1.webp",
+        "caption": "瞄準／站位畫面（影片 1:45）"
+      },
+      {
+        "src": "screenshots/split-yt-12-v2.webp",
+        "caption": "落點／效果（影片 1:47）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "C",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "牆",
+      "佈置"
+    ],
+    "title": "B 防守：天羅地網 Mid Mail → B Tower",
+    "description": "影片 1:44：從 Mid Mail 往下丟天羅地網，網子落在 B Tower／B Rafters 下方，擋中路壓 B。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Split Guide (Best Setups, Lineups & INSANE Ults)〉YouTube 2025-10-31",
+    "stand": {
+      "x": 0.43,
+      "y": 0.6
+    },
+    "targets": [
+      {
+        "x": 0.4,
+        "y": 0.71
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=q_XmbfmVbOU",
+        "start": 104,
+        "end": 109
+      }
+    ]
+  },
+  {
+    "id": "split-yt-13",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [
+      {
+        "src": "screenshots/split-yt-13-v1.webp",
+        "caption": "瞄準／站位畫面（影片 1:55）"
+      },
+      {
+        "src": "screenshots/split-yt-13-v2.webp",
+        "caption": "落點／效果（影片 1:56）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "Q",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "佈置"
+    ],
+    "title": "B 防守：聲波放 B Tower 門口看 Mid Mail",
+    "description": "影片 1:55：B 點佈置：聲波放在 B Tower 的門口，對著 Mid Mail 下來的樓梯。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Split Guide (Best Setups, Lineups & INSANE Ults)〉YouTube 2025-10-31",
+    "stand": {
+      "x": 0.4,
+      "y": 0.66
+    },
+    "targets": [
+      {
+        "x": 0.43,
+        "y": 0.6
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=q_XmbfmVbOU",
+        "start": 115,
+        "end": 118
+      }
+    ]
+  },
+  {
+    "id": "split-yt-14",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [
+      {
+        "src": "screenshots/split-yt-14-v1.webp",
+        "caption": "瞄準／站位畫面（影片 2:22）"
+      },
+      {
+        "src": "screenshots/split-yt-14-v2.webp",
+        "caption": "落點／效果（影片 2:26）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "下包後"
+    ],
+    "title": "大招守包：A Main 瞄 KINGDOM 牆角上緣 → 抓 A 包點拆包",
+    "description": "影片 2:08：A 包點靠樓梯下包後退到 A Main，站在 KINGDOM 字樣的牆角，準心對準牆角上緣開大，大招翻過去抓到拆包的人（影片 2:08 有效果）。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Split Guide (Best Setups, Lineups & INSANE Ults)〉YouTube 2025-10-31",
+    "stand": {
+      "x": 0.5,
+      "y": 0.21
+    },
+    "targets": [
+      {
+        "x": 0.31,
+        "y": 0.21
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=q_XmbfmVbOU",
+        "start": 128,
+        "end": 150
+      }
+    ]
+  },
+  {
+    "id": "split-yt-15",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [
+      {
+        "src": "screenshots/split-yt-15-v1.webp",
+        "caption": "瞄準／站位畫面（影片 2:36）"
+      },
+      {
+        "src": "screenshots/split-yt-15-v2.webp",
+        "caption": "落點／效果（影片 2:40）"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "下包後"
+    ],
+    "title": "大招守包：B Lobby 瞄粉紅大樓招牌 → 抓 B 包點拆包",
+    "description": "影片 2:30：B 包點下包後退到 B Lobby 牆後，準心對準粉紅大樓的紅色招牌開大，大招越過去抓到拆包的人。\n\n⚠ 影片沒有字幕、旁白讀不到，站位／落點是依畫面與小地圖推估，請看影片確認後拖曳修正。\n來源：CoachCow〈NEW Deadlock Split Guide (Best Setups, Lineups & INSANE Ults)〉YouTube 2025-10-31",
+    "stand": {
+      "x": 0.67,
+      "y": 0.8
+    },
+    "targets": [
+      {
+        "x": 0.32,
+        "y": 0.84
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=q_XmbfmVbOU",
+        "start": 150,
+        "end": 165
+      }
+    ]
   }
 ]
