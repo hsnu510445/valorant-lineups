@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-20",
+  "syncedAt": "2026-12-25",
   "maps": [
     {
       "id": "abyss",
@@ -2089,6 +2089,282 @@
             "zh": "聚合之道"
           },
           "icon": "game/agents/waylay/X.png"
+        }
+      ]
+    },
+    {
+      "id": "fade",
+      "name": {
+        "en": "Fade",
+        "zh": "菲德"
+      },
+      "icon": "game/agents/fade/icon.png",
+      "abilities": [
+        {
+          "key": "C",
+          "kind": "throw",
+          "name": {
+            "en": "Prowler",
+            "zh": "潛行夢魔"
+          },
+          "icon": "game/agents/fade/C.png"
+        },
+        {
+          "key": "Q",
+          "kind": "throw",
+          "name": {
+            "en": "Seize",
+            "zh": "咒縛夢魘"
+          },
+          "icon": "game/agents/fade/Q.png"
+        },
+        {
+          "key": "E",
+          "kind": "throw",
+          "name": {
+            "en": "Haunt",
+            "zh": "惡夢幽魂"
+          },
+          "icon": "game/agents/fade/E.png"
+        },
+        {
+          "key": "X",
+          "kind": "throw",
+          "name": {
+            "en": "Nightfall",
+            "zh": "夜幕降臨"
+          },
+          "icon": "game/agents/fade/X.png"
+        }
+      ]
+    },
+    {
+      "id": "sova",
+      "name": {
+        "en": "Sova",
+        "zh": "蘇法"
+      },
+      "icon": "game/agents/sova/icon.png",
+      "abilities": [
+        {
+          "key": "C",
+          "kind": "throw",
+          "name": {
+            "en": "Owl Drone",
+            "zh": "夜梟無人機"
+          },
+          "icon": "game/agents/sova/C.png"
+        },
+        {
+          "key": "Q",
+          "kind": "throw",
+          "name": {
+            "en": "Shock Bolt",
+            "zh": "震波箭"
+          },
+          "icon": "game/agents/sova/Q.png"
+        },
+        {
+          "key": "E",
+          "kind": "throw",
+          "name": {
+            "en": "Recon Bolt",
+            "zh": "偵察箭"
+          },
+          "icon": "game/agents/sova/E.png"
+        },
+        {
+          "key": "X",
+          "kind": "throw",
+          "name": {
+            "en": "Hunter's Fury",
+            "zh": "獵者之怒"
+          },
+          "icon": "game/agents/sova/X.png"
+        }
+      ]
+    },
+    {
+      "id": "brimstone",
+      "name": {
+        "en": "Brimstone",
+        "zh": "布史東"
+      },
+      "icon": "game/agents/brimstone/icon.png",
+      "abilities": [
+        {
+          "key": "C",
+          "kind": "throw",
+          "name": {
+            "en": "Stim Beacon",
+            "zh": "激勵信號"
+          },
+          "icon": "game/agents/brimstone/C.png"
+        },
+        {
+          "key": "Q",
+          "kind": "throw",
+          "name": {
+            "en": "Incendiary",
+            "zh": "灼人燃彈"
+          },
+          "icon": "game/agents/brimstone/Q.png"
+        },
+        {
+          "key": "E",
+          "kind": "place",
+          "name": {
+            "en": "Sky Smoke",
+            "zh": "垂天煙幕"
+          },
+          "icon": "game/agents/brimstone/E.png"
+        },
+        {
+          "key": "X",
+          "kind": "place",
+          "name": {
+            "en": "Orbital Strike",
+            "zh": "衛星空襲"
+          },
+          "icon": "game/agents/brimstone/X.png"
+        }
+      ]
+    },
+    {
+      "id": "cypher",
+      "name": {
+        "en": "Cypher",
+        "zh": "瑟符"
+      },
+      "icon": "game/agents/cypher/icon.png",
+      "abilities": [
+        {
+          "key": "C",
+          "kind": "place",
+          "name": {
+            "en": "Trapwire",
+            "zh": "陷阱絆索"
+          },
+          "icon": "game/agents/cypher/C.png"
+        },
+        {
+          "key": "Q",
+          "kind": "throw",
+          "name": {
+            "en": "Cyber Cage",
+            "zh": "網戰牢籠"
+          },
+          "icon": "game/agents/cypher/Q.png"
+        },
+        {
+          "key": "E",
+          "kind": "throw",
+          "name": {
+            "en": "Spycam",
+            "zh": "監控攝影機"
+          },
+          "icon": "game/agents/cypher/E.png"
+        },
+        {
+          "key": "X",
+          "kind": "place",
+          "name": {
+            "en": "Neural Theft",
+            "zh": "神經駭客"
+          },
+          "icon": "game/agents/cypher/X.png"
+        }
+      ]
+    },
+    {
+      "id": "killjoy",
+      "name": {
+        "en": "Killjoy",
+        "zh": "愷宙"
+      },
+      "icon": "game/agents/killjoy/icon.png",
+      "abilities": [
+        {
+          "key": "C",
+          "kind": "throw",
+          "name": {
+            "en": "Nanoswarm",
+            "zh": "奈米機器蟲"
+          },
+          "icon": "game/agents/killjoy/C.png"
+        },
+        {
+          "key": "Q",
+          "kind": "place",
+          "name": {
+            "en": "ALARMBOT",
+            "zh": "電偵追擊號"
+          },
+          "icon": "game/agents/killjoy/Q.png"
+        },
+        {
+          "key": "E",
+          "kind": "place",
+          "name": {
+            "en": "TURRET",
+            "zh": "重火力砲塔"
+          },
+          "icon": "game/agents/killjoy/E.png"
+        },
+        {
+          "key": "X",
+          "kind": "place",
+          "name": {
+            "en": "Lockdown",
+            "zh": "全面封鎖"
+          },
+          "icon": "game/agents/killjoy/X.png"
+        }
+      ]
+    },
+    {
+      "id": "kayo",
+      "name": {
+        "en": "KAY/O",
+        "zh": "KAY/O"
+      },
+      "icon": "game/agents/kayo/icon.png",
+      "abilities": [
+        {
+          "key": "C",
+          "kind": "throw",
+          "name": {
+            "en": "FRAG/ment",
+            "zh": "碎片/絕殺"
+          },
+          "icon": "game/agents/kayo/C.png"
+        },
+        {
+          "key": "Q",
+          "kind": "throw",
+          "name": {
+            "en": "FLASH/drive",
+            "zh": "閃光/驅動"
+          },
+          "icon": "game/agents/kayo/Q.png"
+        },
+        {
+          "key": "E",
+          "kind": "throw",
+          "name": {
+            "en": "ZERO/point",
+            "zh": "歸零/零點"
+          },
+          "icon": "game/agents/kayo/E.png"
+        },
+        {
+          "key": "X",
+          "kind": "place",
+          "name": {
+            "en": "NULL/cmd",
+            "zh": "無效/指令"
+          },
+          "icon": "game/agents/kayo/X.png"
         }
       ]
     }

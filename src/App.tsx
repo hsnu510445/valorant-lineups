@@ -415,6 +415,12 @@ export default function App() {
 const AGENT_SUBTITLE: Record<string, string> = {
   deadlock: '技能點位筆記',
   waylay: '進攻突破點位',
+  fade: '惡夢幽魂偵查點位',
+  brimstone: '燃彈點位',
+  sova: '偵察箭・震波箭點位',
+  killjoy: '奈米機器蟲點位',
+  kayo: '飛刀・閃光・燃彈點位',
+  cypher: '絆索・牢籠・攝影機點位',
 };
 
 const isMobile = () => matchMedia('(max-width: 820px)').matches;

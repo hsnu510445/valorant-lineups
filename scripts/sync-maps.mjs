@@ -33,6 +33,66 @@ const AGENTS = [
       Ultimate: { key: 'X', kind: 'throw' }, // Convergent Paths 聚合之道
     },
   },
+  {
+    id: 'fade',
+    uuid: 'dade69b4-4f5a-8528-247b-219e5a1facd6',
+    abilities: {
+      Grenade: { key: 'C', kind: 'throw' }, // Prowler 潛行夢魔：站位 = 放出點、落點 = 追到的位置
+      Ability1: { key: 'Q', kind: 'throw' }, // Seize 咒縛夢魘
+      Ability2: { key: 'E', kind: 'throw' }, // Haunt 惡夢幽魂
+      Ultimate: { key: 'X', kind: 'throw' }, // Nightfall 夜幕降臨
+    },
+  },
+  {
+    id: 'sova',
+    uuid: '320b2a48-4d9b-a075-30f1-1f93a9b638fa',
+    abilities: {
+      Grenade: { key: 'C', kind: 'throw' }, // Owl Drone 夜梟無人機：站位 = 放出點、落點 = 飛到的位置
+      Ability1: { key: 'Q', kind: 'throw' }, // Shock Bolt 震波箭
+      Ability2: { key: 'E', kind: 'throw' }, // Recon Bolt 偵察箭
+      Ultimate: { key: 'X', kind: 'throw' }, // Hunter's Fury 獵者之怒：落點 = 射擊方向
+    },
+  },
+  {
+    id: 'brimstone',
+    uuid: '9f0d8ba9-4140-b941-57d3-a7ad57c6b417',
+    abilities: {
+      Grenade: { key: 'C', kind: 'throw' }, // Stim Beacon 激勵信號
+      Ability1: { key: 'Q', kind: 'throw' }, // Incendiary 灼人燃彈：網路上的點位幾乎都是這招
+      Ability2: { key: 'E', kind: 'place' }, // Sky Smoke 垂天煙幕：從戰術地圖放，放置位置 = 煙的位置
+      Ultimate: { key: 'X', kind: 'place' }, // Orbital Strike 衛星空襲
+    },
+  },
+  {
+    id: 'cypher',
+    uuid: '117ed9e3-49f3-6512-3ccf-0cada7e3823b',
+    abilities: {
+      Grenade: { key: 'C', kind: 'place' }, // Trapwire 陷阱絆索：放置位置 = 絆索位置
+      Ability1: { key: 'Q', kind: 'throw' }, // Cyber Cage 網戰牢籠：網路上多是遠丟的單向煙
+      Ability2: { key: 'E', kind: 'throw' }, // Spycam 監控攝影機：站位 = 丟出位置、落點 = 相機位置
+      Ultimate: { key: 'X', kind: 'place' }, // Neural Theft 神經駭客
+    },
+  },
+  {
+    id: 'killjoy',
+    uuid: '1e58de9c-4950-5125-93e9-a0aee9f98746',
+    abilities: {
+      Grenade: { key: 'C', kind: 'throw' }, // Nanoswarm 奈米機器蟲：網路上的點位幾乎都是這招，軌跡跟 KAY/O 燃燒彈等共用
+      Ability1: { key: 'Q', kind: 'place' }, // Alarmbot 電偵追擊號：放置位置 = 機器人、看守點 = 監看方向
+      Ability2: { key: 'E', kind: 'place' }, // Turret 重火力砲塔：放置位置 = 砲台、看守點 = 監看方向
+      Ultimate: { key: 'X', kind: 'place' }, // Lockdown 全面封鎖：放置位置 = 裝置
+    },
+  },
+  {
+    id: 'kayo',
+    uuid: '601dbbe7-43ce-be57-2a40-4abd24953621',
+    abilities: {
+      Grenade: { key: 'C', kind: 'throw' }, // FRAG/ment 碎片/絕殺：燃燒彈類，軌跡跟 Killjoy 奈米機器蟲等共用
+      Ability1: { key: 'Q', kind: 'throw' }, // FLASH/drive 閃光/驅動
+      Ability2: { key: 'E', kind: 'throw' }, // ZERO/point 歸零/零點：網路上的點位大多是這招（插上去壓制範圍內的人）
+      Ultimate: { key: 'X', kind: 'place' }, // NULL/cmd 無效/指令：原地施放，放置位置 = 施放點
+    },
+  },
 ];
 const KEY_ORDER = ['C', 'Q', 'E', 'X'];
 
