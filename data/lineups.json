@@ -25201,5 +25201,1536 @@
         "end": 165
       }
     ]
+  },
+  {
+    "id": "summit-sv-01",
+    "agent": "deadlock",
+    "map": "summit",
+    "screenshots": [
+      {
+        "src": "screenshots/summit-sv-01-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:12）"
+      },
+      {
+        "src": "screenshots/summit-sv-01-v2.webp",
+        "caption": "落點／效果（影片 0:01）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "下包後"
+    ],
+    "title": "大招守包：B Main 瞄屋簷尖角 → 抓 B 包點拆包",
+    "description": "影片 0:00：B 包點箱子旁下包後退到 B Main，抬頭對準屋簷最尖的那個角（影片用紅圈標出）開大，大招越過去抓到拆包的人（影片開頭有效果）。\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：LineupFactory〈Deadlock Summit B Ultimate Lineup〉TikTok 2026-06-28",
+    "stand": {
+      "x": 0.1807,
+      "y": 0.4658
+    },
+    "targets": [
+      {
+        "x": 0.15,
+        "y": 0.35
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.tiktok.com/@lineupfactory/video/7656457931797302549",
+        "start": 0,
+        "end": 18
+      }
+    ]
+  },
+  {
+    "id": "icebox-sv-01",
+    "agent": "deadlock",
+    "map": "icebox",
+    "screenshots": [
+      {
+        "src": "screenshots/icebox-sv-01-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:09）"
+      },
+      {
+        "src": "screenshots/icebox-sv-01-v2.webp",
+        "caption": "落點／效果（影片 0:12）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "下包後"
+    ],
+    "title": "大招守包：B 包點下包 → 退到 B Garage 瞄樑頂",
+    "description": "影片 0:04：B 包點綠色貨櫃後面下包，跑回 B 長道進 Garage，準心對準影片示範的柱子／橫樑位置，聽到對方開始拆包時開大，會把拆包的人往 B 長道拖走。\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：CoachCow〈INSANE Deadlock Post-Plant Ult Lineups on Icebox〉YouTube Shorts 2025-03-17",
+    "stand": {
+      "x": 0.38,
+      "y": 0.37
+    },
+    "targets": [
+      {
+        "x": 0.62,
+        "y": 0.2
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/cna5IZeOxOY",
+        "start": 4,
+        "end": 16
+      }
+    ]
+  },
+  {
+    "id": "icebox-sv-02",
+    "agent": "deadlock",
+    "map": "icebox",
+    "screenshots": [
+      {
+        "src": "screenshots/icebox-sv-02-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:26）"
+      },
+      {
+        "src": "screenshots/icebox-sv-02-v2.webp",
+        "caption": "落點／效果（影片 0:30）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "下包後"
+    ],
+    "title": "大招守包：A 包點箱子前下包 → 退到 A Main 瞄角落",
+    "description": "影片 0:16：A 包點箱子前面下包，跑回 A Main，準心對準影片示範的牆角，聽到拆包聲開大，抓到拆包的人。\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：CoachCow〈INSANE Deadlock Post-Plant Ult Lineups on Icebox〉YouTube Shorts 2025-03-17",
+    "stand": {
+      "x": 0.49,
+      "y": 0.75
+    },
+    "targets": [
+      {
+        "x": 0.68,
+        "y": 0.76
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/cna5IZeOxOY",
+        "start": 16,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "id": "icebox-sv-03",
+    "agent": "deadlock",
+    "map": "icebox",
+    "screenshots": [
+      {
+        "src": "screenshots/icebox-sv-03-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:31）"
+      },
+      {
+        "src": "screenshots/icebox-sv-03-v2.webp",
+        "caption": "落點／效果（影片 0:36）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "下包後"
+    ],
+    "title": "大招守包：B 常規包位 → 瞄黃色貨櫃頂",
+    "description": "影片 0:29：B 常規包位（綠色 K 貨櫃旁）下包後，站到可以看到黃色貨櫃的位置，對準黃色貨櫃頂開大，抓到拆包的人。\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：SoaR Valorant〈Deadlock on IceBox is insane〉TikTok 2025-03-20",
+    "stand": {
+      "x": 0.52,
+      "y": 0.2
+    },
+    "targets": [
+      {
+        "x": 0.63,
+        "y": 0.19
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.tiktok.com/@soarvalorant/video/7483965203235867926",
+        "start": 29,
+        "end": 38
+      }
+    ]
+  },
+  {
+    "id": "icebox-sv-04",
+    "agent": "deadlock",
+    "map": "icebox",
+    "screenshots": [
+      {
+        "src": "screenshots/icebox-sv-04-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:25）"
+      },
+      {
+        "src": "screenshots/icebox-sv-04-v2.webp",
+        "caption": "落點／效果（影片 0:22）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "下包後",
+      "反彈"
+    ],
+    "title": "大招守包：A Heaven 瞄天花板角落反彈",
+    "description": "影片 0:16：在 A 的 Heaven 站好，準心對準天花板角落（約 20m 處，影片紅圈標示）開大，大招撞天花板反彈下來抓 A 包點的人。反彈點是推估。\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：SoaR Valorant〈Deadlock on IceBox is insane〉TikTok 2025-03-20",
+    "stand": {
+      "x": 0.76,
+      "y": 0.76
+    },
+    "targets": [
+      {
+        "x": 0.67,
+        "y": 0.77
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.tiktok.com/@soarvalorant/video/7483965203235867926",
+        "start": 16,
+        "end": 28
+      }
+    ],
+    "bounces": [
+      [
+        {
+          "x": 0.72,
+          "y": 0.74
+        }
+      ]
+    ]
+  },
+  {
+    "id": "icebox-sv-05",
+    "agent": "deadlock",
+    "map": "icebox",
+    "screenshots": [
+      {
+        "src": "screenshots/icebox-sv-05-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:08）"
+      },
+      {
+        "src": "screenshots/icebox-sv-05-v2.webp",
+        "caption": "落點／效果（影片 0:11）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "C",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "牆",
+      "開局"
+    ],
+    "title": "天羅地網：B 包點牆角 → 擋 B Green 長道",
+    "description": "影片 0:02：買槍階段站在 B 包點綠色 K 貨櫃旁的角落，準心對準吊在空中的綠色貨櫃角（影片有附準心設定）丟出，網子落在往 B Green 的長道，拖住 B 長進攻。\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：CoachCow〈Deadlock Lineups YOU need to Learn on Icebox〉TikTok 2025-03-19",
+    "stand": {
+      "x": 0.62,
+      "y": 0.22
+    },
+    "targets": [
+      {
+        "x": 0.47,
+        "y": 0.3
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.tiktok.com/@itscoachcow/video/7483364133413358903",
+        "start": 2,
+        "end": 13
+      }
+    ]
+  },
+  {
+    "id": "icebox-sv-06",
+    "agent": "deadlock",
+    "map": "icebox",
+    "screenshots": [
+      {
+        "src": "screenshots/icebox-sv-06-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:14）"
+      },
+      {
+        "src": "screenshots/icebox-sv-06-v2.webp",
+        "caption": "落點／效果（影片 0:19）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "C",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "牆"
+    ],
+    "title": "天羅地網：瞄藍貨櫃上的白色圓頂 → 擋中路",
+    "description": "影片 0:13：準心對準藍色貨櫃堆上方的白色圓頂丟出，網子落在中路斜坡附近，擋住中路過來的人。\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：CoachCow〈Deadlock Lineups YOU need to Learn on Icebox〉TikTok 2025-03-19",
+    "stand": {
+      "x": 0.63,
+      "y": 0.42
+    },
+    "targets": [
+      {
+        "x": 0.55,
+        "y": 0.47
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.tiktok.com/@itscoachcow/video/7483364133413358903",
+        "start": 13,
+        "end": 21
+      }
+    ]
+  },
+  {
+    "id": "pearl-sv-01",
+    "agent": "deadlock",
+    "map": "pearl",
+    "screenshots": [
+      {
+        "src": "screenshots/pearl-sv-01-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:12）"
+      },
+      {
+        "src": "screenshots/pearl-sv-01-v2.webp",
+        "caption": "落點／效果（影片 0:17）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "下包後"
+    ],
+    "title": "大招守包：B Link 門右側 → 瞄建築角落",
+    "description": "影片 0:00：B 包點下包後退到 B Link，站在門的右邊，準心對準建築轉角（影片示範的位置）開大，抓到拆包的人。\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：CoachCow〈INSANE Deadlock ULT on Pearl〉YouTube Shorts 2025-01-22",
+    "stand": {
+      "x": 0.37,
+      "y": 0.5
+    },
+    "targets": [
+      {
+        "x": 0.24,
+        "y": 0.44
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/1rxEhvG7SDQ",
+        "start": 0,
+        "end": 22
+      }
+    ]
+  },
+  {
+    "id": "pearl-sv-02",
+    "agent": "deadlock",
+    "map": "pearl",
+    "screenshots": [
+      {
+        "src": "screenshots/pearl-sv-02-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:05）"
+      },
+      {
+        "src": "screenshots/pearl-sv-02-v2.webp",
+        "caption": "落點／效果（影片 0:09）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "C",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "牆",
+      "進攻"
+    ],
+    "title": "天羅地網：B 進攻擋補防（B Link 樓梯）",
+    "description": "影片 0:00：進攻 B 時把天羅地網丟到 B Link 的樓梯，擋住從中路補過來的人。（2023 年影片當時 C/E 按鍵跟現在相反，這裡依畫面判斷技能，按鍵已換成現在的配置）\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：MyNameIsBen〈super useful deadlock wall lineups for attack!〉TikTok 2023-07-02",
+    "stand": {
+      "x": 0.2197,
+      "y": 0.5303
+    },
+    "targets": [
+      {
+        "x": 0.33,
+        "y": 0.49
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.tiktok.com/@mynameisactuallyben/video/7251194068703677723",
+        "start": 0,
+        "end": 11
+      }
+    ]
+  },
+  {
+    "id": "pearl-sv-03",
+    "agent": "deadlock",
+    "map": "pearl",
+    "screenshots": [
+      {
+        "src": "screenshots/pearl-sv-03-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:12）"
+      },
+      {
+        "src": "screenshots/pearl-sv-03-v2.webp",
+        "caption": "落點／效果（影片 0:15）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "C",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "牆",
+      "進攻"
+    ],
+    "title": "天羅地網：A 進攻穿小窗 → 擋 A Art 與中路",
+    "description": "影片 0:11：進攻 A 時從牆上的小窗丟天羅地網，網子擋住從 A Art 和中路回防的人。（2023 年影片當時 C/E 按鍵跟現在相反，這裡依畫面判斷技能，按鍵已換成現在的配置）\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：MyNameIsBen〈super useful deadlock wall lineups for attack!〉TikTok 2023-07-02",
+    "stand": {
+      "x": 0.751,
+      "y": 0.3682
+    },
+    "targets": [
+      {
+        "x": 0.7,
+        "y": 0.47
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.tiktok.com/@mynameisactuallyben/video/7251194068703677723",
+        "start": 11,
+        "end": 18
+      }
+    ]
+  },
+  {
+    "id": "sunset-sv-01",
+    "agent": "deadlock",
+    "map": "sunset",
+    "screenshots": [
+      {
+        "src": "screenshots/sunset-sv-01-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:13）"
+      },
+      {
+        "src": "screenshots/sunset-sv-01-v2.webp",
+        "caption": "落點／效果（影片 0:18）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "下包後"
+    ],
+    "title": "大招守包：A Main 瞄柱子左上緣 → 抓 A 包點拆包",
+    "description": "影片 0:00：A 包點下包後退回 A Main 後方，準心對準柱子頂端左緣開大，大招越過去抓到拆包的人。\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：CoachCow〈INSANE Deadlock ULT on Sunset〉YouTube Shorts 2025-06-24",
+    "stand": {
+      "x": 0.76,
+      "y": 0.47
+    },
+    "targets": [
+      {
+        "x": 0.83,
+        "y": 0.36
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/B276maJQ_Kc",
+        "start": 0,
+        "end": 22
+      }
+    ]
+  },
+  {
+    "id": "abyss-sv-01",
+    "agent": "deadlock",
+    "map": "abyss",
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-sv-01-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:16）"
+      },
+      {
+        "src": "screenshots/abyss-sv-01-v2.webp",
+        "caption": "落點／效果（影片 0:07）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "下包後"
+    ],
+    "title": "大招守包：A 常規包位 → 退到門後瞄藍色櫃子邊緣",
+    "description": "影片 0:09：A 常規位下包，退到後方的門邊，準心放在藍色櫃子邊緣開大，抓到拆包的人。\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：CoachCow〈3 Deadlock ULTS on Abyss〉TikTok 2024-08-09",
+    "stand": {
+      "x": 0.6025,
+      "y": 0.2002
+    },
+    "targets": [
+      {
+        "x": 0.48,
+        "y": 0.15
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.tiktok.com/@itscoachcow/video/7401177260453104901",
+        "start": 9,
+        "end": 22
+      }
+    ]
+  },
+  {
+    "id": "abyss-sv-02",
+    "agent": "deadlock",
+    "map": "abyss",
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-sv-02-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:29）"
+      },
+      {
+        "src": "screenshots/abyss-sv-02-v2.webp",
+        "caption": "落點／效果（影片 0:37）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "下包後"
+    ],
+    "title": "大招守包：B 包點下包 → B Main 瞄綠色水箱",
+    "description": "影片 0:22：B 包點下包後退到 B Main，準心對準影片示範的柱子／綠色水箱位置開大，大招會把拆包的人往 B Main 拖走。\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：CoachCow〈3 Deadlock ULTS on Abyss〉TikTok 2024-08-09",
+    "stand": {
+      "x": 0.6,
+      "y": 0.85
+    },
+    "targets": [
+      {
+        "x": 0.42,
+        "y": 0.86
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.tiktok.com/@itscoachcow/video/7401177260453104901",
+        "start": 22,
+        "end": 43
+      }
+    ]
+  },
+  {
+    "id": "abyss-sv-03",
+    "agent": "deadlock",
+    "map": "abyss",
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-sv-03-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:14）"
+      },
+      {
+        "src": "screenshots/abyss-sv-03-v2.webp",
+        "caption": "落點／效果（影片 0:16）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "下包後",
+      "連招"
+    ],
+    "title": "大招守包：B 懸崖邊下包＋聲波 → 把拆包的人拉下懸崖",
+    "description": "影片 0:04：B 包點靠懸崖的角落下包，旁邊放聲波，退到後面的箱子旁等。聲波震到拆包的人時，對準影片示範的位置開大，會把人拉下懸崖。（同一招 CoachCow 也有發在 TikTok：https://www.tiktok.com/@itscoachcow/video/7395249457517890822）\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：CoachCow〈UNBREAKABLE Deadlock ULT in VALORANT（Abyss）〉YouTube Shorts 2024-07-25",
+    "stand": {
+      "x": 0.33,
+      "y": 0.8
+    },
+    "targets": [
+      {
+        "x": 0.38,
+        "y": 0.88
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/VH0cxX1liWg",
+        "start": 4,
+        "end": 20
+      }
+    ]
+  },
+  {
+    "id": "abyss-sv-04",
+    "agent": "deadlock",
+    "map": "abyss",
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-sv-04-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:00）"
+      },
+      {
+        "src": "screenshots/abyss-sv-04-v2.webp",
+        "caption": "落點／效果（影片 0:04）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "C",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "牆",
+      "佈置"
+    ],
+    "title": "B 防守：聲波貼牆＋天羅地網擋 B Main",
+    "description": "影片 0:00：B 包點佈置：聲波貼在牆上，天羅地網丟到 B Main 入口（準心旁顯示 B Main 6m），兩個一起拖住 B 大進攻。\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：EricArts〈NICE Deadlock B Site Setup on Abyss!〉YouTube Shorts 2024-10-09",
+    "stand": {
+      "x": 0.45,
+      "y": 0.86
+    },
+    "targets": [
+      {
+        "x": 0.55,
+        "y": 0.86
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/W61JaYHD9RY",
+        "start": 0,
+        "end": 8
+      }
+    ]
+  },
+  {
+    "id": "abyss-sv-05",
+    "agent": "deadlock",
+    "map": "abyss",
+    "screenshots": [
+      {
+        "src": "screenshots/abyss-sv-05-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:01）"
+      },
+      {
+        "src": "screenshots/abyss-sv-05-v2.webp",
+        "caption": "落點／效果（影片 0:06）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "Q",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "佈置"
+    ],
+    "title": "B 防守：兩個聲波放包點入口",
+    "description": "影片 0:00：B 包點佈置：兩個聲波放在包點入口兩側的牆邊，再丟一個天羅地網在地上，對方一進點就會被震。\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：Mana Plays〈Best Deadlock setup abyss〉YouTube Shorts 2026-01-07",
+    "stand": {
+      "x": 0.42,
+      "y": 0.84
+    },
+    "targets": [
+      {
+        "x": 0.5,
+        "y": 0.86
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/V3Nc_fR6oxA",
+        "start": 0,
+        "end": 8
+      }
+    ]
+  },
+  {
+    "id": "haven-sv-01",
+    "agent": "deadlock",
+    "map": "haven",
+    "screenshots": [
+      {
+        "src": "screenshots/haven-sv-01-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:10）"
+      },
+      {
+        "src": "screenshots/haven-sv-01-v2.webp",
+        "caption": "落點／效果（影片 0:01）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "X",
+    "side": "attack",
+    "site": "C",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "下包後"
+    ],
+    "title": "大招守包：C 常規包位 → 站 Garage 瞄牆上的樹",
+    "description": "影片 0:00：C 常規位下包後退到 Garage，站好後準心對準牆頂上方的樹（影片示範位置）開大，抓到拆包的人。\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：CoachCow〈BROKEN Deadlock ULT on Haven〉YouTube Shorts 2023-12-15",
+    "stand": {
+      "x": 0.49,
+      "y": 0.65
+    },
+    "targets": [
+      {
+        "x": 0.42,
+        "y": 0.81
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/uQ-fLLcibEk",
+        "start": 0,
+        "end": 16
+      }
+    ]
+  },
+  {
+    "id": "ascent-sv-01",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-sv-01-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:06）"
+      },
+      {
+        "src": "screenshots/ascent-sv-01-v2.webp",
+        "caption": "落點／效果（影片 0:11）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "下包後"
+    ],
+    "title": "大招守包：A 拱門內側左緣 → 落在 Generator",
+    "description": "影片 0:00：A 包點下包後退到拱門這邊，準心對準拱門內側左緣偏裡面一點開大，大招會剛好落在 Generator（發電機）上，抓到拆包的人。（2023 年影片當時 C/E 按鍵跟現在相反，這裡依畫面判斷技能，按鍵已換成現在的配置）\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：MyNameIsBen〈Deadlock Ascent ult lineups〉YouTube Shorts 2023-07-05",
+    "stand": {
+      "x": 0.4717,
+      "y": 0.2002
+    },
+    "targets": [
+      {
+        "x": 0.37,
+        "y": 0.15
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/DNK6ry8FDoU",
+        "start": 0,
+        "end": 13
+      }
+    ]
+  },
+  {
+    "id": "ascent-sv-02",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-sv-02-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:17）"
+      },
+      {
+        "src": "screenshots/ascent-sv-02-v2.webp",
+        "caption": "落點／效果（影片 0:21）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "下包後"
+    ],
+    "title": "大招守包：A 另一個位置 → 瞄拱形門正中間",
+    "description": "影片 0:13：如果從另一側守包，準心對準走道盡頭拱形門的正中間（影片紅點）開大，一樣會落到包點。站位是推估。（2023 年影片當時 C/E 按鍵跟現在相反，這裡依畫面判斷技能，按鍵已換成現在的配置）\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：MyNameIsBen〈Deadlock Ascent ult lineups〉YouTube Shorts 2023-07-05",
+    "stand": {
+      "x": 0.55,
+      "y": 0.24
+    },
+    "targets": [
+      {
+        "x": 0.37,
+        "y": 0.15
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/DNK6ry8FDoU",
+        "start": 13,
+        "end": 22
+      }
+    ]
+  },
+  {
+    "id": "ascent-sv-03",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-sv-03-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:30）"
+      },
+      {
+        "src": "screenshots/ascent-sv-03-v2.webp",
+        "caption": "落點／效果（影片 0:33）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "下包後"
+    ],
+    "title": "大招守包：B 箱子後下包 → B Main 瞄樹左邊",
+    "description": "影片 0:22：B 包點箱子後面下包，退到 B Main，大招角度對準這棵樹的左邊開大，會抓到包點上的人。（2023 年影片當時 C/E 按鍵跟現在相反，這裡依畫面判斷技能，按鍵已換成現在的配置）\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：MyNameIsBen〈Deadlock Ascent ult lineups〉YouTube Shorts 2023-07-05",
+    "stand": {
+      "x": 0.41,
+      "y": 0.71
+    },
+    "targets": [
+      {
+        "x": 0.3,
+        "y": 0.74
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/DNK6ry8FDoU",
+        "start": 22,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "id": "ascent-sv-04",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-sv-04-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:39）"
+      },
+      {
+        "src": "screenshots/ascent-sv-04-v2.webp",
+        "caption": "落點／效果（影片 0:42）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "下包後"
+    ],
+    "title": "大招守包：Market 小走道 → 瞄窗框上方交叉點",
+    "description": "影片 0:36：換到 Market 的小走道，準心對準窗框最上方的交叉點開大，大招會剛好落到 B 包點上。（2023 年影片當時 C/E 按鍵跟現在相反，這裡依畫面判斷技能，按鍵已換成現在的配置）\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：MyNameIsBen〈Deadlock Ascent ult lineups〉YouTube Shorts 2023-07-05",
+    "stand": {
+      "x": 0.31,
+      "y": 0.53
+    },
+    "targets": [
+      {
+        "x": 0.3,
+        "y": 0.72
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/DNK6ry8FDoU",
+        "start": 36,
+        "end": 45
+      }
+    ]
+  },
+  {
+    "id": "ascent-sv-05",
+    "agent": "deadlock",
+    "map": "ascent",
+    "screenshots": [
+      {
+        "src": "screenshots/ascent-sv-05-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:08）"
+      },
+      {
+        "src": "screenshots/ascent-sv-05-v2.webp",
+        "caption": "落點／效果（影片 0:14）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "下包後",
+      "職業"
+    ],
+    "title": "大招：A Generator 後面開大 → 抓 A Heaven 回防",
+    "description": "影片 0:04：職業比賽片段：A 包點下包後躲在 Generator 後面，往 A Heaven 方向開大，一次抓住從 Heaven 回防的人。\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：clipzval〈Insane Deadlock ult lineup on Ascent A Heaven（職業比賽片段）〉TikTok 2024-05-19",
+    "stand": {
+      "x": 0.36,
+      "y": 0.16
+    },
+    "targets": [
+      {
+        "x": 0.25,
+        "y": 0.14
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.tiktok.com/@clipzval/video/7370593112651091233",
+        "start": 4,
+        "end": 20
+      }
+    ]
+  },
+  {
+    "id": "bind-sv-01",
+    "agent": "deadlock",
+    "map": "bind",
+    "screenshots": [
+      {
+        "src": "screenshots/bind-sv-01-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:08）"
+      },
+      {
+        "src": "screenshots/bind-sv-01-v2.webp",
+        "caption": "落點／效果（影片 0:12）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "X",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "下包後"
+    ],
+    "title": "大招守包：A 下包 → 站斜坡上，聽到拆包聲開大",
+    "description": "影片 0:03：A 包點下包後站到斜坡上面等，準心對準影片示範的位置，聽到拆包聲就開大，會抓到 A 包點上的人。（2023 年影片當時 C/E 按鍵跟現在相反，這裡依畫面判斷技能，按鍵已換成現在的配置）\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：Tip Genius〈I LOVE These DEADLOCK Ultimates for BIND!〉YouTube Shorts 2023-06-30",
+    "stand": {
+      "x": 0.63,
+      "y": 0.47
+    },
+    "targets": [
+      {
+        "x": 0.72,
+        "y": 0.34
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/4W-B9s2jMBA",
+        "start": 3,
+        "end": 15
+      }
+    ]
+  },
+  {
+    "id": "bind-sv-02",
+    "agent": "deadlock",
+    "map": "bind",
+    "screenshots": [
+      {
+        "src": "screenshots/bind-sv-02-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:23）"
+      },
+      {
+        "src": "screenshots/bind-sv-02-v2.webp",
+        "caption": "落點／效果（影片 0:27）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "X",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "下包後",
+      "反彈"
+    ],
+    "title": "大招守包：B 常規包位 → Garden 角落瞄牆反彈",
+    "description": "影片 0:15：B 常規位下包後去 Garden，站在角落等，準心對準藍色的牆開大，大招撞牆反彈過去，抓到拆包的人，不用自己探頭。反彈點是推估。（2023 年影片當時 C/E 按鍵跟現在相反，這裡依畫面判斷技能，按鍵已換成現在的配置）\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：Tip Genius〈I LOVE These DEADLOCK Ultimates for BIND!〉YouTube Shorts 2023-06-30",
+    "stand": {
+      "x": 0.25,
+      "y": 0.44
+    },
+    "targets": [
+      {
+        "x": 0.29,
+        "y": 0.32
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/4W-B9s2jMBA",
+        "start": 15,
+        "end": 31
+      }
+    ],
+    "bounces": [
+      [
+        {
+          "x": 0.22,
+          "y": 0.38
+        }
+      ]
+    ]
+  },
+  {
+    "id": "bind-sv-03",
+    "agent": "deadlock",
+    "map": "bind",
+    "screenshots": [
+      {
+        "src": "screenshots/bind-sv-03-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:03）"
+      },
+      {
+        "src": "screenshots/bind-sv-03-v2.webp",
+        "caption": "落點／效果（影片 0:08）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "C",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "牆",
+      "進攻"
+    ],
+    "title": "天羅地網：推 B Long 時丟過牆 → 擋 B Elbow",
+    "description": "影片 0:00：從 B Long 推進時把天羅地網丟過牆，網子落在 B Elbow，擋住那邊的人。（2023 年影片當時 C/E 按鍵跟現在相反，這裡依畫面判斷技能，按鍵已換成現在的配置）\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：MyNameIsBen〈Deadlock Bind B-Site Wall Lineups〉YouTube Shorts 2023-06-28",
+    "stand": {
+      "x": 0.19,
+      "y": 0.5
+    },
+    "targets": [
+      {
+        "x": 0.17,
+        "y": 0.34
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/IIma-6x5YH0",
+        "start": 0,
+        "end": 9
+      }
+    ]
+  },
+  {
+    "id": "bind-sv-04",
+    "agent": "deadlock",
+    "map": "bind",
+    "screenshots": [
+      {
+        "src": "screenshots/bind-sv-04-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:11）"
+      },
+      {
+        "src": "screenshots/bind-sv-04-v2.webp",
+        "caption": "落點／效果（影片 0:13）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "C",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "牆",
+      "下包後"
+    ],
+    "title": "天羅地網：B 包點 → 擋 B Hall 回防",
+    "description": "影片 0:09：上 B 包點後丟一個天羅地網到 B Hall，擋住從那邊回防的人。（2023 年影片當時 C/E 按鍵跟現在相反，這裡依畫面判斷技能，按鍵已換成現在的配置）\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：MyNameIsBen〈Deadlock Bind B-Site Wall Lineups〉YouTube Shorts 2023-06-28",
+    "stand": {
+      "x": 0.29,
+      "y": 0.3
+    },
+    "targets": [
+      {
+        "x": 0.29,
+        "y": 0.22
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/IIma-6x5YH0",
+        "start": 9,
+        "end": 14
+      }
+    ]
+  },
+  {
+    "id": "bind-sv-05",
+    "agent": "deadlock",
+    "map": "bind",
+    "screenshots": [
+      {
+        "src": "screenshots/bind-sv-05-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:15）"
+      },
+      {
+        "src": "screenshots/bind-sv-05-v2.webp",
+        "caption": "落點／效果（影片 0:18）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "C",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "牆"
+    ],
+    "title": "天羅地網：穿 Window 丟進 Hookah",
+    "description": "影片 0:14：怕 Hookah 有人的話，從 B Window 把天羅地網丟進去，擋住裡面的人。（2023 年影片當時 C/E 按鍵跟現在相反，這裡依畫面判斷技能，按鍵已換成現在的配置）\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：MyNameIsBen〈Deadlock Bind B-Site Wall Lineups〉YouTube Shorts 2023-06-28",
+    "stand": {
+      "x": 0.3,
+      "y": 0.4
+    },
+    "targets": [
+      {
+        "x": 0.38,
+        "y": 0.5
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/IIma-6x5YH0",
+        "start": 14,
+        "end": 19
+      }
+    ]
+  },
+  {
+    "id": "bind-sv-06",
+    "agent": "deadlock",
+    "map": "bind",
+    "screenshots": [
+      {
+        "src": "screenshots/bind-sv-06-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:21）"
+      },
+      {
+        "src": "screenshots/bind-sv-06-v2.webp",
+        "caption": "落點／效果（影片 0:24）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "C",
+    "side": "defense",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "牆"
+    ],
+    "title": "天羅地網：B 防守擋 B Long",
+    "description": "影片 0:19：防守 B 時從包點丟天羅地網到 B Long，拖住推長道的人。（2023 年影片當時 C/E 按鍵跟現在相反，這裡依畫面判斷技能，按鍵已換成現在的配置）\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：MyNameIsBen〈Deadlock Bind B-Site Wall Lineups〉YouTube Shorts 2023-06-28",
+    "stand": {
+      "x": 0.27,
+      "y": 0.34
+    },
+    "targets": [
+      {
+        "x": 0.19,
+        "y": 0.5
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/IIma-6x5YH0",
+        "start": 19,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "id": "bind-sv-07",
+    "agent": "deadlock",
+    "map": "bind",
+    "screenshots": [
+      {
+        "src": "screenshots/bind-sv-07-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:27）"
+      },
+      {
+        "src": "screenshots/bind-sv-07-v2.webp",
+        "caption": "落點／效果（影片 0:28）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "C",
+    "side": "defense",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "牆"
+    ],
+    "title": "天羅地網：A 防守擋 A Short 拱門",
+    "description": "影片 0:26：防守 A 時從包點丟天羅地網到 A Short 的拱門。（2023 年影片當時 C/E 按鍵跟現在相反，這裡依畫面判斷技能，按鍵已換成現在的配置）\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：MyNameIsBen〈Deadlock Bind B-Site Wall Lineups〉YouTube Shorts 2023-06-28",
+    "stand": {
+      "x": 0.7,
+      "y": 0.37
+    },
+    "targets": [
+      {
+        "x": 0.61,
+        "y": 0.46
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/shorts/IIma-6x5YH0",
+        "start": 26,
+        "end": 30
+      }
+    ]
+  },
+  {
+    "id": "fracture-sv-01",
+    "agent": "deadlock",
+    "map": "fracture",
+    "screenshots": [
+      {
+        "src": "screenshots/fracture-sv-01-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:07）"
+      },
+      {
+        "src": "screenshots/fracture-sv-01-v2.webp",
+        "caption": "落點／效果（影片 0:12）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "進攻"
+    ],
+    "title": "重力網：B Tree 旁平台 → 瞄樹葉縫隙丟",
+    "description": "影片 0:04：站在樹旁邊的平台上，準心對準樹葉之間的縫隙丟重力網。影片沒說是哪個包點，依畫面推測是 B，請確認。（2023 年影片當時 C/E 按鍵跟現在相反，這裡依畫面判斷技能，按鍵已換成現在的配置）\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：SamByDesign〈Attack side Deadlock Lineups on Fracture〉TikTok 2023-06-29",
+    "stand": {
+      "x": 0.24,
+      "y": 0.75
+    },
+    "targets": [
+      {
+        "x": 0.13,
+        "y": 0.56
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.tiktok.com/@samplaysval/video/7250105711563132203",
+        "start": 4,
+        "end": 14
+      }
+    ]
+  },
+  {
+    "id": "fracture-sv-02",
+    "agent": "deadlock",
+    "map": "fracture",
+    "screenshots": [
+      {
+        "src": "screenshots/fracture-sv-02-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:36）"
+      },
+      {
+        "src": "screenshots/fracture-sv-02-v2.webp",
+        "caption": "落點／效果（影片 0:42）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "進攻"
+    ],
+    "title": "重力網：角落瞄 A 建築中線頂端 → A 包點樓梯",
+    "description": "影片 0:32：站在角落，準心對準 A 建築中間那條線的頂端（準心旁顯示 A Site 42m）丟出，重力網落在 A 包點的樓梯。（2023 年影片當時 C/E 按鍵跟現在相反，這裡依畫面判斷技能，按鍵已換成現在的配置）\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：SamByDesign〈Attack side Deadlock Lineups on Fracture〉TikTok 2023-06-29",
+    "stand": {
+      "x": 0.73,
+      "y": 0.74
+    },
+    "targets": [
+      {
+        "x": 0.8,
+        "y": 0.5
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.tiktok.com/@samplaysval/video/7250105711563132203",
+        "start": 32,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "id": "split-sv-01",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [
+      {
+        "src": "screenshots/split-sv-01-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:08）"
+      },
+      {
+        "src": "screenshots/split-sv-01-v2.webp",
+        "caption": "落點／效果（影片 0:15）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "跳投"
+    ],
+    "title": "重力網：A Lobby 跳上箱子 → A Ramps 門口",
+    "description": "影片 0:04：在 A Lobby 跳上箱子，準心對準大樓上的定點，跳起來丟重力網，落在 A Ramps 樓梯門口。（2023 年影片當時 C/E 按鍵跟現在相反，這裡依畫面判斷技能，按鍵已換成現在的配置）\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：SamByDesign〈Deadlock gravnet lineups for attack side on Split〉TikTok 2023-06-28",
+    "stand": {
+      "x": 0.65,
+      "y": 0.17
+    },
+    "targets": [
+      {
+        "x": 0.47,
+        "y": 0.35
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.tiktok.com/@samplaysval/video/7249797541338811690",
+        "start": 4,
+        "end": 16
+      }
+    ]
+  },
+  {
+    "id": "split-sv-02",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [
+      {
+        "src": "screenshots/split-sv-02-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:22）"
+      },
+      {
+        "src": "screenshots/split-sv-02-v2.webp",
+        "caption": "落點／效果（影片 0:29）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "E",
+    "side": "attack",
+    "site": "A",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "跳投"
+    ],
+    "title": "重力網：A Lobby 花盆上 → 沿灰條往上 8 格 → A 包點",
+    "description": "影片 0:16：跳到花盆上，準心沿著大樓的灰色橫條往上數到第 8 條，丟出重力網，落在 A 包點。（2023 年影片當時 C/E 按鍵跟現在相反，這裡依畫面判斷技能，按鍵已換成現在的配置）\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：SamByDesign〈Deadlock gravnet lineups for attack side on Split〉TikTok 2023-06-28",
+    "stand": {
+      "x": 0.62,
+      "y": 0.15
+    },
+    "targets": [
+      {
+        "x": 0.31,
+        "y": 0.19
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.tiktok.com/@samplaysval/video/7249797541338811690",
+        "start": 16,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "id": "split-sv-03",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [
+      {
+        "src": "screenshots/split-sv-03-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:34）"
+      },
+      {
+        "src": "screenshots/split-sv-03-v2.webp",
+        "caption": "落點／效果（影片 0:40）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "進攻"
+    ],
+    "title": "重力網：B Lobby 角落 → 瞄線交叉點 → B Garage",
+    "description": "影片 0:31：站在 B Lobby 角落，準心對準影片標示的兩條線交叉點丟出，重力網落在 B Garage 窗口裡面。（2023 年影片當時 C/E 按鍵跟現在相反，這裡依畫面判斷技能，按鍵已換成現在的配置）\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：SamByDesign〈Deadlock gravnet lineups for attack side on Split〉TikTok 2023-06-28",
+    "stand": {
+      "x": 0.7,
+      "y": 0.81
+    },
+    "targets": [
+      {
+        "x": 0.54,
+        "y": 0.87
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.tiktok.com/@samplaysval/video/7249797541338811690",
+        "start": 31,
+        "end": 41
+      }
+    ]
+  },
+  {
+    "id": "split-sv-04",
+    "agent": "deadlock",
+    "map": "split",
+    "screenshots": [
+      {
+        "src": "screenshots/split-sv-04-v1.webp",
+        "caption": "瞄準／站位畫面（影片 0:44）"
+      },
+      {
+        "src": "screenshots/split-sv-04-v2.webp",
+        "caption": "落點／效果（影片 0:50）"
+      }
+    ],
+    "createdAt": "2026-12-25",
+    "ability": "E",
+    "side": "attack",
+    "site": "B",
+    "tags": [
+      "待驗證",
+      "短影片",
+      "跳投"
+    ],
+    "title": "重力網：B Lobby 跳上箱子 → 對齊 HUD → B 包點",
+    "description": "影片 0:41：在 B Lobby 跳上箱子，把畫面下方 HUD 對齊影片示範的位置丟出，重力網落在 B 包點。（2023 年影片當時 C/E 按鍵跟現在相反，這裡依畫面判斷技能，按鍵已換成現在的配置）\n\n⚠ 短影片畫面沒有小地圖，站位／落點是依影片內容與區域名稱推估，請看影片確認後拖曳修正。\n來源：SamByDesign〈Deadlock gravnet lineups for attack side on Split〉TikTok 2023-06-28",
+    "stand": {
+      "x": 0.7,
+      "y": 0.78
+    },
+    "targets": [
+      {
+        "x": 0.34,
+        "y": 0.86
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.tiktok.com/@samplaysval/video/7249797541338811690",
+        "start": 41,
+        "end": 52
+      }
+    ]
   }
 ]
