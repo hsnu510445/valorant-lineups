@@ -222,6 +222,16 @@ export default function App() {
             </button>
           ))}
         </nav>
+        <div className="agent-select">
+          <img src={asset(agent.icon)} alt="" />
+          <select aria-label="角色" value={agent.id} onChange={(e) => go(e.target.value, mapId)}>
+            {game.agents.map((a) => (
+              <option key={a.id} value={a.id}>
+                {a.name.zh} {a.name.en}
+              </option>
+            ))}
+          </select>
+        </div>
         <nav className="map-tabs">
           {game.maps.map((m) => (
             <button key={m.id} className={`map-tab ${m.id === mapId ? 'active' : ''}`} onClick={() => selectMap(m.id)}>
